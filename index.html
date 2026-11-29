@@ -111,38 +111,53 @@
       margin-bottom: 1.5em;
     }
 
-    /* Title Banner */
+    /* Classic-Postmodern Title Banner */
     .site-title {
-      margin: 32px 0 36px;
-      padding: 16px 0;
+      margin: 36px 0 38px;
+      padding: 20px 0 18px;
       border-top: 2px solid #000000;
       border-bottom: 2px solid #000000;
       text-align: center;
-      font-size: 2em;
+      font-size: 2.15em;
       font-weight: bold;
-      letter-spacing: 0.04em;
-      line-height: 1.2;
+      letter-spacing: 0.14em;
+      line-height: 1.15;
     }
 
-    /* Book-Page Framed Epigraph */
+    .edition-note {
+      margin: -24px 0 36px;
+      font-family: sans-serif;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      text-align: center;
+      color: #555555;
+    }
+
+    /* Frontispiece Epigraph */
     .epigraph {
-      max-width: 560px;
-      margin: 36px auto 40px;
-      padding: 56px 40px;
-      border: 2px solid #000000;
+      max-width: 540px;
+      margin: 36px auto 42px;
+      padding: 48px 44px;
+      border: 1px solid #000000;
+      outline: 4px solid #ffffff;
+      box-shadow: 0 0 0 5px #000000;
       background-color: #ffffff;
-      text-align: right;
-      font-size: 14px;
-      line-height: 1.5;
+      text-align: left;
+      font-size: 15px;
+      line-height: 1.6;
       hyphens: none;
       -webkit-hyphens: none;
     }
 
     .epigraph blockquote {
-      margin: 0 0 6px;
+      margin: 0 0 14px;
+      font-style: italic;
     }
 
     .epigraph figcaption {
+      text-align: right;
+      font-size: 13px;
       color: #333333;
     }
 
@@ -176,6 +191,7 @@
     /* Smooth Scrolling */
     html {
       scroll-behavior: smooth;
+      scrollbar-gutter: stable;
     }
 
     /* Internal Table of Contents Styles */
@@ -240,7 +256,7 @@
 
     .floating-toc .menu-content {
       position: absolute;
-      bottom: 60px;
+      bottom: 64px;
       right: 0;
       background-color: white;
       border: 1px solid #ccc;
@@ -248,8 +264,11 @@
       border-radius: 8px;
       box-shadow: 0 4px 15px rgba(0,0,0,0.2);
       width: 200px;
-      max-height: calc(100vh - 160px);
+      max-height: calc(100vh - 165px);
+      max-height: calc(100dvh - 165px);
       overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      overscroll-behavior: contain;
       display: flex;
       flex-direction: column;
       gap: 10px;
@@ -326,11 +345,11 @@
   </nav>
 
   <h1 class="site-title">CRANK.MX</h1>
+  <p class="edition-note">Frontispicio · Edición Digital · #StreetLit</p>
 
   <figure class="epigraph">
     <blockquote>&ldquo;No ay termino ni fin en el hazer y multiplicar libros&rdquo;</blockquote>
     <figcaption>
-      <br>
       <em>Grandeza Mexicana</em><br>
       Bernardo de Balbuena en 1604
     </figcaption>
@@ -343,6 +362,8 @@
     <p>Todos los derechos reservados: &copy;crank.mx &copy;flc</p>
     <p class="footer-year">2026</p>
   </footer>
+
+
 
 
   
