@@ -45,13 +45,17 @@
     }
 
     .nav-menu a {
+      display: inline-block;
       margin: 0 10px;
-      color: #ff3401; 
-      text-decoration: none; 
+      padding: 6px 2px;
+      color: #ff3401;
+      font-weight: bold;
+      text-decoration: none;
     }
 
     .nav-menu a.active {
-      text-decoration: underline; 
+      text-decoration: underline;
+      text-underline-offset: 4px;
     }
 
     /* Main Body Styles */
@@ -200,6 +204,13 @@
       color: #ff3401;
       text-decoration: none;
       font-weight: bold;
+    }
+
+    @media (max-width: 520px) {
+      .nav-menu a {
+        margin: 0 4px;
+        font-size: 14px;
+      }
     }
 </style>
 </head>
