@@ -73,6 +73,10 @@
       font-family: sans-serif;
     }
 
+    .nav-menu p {
+      margin: 0 0 6px;
+    }
+
     .nav-menu a {
       display: inline-block;
       margin: 0 10px;
@@ -92,6 +96,7 @@
       max-width: 720px;
       margin: 40px auto;
       padding: 0 20px;
+      color: #111111;
       font-family: Georgia, serif;
       font-size: 18px;
       line-height: 1.65;
@@ -106,11 +111,66 @@
       margin-bottom: 1.5em;
     }
 
+    /* Title Banner */
+    .site-title {
+      margin: 32px 0 36px;
+      padding: 16px 0;
+      border-top: 2px solid #000000;
+      border-bottom: 2px solid #000000;
+      text-align: center;
+      font-size: 2em;
+      font-weight: bold;
+      letter-spacing: 0.04em;
+      line-height: 1.2;
+    }
+
+    /* Book-Page Framed Epigraph */
+    .epigraph {
+      max-width: 560px;
+      margin: 36px auto 40px;
+      padding: 56px 40px;
+      border: 2px solid #000000;
+      background-color: #ffffff;
+      text-align: right;
+      font-size: 14px;
+      line-height: 1.5;
+      hyphens: none;
+      -webkit-hyphens: none;
+    }
+
+    .epigraph blockquote {
+      margin: 0 0 6px;
+    }
+
+    .epigraph figcaption {
+      color: #333333;
+    }
+
+    .divider {
+      border: 0;
+      border-top: 2px solid #000000;
+      margin: 0 0 32px;
+    }
+
+    /* Footer */
     footer {
       text-align: center;
       font-size: 14px;
+      line-height: 1.6;
       margin-top: 3em;
-      margin-bottom: 2em;
+      margin-bottom: 24px;
+      hyphens: none;
+      -webkit-hyphens: none;
+    }
+
+    footer p {
+      margin: 0 0 8px;
+    }
+
+    .footer-year {
+      margin-top: 14px;
+      font-size: 20px;
+      font-weight: bold;
     }
 
     /* Smooth Scrolling */
@@ -178,7 +238,7 @@
       display: none;
     }
 
-   .floating-toc .menu-content {
+    .floating-toc .menu-content {
       position: absolute;
       bottom: 60px;
       right: 0;
@@ -239,23 +299,33 @@
     }
 
     @media (max-width: 520px) {
+      body {
+        margin: 24px auto;
+        font-size: 17px;
+        text-align: left;
+      }
+
       .nav-menu a {
         margin: 0 4px;
         font-size: 14px;
       }
+
+      .epigraph {
+        padding: 36px 20px;
+      }
     }
-</style>
+  </style>
 </head>
 <body>
 
   <nav class="nav-menu">
-   <p> <a href="index.html" class="active">Inicio</a> </p>  
+    <p><a href="index.html" class="active">Inicio</a></p>
     <a href="millennials-muertos.html">Millennials Muertos</a> | 
     <a href="reino-animal.html">Reino Animal</a> | 
     <a href="bienes-decomisados.html">Bienes Decomisados</a>
   </nav>
 
- <h1 class="site-title">CRANK.MX</h1>
+  <h1 class="site-title">CRANK.MX</h1>
 
   <figure class="epigraph">
     <blockquote>&ldquo;No ay termino ni fin en el hazer y multiplicar libros&rdquo;</blockquote>
