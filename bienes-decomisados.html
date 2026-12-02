@@ -1,3 +1,4 @@
+HTML
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -26,18 +27,47 @@
       font-family: sans-serif;
     }
 
+    .nav-menu-top {
+      margin-bottom: 10px;
+    }
+
+    .nav-menu-books {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
+    }
+
     .nav-menu a {
       display: inline-block;
-      margin: 0 10px;
-      padding: 6px 2px;
-      color: #ff3401;
-      font-weight: bold;
+      padding: 9px 14px;
+      background-color: #ffffff;
+      color: #111111;
+      border: 1px solid #222222;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
       text-decoration: none;
+      line-height: 1.2;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .nav-menu a:hover {
+      border-color: #ff3401;
+      color: #ff3401;
     }
 
     .nav-menu a.active {
-      text-decoration: underline;
-      text-underline-offset: 4px;
+      background-color: #111111;
+      border-color: #111111;
+      color: #ffffff;
+    }
+
+    .nav-menu a.active:hover {
+      background-color: #ff3401;
+      border-color: #ff3401;
+      color: #ffffff;
     }
 
     /* Main Body Styles */
@@ -131,7 +161,7 @@
       display: none;
     }
 
-   .floating-toc .menu-content {
+    .floating-toc .menu-content {
       position: absolute;
       bottom: 60px;
       right: 0;
@@ -193,67 +223,69 @@
 
     @media (max-width: 520px) {
       .nav-menu a {
-        margin: 0 4px;
-        font-size: 14px;
+        padding: 8px 10px;
+        font-size: 11px;
       }
     }
 </style>
 </head>
 <body>
 
-</p>
-
-<nav class="nav-menu">
-   <p> <a href="index.html" class="active">Inicio</a> </p>  
-    <a href="millennials-muertos.html">Millennials Muertos</a> | 
-    <a href="reino-animal.html">Reino Animal</a> | 
-    <a href="bienes-decomisados.html">Bienes Decomisados</a>
+  <nav class="nav-menu" aria-label="Navegación principal">
+    <div class="nav-menu-top">
+      <a href="index.html">Inicio</a>
+    </div>
+    <div class="nav-menu-books">
+      <a href="millennials-muertos.html">Millennials Muertos</a>
+      <a href="reino-animal.html">Reino Animal</a>
+      <a href="bienes-decomisados.html" class="active">Bienes Decomisados</a>
+    </div>
   </nav>
 
   <p style="text-align: center; border-top: 2px solid #000; border-bottom: 2px solid #000; padding: 15px 0; margin-top: 2em; margin-bottom: 2em;">
-  <strong style="font-size: 2em;">Bienes Decomisados</strong>
-</p>
+    <strong style="font-size: 2em;">Bienes Decomisados</strong>
+  </p>
   <br>
-      <p style="text-align: right; font-size: 15px;"><em>Para quienes cruzan,</em></p>
+  <p style="text-align: right; font-size: 15px;"><em>Para quienes cruzan,</em></p>
   <p style="text-align: right; font-size: 15px;"><em>y para quienes miran.</em></p>
   <br>
 
-<p style="text-align: center; font-size: 24px;"><strong>Form CBP-RA-14 · Disposition of Retained Property</strong></p>
-<p style="text-align: center; font-size: 24px;">☐  Retain        ☐  Destroy        ☐  Return</p>
-<p style="text-align: center; font-size: 24px;"><em>—Formulario del Almacén de Propiedad Retenida</em></p>
-<br>
+  <p style="text-align: center; font-size: 24px;"><strong>Form CBP-RA-14 · Disposition of Retained Property</strong></p>
+  <p style="text-align: center; font-size: 24px;">☐  Retain        ☐  Destroy        ☐  Return</p>
+  <p style="text-align: center; font-size: 24px;"><em>—Formulario del Almacén de Propiedad Retenida</em></p>
+  <br>
 
-<p style="text-align: center; font-size: 24px;"><strong>ÍNDICE</strong></p>
-<p><strong>PRIMERA PARTE: CÉDULAS</strong></p>
-<p>1. El imán</p>
-<p>2. Catorce guayabas</p>
-<p>3. Una nota en tinta azul</p>
-<p>4. El libro al revés</p>
-<p>5. Return</p>
-    <br>
-<p><strong>SEGUNDA PARTE: FUEGO DE SIMULACRO</strong></p>
-<p>6. El reverso de los formularios</p>
-<p>7. Primer relato: La señora del canasto</p>
-<p>8. Segundo relato: El que lee los nombres</p>
-<p>9. Tercer relato: El cubo de agua</p>
-<p>10. Cuatro días</p>
-    <br>
-<p><strong>TERCERA PARTE: SIN FECHA</strong></p>
-<p>11. Un cuaderno nuevo</p>
-<p>12. La Casa del Migrante</p>
-<p>13. Tomás</p>
-<p>14. Instrucciones</p>
-<p>15. La tinta azul</p>
-    <br>
-<p><strong>CUARTA PARTE: CUESTIONARIO</strong></p>
-<p>16. La tercera casilla</p></p>
-<p>17. Lo que se devuelve</p>
-<p>18. El inspector</p>
-<p>19. Mexicana
+  <p style="text-align: center; font-size: 24px;"><strong>ÍNDICE</strong></p>
+  <p><strong>PRIMERA PARTE: CÉDULAS</strong></p>
+  <p>1. El imán</p>
+  <p>2. Catorce guayabas</p>
+  <p>3. Una nota en tinta azul</p>
+  <p>4. El libro al revés</p>
+  <p>5. Return</p>
+  <br>
+  <p><strong>SEGUNDA PARTE: FUEGO DE SIMULACRO</strong></p>
+  <p>6. El reverso de los formularios</p>
+  <p>7. Primer relato: La señora del canasto</p>
+  <p>8. Segundo relato: El que lee los nombres</p>
+  <p>9. Tercer relato: El cubo de agua</p>
+  <p>10. Cuatro días</p>
+  <br>
+  <p><strong>TERCERA PARTE: SIN FECHA</strong></p>
+  <p>11. Un cuaderno nuevo</p>
+  <p>12. La Casa del Migrante</p>
+  <p>13. Tomás</p>
+  <p>14. Instrucciones</p>
+  <p>15. La tinta azul</p>
+  <br>
+  <p><strong>CUARTA PARTE: CUESTIONARIO</strong></p>
+  <p>16. La tercera casilla</p>
+  <p>17. Lo que se devuelve</p>
+  <p>18. El inspector</p>
+  <p>19. Mexicana</p>
 
-<br><br>
+  <br><br>
     
- <hr style="border: none; border-top: 2px solid #000; margin-bottom: 2em;">
+  <hr style="border: none; border-top: 2px solid #000; margin-bottom: 2em;">
   <footer>
     <p>Disfruta la lectura</p>
     <p>Todos los derechos reservados: ©crank.mx ©flc</p>
@@ -262,5 +294,3 @@
 
 </body>
 </html>
-
-
