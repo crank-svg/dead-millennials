@@ -92,6 +92,7 @@
       max-width: 720px;
       margin: 40px auto;
       padding: 0 20px;
+      color: #111111;
       font-family: Georgia, serif;
       font-size: 18px;
       line-height: 1.65;
@@ -116,6 +117,7 @@
     /* Smooth Scrolling */
     html {
       scroll-behavior: smooth;
+      scrollbar-gutter: stable;
     }
 
     /* Internal Table of Contents Styles */
@@ -180,7 +182,7 @@
 
     .floating-toc .menu-content {
       position: absolute;
-      bottom: 60px;
+      bottom: 64px;
       right: 0;
       background-color: white;
       border: 1px solid #ccc;
@@ -188,8 +190,11 @@
       border-radius: 8px;
       box-shadow: 0 4px 15px rgba(0,0,0,0.2);
       width: 200px;
-      max-height: calc(100vh - 160px);
+      max-height: calc(100vh - 165px);
+      max-height: calc(100dvh - 165px);
       overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      overscroll-behavior: contain;
       display: flex;
       flex-direction: column;
       gap: 10px;
@@ -239,6 +244,12 @@
     }
 
     @media (max-width: 520px) {
+      body {
+        margin: 24px auto;
+        font-size: 17px;
+        text-align: left;
+      }
+
       .nav-menu a {
         padding: 8px 10px;
         font-size: 11px;
@@ -246,7 +257,7 @@
     }
 </style>
 </head>
-<body>
+<body id="top">
 
   <nav class="nav-menu" aria-label="Navegación principal">
     <div class="nav-menu-top">
@@ -259,11 +270,11 @@
     </div>
   </nav>
 
- <p style="text-align: center; border-top: 2px solid #000; border-bottom: 2px solid #000; padding: 15px 0; margin-top: 2em; margin-bottom: 2em;">
-  <strong style="font-size: 2em;">Millennials Muertos</strong>
-</p>
+  <p style="text-align: center; border-top: 2px solid #000; border-bottom: 2px solid #000; padding: 15px 0; margin-top: 2em; margin-bottom: 2em;">
+    <strong style="font-size: 2em;">Millennials Muertos</strong>
+  </p>
 	
- <!-- Internal Table of Contents -->
+  <!-- Internal Table of Contents -->
   <div class="toc">
     <p>Índice</p>
     <a href="#parte-1">Primera Parte</a> | 
@@ -274,128 +285,147 @@
     <a href="#sec-5">V</a> | 
     <a href="#sec-6">VI</a> | 
     <a href="#sec-7">VII</a> |
-	<a href="#sec-8">VIII</a> |
-	<a href="#sec-9">IX</a> |
-	<a href="#sec-10">X</a> |
+    <a href="#sec-8">VIII</a> |
+    <a href="#sec-9">IX</a> |
+    <a href="#sec-10">X</a> |
     <br><br>
     <!-- Uncomment these when you add the next parts -->
     <!-- <a href="#parte-2">Segunda Parte</a> | <a href="#sec-8">VIII</a> ... -->
   </div>
 	
-<br>
-						<p style="text-align: right; font-size: 14px;">"La ciudad te seguirá"</p>
-						<p style="text-align: right; font-size: 14px;">Cavafis</p>
-<br>
-						<p style="text-align: right; font-size: 14px;"><em>Love this city, it’s where I try</em></p>
-<p style="text-align: right; font-size: 14px;"><em>Love this city, I live my life here</em></p>
-<p style="text-align: right; font-size: 14px;"><em>Love this city, don’t ask me why</em></p>
-<p style="text-align: right; font-size: 14px;">“Metropolis”</p>
-						<p style="text-align: right; font-size: 14px;">Final OutlaW</p>
+  <br>
+  <p style="text-align: right; font-size: 14px;">"La ciudad te seguirá"</p>
+  <p style="text-align: right; font-size: 14px;">Cavafis</p>
+  <br>
+  <p style="text-align: right; font-size: 14px;"><em>Love this city, it’s where I try</em></p>
+  <p style="text-align: right; font-size: 14px;"><em>Love this city, I live my life here</em></p>
+  <p style="text-align: right; font-size: 14px;"><em>Love this city, don’t ask me why</em></p>
+  <p style="text-align: right; font-size: 14px;">“Metropolis”</p>
+  <p style="text-align: right; font-size: 14px;">Final OutlaW</p>
 
-<br><br>
+  <br><br>
 
-<p id="parte-1" style="text-align: center; font-size: 24px;"><strong>PRIMERA PARTE</strong></p>
-<br>
-	<p style="text-align: right; font-size: 14px;">"Why do they like every house better than their home?"</p>
-						<p style="text-align: right; font-size: 14px;">C.S. Lewis</p>
-<br>
-	<p style="text-align: right; font-size: 14px;"><em>Make ‘em wash a space in town for the lead</em></p>
-	<p style="text-align: right; font-size: 14px;">“The Greatest”</p>
-	<p style="text-align: right; font-size: 14px;">Cat Power</p>
-<br>	
-<!-- I -->
-<section id="sec-1">
-	<p style="text-align: center; font-size: 22px;"><strong>I</strong></p>
-<p><em>Ciudad de México, 19 de septiembre de 1985.</em></p>
-<br>
-<p>La tierra recordó antes que ellos.</p>
-	<p>Recordó como recuerdan los seres antiguos: con el cuerpo, con la sintaxis hundida en los huesos, con placas tectónicas rechinando los dientes bajo un valle que alguna vez fue lago. Los aztecas lo sabían. Construyeron Tenochtitlán sobre el agua y le llamaron hogar, y los españoles enterraron el agua y le llamaron progreso, y ahora, trescientos años después, la ciudad se hundía, siempre se había hundido, siempre se hundiría, y esa mañana particular de jueves de septiembre, la tierra decidió decirlo en voz alta.
-	A las 7:19 a.m., la placa de Cocos se deslizó debajo de la placa Norteamericana con la indiferencia ciega de un dios que da vueltas en la cama mientras duerme.
-	El temblor duró ciento veinte segundos. Dos minutos durante los cuales la ciudad —esa metrópolis imposible, extendida y contradictoria en ese momento de la historia de más de catorce millones de almas— se dobló, se meció, se rompió y cayó. Dos minutos durante los cuales los hospitales colapsaron sobre los enfermos, las escuelas sobre los jóvenes, las torres de departamentos sobre los que aún dormían. El Hotel Regis se desmoronó. El edificio Nuevo León, en Tlatelolco, se plegó sobre sí mismo como un acordeón de papel, piso tras piso tras piso, comprimiendo vidas hasta convertirlas en estrato geológico. Murieron más de diez mil personas —esa es la cifra oficial, que todos saben es una mentira calibrada para la conveniencia política.</p>
-	<p>Pero esta novela no empieza con los muertos.</p>
-	<p>Empieza con los que estaban a punto de nacer.<sup style="font-size: 12px;">1</sup></p>
-<br>
-<p><sup style="font-size: 12px;">1</sup> El narrador, que lleva meses hurgando en los archivos del 85, ha aprendido una cosa: los muertos no se cuentan con estadísticas. Se cuentan con los vivos que quedan. Por eso esta novela no empieza con los cadáveres bajo el Regis. Empieza con las vidas que flotaban en el líquido amniótico esa mañana, escuchando el temblor a través de la pared del vientre materno, registrando en algún lugar profundo de su memoria celular la frecuencia exacta de un mundo que se rompe. Esa frecuencia, décadas después, seguirá sonando en los huesos de los que nacieron del escombro. Y ellos, sin saberlo, pasarán la vida tratando de traducirla. Eso no es una metáfora. Es geología. La memoria del terremoto se incoa en el cuerpo como el mercurio en el pescado: no se ve, pero ahí está. Y los que estábamos por nacer ese día la llevamos dentro. El narrador no está exento. Por eso escribe con las manos temblando. Por eso a veces las mayúsculas se desalinean. Por eso esta nota al pie no es una digresión, sino un temblor, una pausa que dura ciento veinte segundos. El único testimonio fiable de lo que esta novela intenta decir: que el origen no es un lugar sino un temblor. Y que el narrador, aunque parezca invisible, aquí está.</p>
- <!-- End of text for Section I -->
- <div style="text-align: center; margin-top: 40px;">
-        <a href="#top" style="color: #ff3401; font-weight: bold; text-decoration: none;">↑ Volver al inicio</a>
+  <p id="parte-1" style="text-align: center; font-size: 24px;"><strong>PRIMERA PARTE</strong></p>
+  <br>
+  <p style="text-align: right; font-size: 14px;">"Why do they like every house better than their home?"</p>
+  <p style="text-align: right; font-size: 14px;">C.S. Lewis</p>
+  <br>
+  <p style="text-align: right; font-size: 14px;"><em>Make ‘em wash a space in town for the lead</em></p>
+  <p style="text-align: right; font-size: 14px;">“The Greatest”</p>
+  <p style="text-align: right; font-size: 14px;">Cat Power</p>
+  <br>	
+
+  <!-- I -->
+  <section id="sec-1">
+    <p style="text-align: center; font-size: 22px;"><strong>I</strong></p>
+    <p><em>Ciudad de México, 19 de septiembre de 1985.</em></p>
+    <br>
+    <p>La tierra recordó antes que ellos.</p>
+    <p>Recordó como recuerdan los seres antiguos: con el cuerpo, con la sintaxis hundida en los huesos, con placas tectónicas rechinando los dientes bajo un valle que alguna vez fue lago. Los aztecas lo sabían. Construyeron Tenochtitlán sobre el agua y le llamaron hogar, y los españoles enterraron el agua y le llamaron progreso, y ahora, trescientos años después, la ciudad se hundía, siempre se había hundido, siempre se hundiría, y esa mañana particular de jueves de septiembre, la tierra decidió decirlo en voz alta.
+    A las 7:19 a.m., la placa de Cocos se deslizó debajo de la placa Norteamericana con la indiferencia ciega de un dios que da vueltas en la cama mientras duerme.
+    El temblor duró ciento veinte segundos. Dos minutos durante los cuales la ciudad —esa metrópolis imposible, extendida y contradictoria en ese momento de la historia de más de catorce millones de almas— se dobló, se meció, se rompió y cayó. Dos minutos durante los cuales los hospitales colapsaron sobre los enfermos, las escuelas sobre los jóvenes, las torres de departamentos sobre los que aún dormían. El Hotel Regis se desmoronó. El edificio Nuevo León, en Tlatelolco, se plegó sobre sí mismo como un acordeón de papel, piso tras piso tras piso, comprimiendo vidas hasta convertirlas en estrato geológico. Murieron más de diez mil personas —esa es la cifra oficial, que todos saben es una mentira calibrada para la conveniencia política.</p>
+    <p>Pero esta novela no empieza con los muertos.</p>
+    <p>Empieza con los que estaban a punto de nacer.<sup style="font-size: 12px;">1</sup></p>
+    <br>
+    <p><sup style="font-size: 12px;">1</sup> El narrador, que lleva meses hurgando en los archivos del 85, ha aprendido una cosa: los muertos no se cuentan con estadísticas. Se cuentan con los vivos que quedan. Por eso esta novela no empieza con los cadáveres bajo el Regis. Empieza con las vidas que flotaban en el líquido amniótico esa mañana, escuchando el temblor a través de la pared del vientre materno, registrando en algún lugar profundo de su memoria celular la frecuencia exacta de un mundo que se rompe. Esa frecuencia, décadas después, seguirá sonando en los huesos de los que nacieron del escombro. Y ellos, sin saberlo, pasarán la vida tratando de traducirla. Eso no es una metáfora. Es geología. La memoria del terremoto se incoa en el cuerpo como el mercurio en el pescado: no se ve, pero ahí está. Y los que estábamos por nacer ese día la llevamos dentro. El narrador no está exento. Por eso escribe con las manos temblando. Por eso a veces las mayúsculas se desalinean. Por eso esta nota al pie no es una digresión, sino un temblor, una pausa que dura ciento veinte segundos. El único testimonio fiable de lo que esta novela intenta decir: que el origen no es un lugar sino un temblor. Y que el narrador, aunque parezca invisible, aquí está.</p>
+    <!-- End of text for Section I -->
+    <div style="text-align: center; margin-top: 40px;">
+      <a href="#top" style="color: #ff3401; font-weight: bold; text-decoration: none;">↑ Volver al inicio</a>
     </div>
-</section> <!-- CLOSE THE SECTION HERE -->
-	<br>
-<br>
-			<section id="sec-2">
-	<p style="text-align: center; font-size: 22px;"><strong>II</strong></p>
-<p>En algún lugar de la Colonia Roma —en uno de esos edificios que sobrevivieron, que quedaron agrietados y humillados pero en pie, su fachada marcada con los jeroglíficos del colapso estructural— una mujer llamada Consuelo Domínguez Partida se aferró al marco de una puerta y pensó, con esa claridad prístina que otorga el terror: tengo cuatro meses de embarazo y voy a morir en un marco de puerta.</p>
-<p>No murió.</p>
-<p>Su hija nacería en febrero de 1986, y la llamaría Dulce, aunque la niña después insistiría en que la llamaran Sweet, porque había leído en algún lado que la traducción era el primer acto de rebeldía, y se lo creyó, como solo alguien criado entre las ruinas de algo magnífico puede creer en el poder transformador de renombrar las cosas.</p>
-<p>Pero eso es después.</p>
-<p>La mañana del temblor, Consuelo sobrevivió quedándose exactamente donde estaba, atrincherada en el marco mientras el edificio gemía y vomitaba yeso. Cuando el movimiento cesó, bajó cuatro pisos por una escalera envuelta en polvo blanco y salió a una calle que no reconoció. No porque la calle hubiera cambiado —aunque sí había cambiado, radical e irreversiblemente— sino porque algo en la gramática de su percepción se había desplazado. La ciudad en la que pisó ya no era la ciudad que había conocido. Era una ciudad sorprendida en una mentira, una ciudad cuyo mito fundacional —<em>somos sólidos, somos modernos, somos estables</em>— había quedado expuesto como ficción arquitectónica.</p>
-<p>Y en las semanas que siguieron, mientras el gobierno de Miguel de la Madrid demostraba ser catastróficamente incapaz de responder —enviando soldados a custodiar los escombros de edificios gubernamentales en lugar de desenterrar sobrevivientes de entre los restos de sus casas— algo más ocurrió. Algo que todo historiador del México moderno citará, y que muy pocos explicarán adecuadamente.</p>
-<p>La gente se organizó sola.</p>
-<p>Sin dirección, sin líderes, sin permiso, los habitantes de la Ciudad de México se convirtieron en una sociedad de ayuda mutua de más de catorce millones de personas. Sacaron cuerpos de los escombros con las manos. Instalaron refugios en los parques. Formaron brigadas. Descubrieron, en el espacio negativo que dejó la ausencia del Estado, que eran capaces de construir algo que el Estado nunca les había ofrecido: una solidaridad funcional.</p>
-<p>Consuelo estaba entre ellos. Cuatro meses embarazada, cubierta de polvo, se unió a una cadena humana que pasaba cubetas con escombros en la Colonia Juárez y no paró durante once horas. Después diría que su hija nació politizada —que el temblor le había entrado por la piel y se había asentado en el líquido amniótico, y que Sweet pasó los cinco meses restantes de gestación marinando en memoria sísmica.</p>
-<p>Era, por supuesto, una metáfora. Pero en la Ciudad de México, las metáforas tienen la molesta costumbre de ser literalmente ciertas.<sup style="font-size: 12px;">2</sup></p>
-<br>
-<p><sup style="font-size: 12px;">2</sup> El narrador, que ya ha visto a Sweet caminar por los pasillos de la Facultad de Filosofía y Letras con un ejemplar de Benjamin bajo el brazo, sabe que esa memoria sísmica no es una metáfora. Es un dato. Más de quince años después del temblor, cuando Sweet se pare frente al <em>Cuadrado negro</em> de Malévich en una pantalla de aula universitaria, su mano no temblará. Su pulso, sí. Porque el cuerpo no olvida. Porque el líquido amniótico de Consuelo registró la frecuencia de la tierra moviéndose, y esa frecuencia se alojó en algún lugar del sistema nervioso de la niña que aún no había abierto los ojos. Sweet no sabe esto. Cree que eligió estudiar grietas por razones intelectuales. Cree que su tesis sobre el deterioro material de las pinturas es un proyecto académico. El narrador, que ya ha visto los archivos personales de todos los personajes de esta novela, sabe que ninguna elección es accidental. Los cuerpos eligen por nosotros. La ciudad elige por nosotros. Los muertos, también lo hacen. Por eso esta nota al pie no es una nota al pie. Es un primer informe de laboratorio de la memoria. Resultado: positivo. La paciente ha estado marinando en sismología desde antes de nacer. Síntomas: una tendencia irresistible a pararse frente a las superficies y preguntarse qué hay debajo. Tratamiento: ninguna farmacopea ha sido diseñada para curar la conciencia de la falla geológica. Solo queda escribir. O leer. O sentarse en una mesa los sábados y comer mole mientras la conversación vibra en la misma frecuencia que la placa de Cocos. El narrador, que se ha sometido a este tratamiento durante años, puede certificar que no funciona. No cura nada. Pero hace que el temblor sea soportable. Y eso, en esta ciudad, es el único milagro que podemos permitirnos.</p>
- <!-- End of text for Section II -->
-  <div style="text-align: center; margin-top: 40px;">
-        <a href="#top" style="color: #ff3401; font-weight: bold; text-decoration: none;">↑ Volver al inicio</a>
+  </section> <!-- CLOSE THE SECTION HERE -->
+  <br>
+  <br>
+
+  <section id="sec-2">
+    <p style="text-align: center; font-size: 22px;"><strong>II</strong></p>
+    <p>En algún lugar de la Colonia Roma —en uno de esos edificios que sobrevivieron, que quedaron agrietados y humillados pero en pie, su fachada marcada con los jeroglíficos del colapso estructural— una mujer llamada Consuelo Domínguez Partida se aferró al marco de una puerta y pensó, con esa claridad prístina que otorga el terror: tengo cuatro meses de embarazo y voy a morir en un marco de puerta.</p>
+    <p>No murió.</p>
+    <p>Su hija nacería en febrero de 1986, y la llamaría Dulce, aunque la niña después insistiría en que la llamaran Sweet, porque había leído en algún lado que la traducción era el primer acto de rebeldía, y se lo creyó, como solo alguien criado entre las ruinas de algo magnífico puede creer en el poder transformador de renombrar las cosas.</p>
+    <p>Pero eso es después.</p>
+    <p>La mañana del temblor, Consuelo sobrevivió quedándose exactamente donde estaba, atrincherada en el marco mientras el edificio gemía y vomitaba yeso. Cuando el movimiento cesó, bajó cuatro pisos por una escalera envuelta en polvo blanco y salió a una calle que no reconoció. No porque la calle hubiera cambiado —aunque sí había cambiado, radical e irreversiblemente— sino porque algo en la gramática de su percepción se había desplazado. La ciudad en la que pisó ya no era la ciudad que había conocido. Era una ciudad sorprendida en una mentira, una ciudad cuyo mito fundacional —<em>somos sólidos, somos modernos, somos estables</em>— había quedado expuesto como ficción arquitectónica.</p>
+    <p>Y en las semanas que siguieron, mientras el gobierno de Miguel de la Madrid demostraba ser catastróficamente incapaz de responder —enviando soldados a custodiar los escombros de edificios gubernamentales en lugar de desenterrar sobrevivientes de entre los restos de sus casas— algo más ocurrió. Algo que todo historiador del México moderno citará, y que muy pocos explicarán adecuadamente.</p>
+    <p>La gente se organizó sola.</p>
+    <p>Sin dirección, sin líderes, sin permiso, los habitantes de la Ciudad de México se convirtieron en una sociedad de ayuda mutua de más de catorce millones de personas. Sacaron cuerpos de los escombros con las manos. Instalaron refugios en los parques. Formaron brigadas. Descubrieron, en el espacio negativo que dejó la ausencia del Estado, que eran capaces de construir algo que el Estado nunca les había ofrecido: una solidaridad funcional.</p>
+    <p>Consuelo estaba entre ellos. Cuatro meses embarazada, cubierta de polvo, se unió a una cadena humana que pasaba cubetas con escombros en la Colonia Juárez y no paró durante once horas. Después diría que su hija nació politizada —que el temblor le había entrado por la piel y se había asentado en el líquido amniótico, y que Sweet pasó los cinco meses restantes de gestación marinando en memoria sísmica.</p>
+    <p>Era, por supuesto, una metáfora. Pero en la Ciudad de México, las metáforas tienen la molesta costumbre de ser literalmente ciertas.<sup style="font-size: 12px;">2</sup></p>
+    <br>
+    <p><sup style="font-size: 12px;">2</sup> El narrador, que ya ha visto a Sweet caminar por los pasillos de la Facultad de Filosofía y Letras con un ejemplar de Benjamin bajo el brazo, sabe que esa memoria sísmica no es una metáfora. Es un dato. Más de quince años después del temblor, cuando Sweet se pare frente al <em>Cuadrado negro</em> de Malévich en una pantalla de aula universitaria, su mano no temblará. Su pulso, sí. Porque el cuerpo no olvida. Porque el líquido amniótico de Consuelo registró la frecuencia de la tierra moviéndose, y esa frecuencia se alojó en algún lugar del sistema nervioso de la niña que aún no había abierto los ojos. Sweet no sabe esto. Cree que eligió estudiar grietas por razones intelectuales. Cree que su tesis sobre el deterioro material de las pinturas es un proyecto académico. El narrador, que ya ha visto los archivos personales de todos los personajes de esta novela, sabe que ninguna elección es accidental. Los cuerpos eligen por nosotros. La ciudad elige por nosotros. Los muertos, también lo hacen. Por eso esta nota al pie no es una nota al pie. Es un primer informe de laboratorio de la memoria. Resultado: positivo. La paciente ha estado marinando en sismología desde antes de nacer. Síntomas: una tendencia irresistible a pararse frente a las superficies y preguntarse qué hay debajo. Tratamiento: ninguna farmacopea ha sido diseñada para curar la conciencia de la falla geológica. Solo queda escribir. O leer. O sentarse en una mesa los sábados y comer mole mientras la conversación vibra en la misma frecuencia que la placa de Cocos. El narrador, que se ha sometido a este tratamiento durante años, puede certificar que no funciona. No cura nada. Pero hace que el temblor sea soportable. Y eso, en esta ciudad, es el único milagro que podemos permitirnos.</p>
+    <!-- End of text for Section II -->
+    <div style="text-align: center; margin-top: 40px;">
+      <a href="#top" style="color: #ff3401; font-weight: bold; text-decoration: none;">↑ Volver al inicio</a>
     </div>
-			</section>
-				<br>
-	<section id="sec-3">
-			<p style="text-align: center; font-size: 22px;"><strong>III</strong></p>
-	<p>Tres cuadras al este y catorce meses después, en una vecindad de la Colonia Doctores —de esos patios interiores rodeados de departamentos angostos donde el sonido viaja con la indiscreción democrática del transporte público— nació un niño llamado Agosto en abril de 1987.</p>
-<p>Su madre, Rosario, había elegido el nombre con anticipación y no lo explicaba. Agosto. Un mes de calor y pesadez, de tardes lentas y promesa de lluvia. Su padre, cuyo nombre Rosario trataba como información clasificada, estaba ausente del modo total y corriente que los padres en la Colonia Doctores solían estarlo —no de una manera dramática, ni trágica, sino con la plenitud banal de un camión que simplemente nunca llega y que, al cabo de un rato, dejas de esperar.</p>
-<p>La vecindad donde Agosto pasó sus primeros años era un museo de la urbanidad mexicana en corte transversal. En la planta baja había una tortillería cuya prensa mecánica iniciaba su golpeteo rítmico a las cinco de la mañana, dándole un latido al edificio. A un lado, una mujer llamada Doña Carmen vendía periódicos, billetes de lotería y consejos, y consideraba los tres productos igualmente especulativos. Arriba, en doce departamentos dispuestos alrededor del patio como celdas alrededor de un claustro, vivían mecánicos, costureras y un luchador retirado llamado El Cóndor de Tacubaya, que nunca había estado en Tacubaya y cuyas rodillas predecían la lluvia con mayor precisión que el Servicio Meteorológico Nacional.</p>
-<p>El patio mismo era un espacio común. Los niños jugaban allí, los viejos discutían allí, las mujeres tendían la ropa allí en geometrías desafiantes de color —los azules desteñidos y los rojos persistentes de prendas que habían sobrevivido a más ciclos de lavado que la economía a devaluaciones. Fue en ese patio donde Agosto peleó por primera vez, a los cinco años, contra un niño llamado Beto que le había quitado su canica —la buena, la de ojo de buey, la que tenía una espiral azul adentro— y fue allí donde El Cóndor de Tacubaya, observando desde su silla de plástico, le dijo a Rosario: “Su hijo pelea mal, pero pelea. Tráigalo al gimnasio.”</p>
-<p>El gimnasio era el Gimnasio Herradura, en la calle Doctor Lavista, un segundo piso arriba de una refaccionaria de autos donde el olor a aceite de motor subía por las duelas y se mezclaba con el olor a sudor, a cuero, y algo más, algo químico y antiguo que Agosto después identificaría como el olor de la desesperación controlada. El gimnasio lo manejaba un hombre llamado Maestro Cisneros, que había entrenado a dos campeones nacionales y a un suplente olímpico, y que creía, con una convicción rayana en la teología, que el boxeo no era violencia sino gramática: un lenguaje estructurado del cuerpo donde cada golpe era una cláusula y cada combinación una oración, y la pelea misma una narrativa cuyo significado solo podía entenderse después de la campana final.</p>
-<p>Agosto no fue bueno al principio. Era pequeño para su edad, y sus reflejos estaban calibrados para el patio, para la improvisación caótica de la pelea callejera, no para la arquitectura disciplinada del ring. Pero el Maestro Cisneros vio algo —o dijo haber visto algo, que en la mitología del boxeo es la misma cosa— y así que Agosto entrenó. Tres días a la semana, luego cinco. Soga, sombra, costal pesado, costal de velocidad, sparring. Aprendió a mantener las manos arriba y la barbilla abajo. Aprendió a respirar por la nariz cuando tenía miedo. Aprendió que el cuerpo, bien entrenado, podía convertirse en una forma de argumento.</p>
-<p>Apenas tenía ocho años.<sup style="font-size: 12px;">3</sup></p>
-	<br>
-<p><sup style="font-size: 12px;">3</sup> El narrador, que ha pasado agotadoras horas en ese gimnasio, sentado en una banca de madera mientras los guantes golpeaban el costal con la regularidad de un metrónomo defectuoso, puede confirmar una cosa: la gramática no se enseña. Se encarna. El Maestro Cisneros no explicaba la diferencia entre un jab y un cross. La demostraba. Y el cuerpo de Agosto, ese cuerpo pequeño y todavía descoordinado que cargaría con la ausencia de un padre, con la furia de un barrio y con la pregunta de un amigo desaparecido, fue absorbiendo la gramática golpe por golpe. No la gramática del boxeo. Pero sí la gramática de la resistencia. La que no se aprende en los libros. La que se aprende en el patio, en la vecindad, en la calle donde el sonido viaja con la indiscreción democrática de un lugar donde nadie tiene privacidad y, por lo tanto, todos tienen testimonio. Doña Carmen veía todo desde su puesto de periódicos. El Cóndor de Tacubaya veía todo desde su silla de plástico. La vecindad entera era un ojo colectivo, una retina de doce departamentos que registraba cada golpe, cada caída, cada vez que un niño se levantaba después de perder su canica. Esa retina es la que Agosto llevaría consigo a Princeton, a la Secretaría de Relaciones Exteriores, a Damasco. No la memoria muscular de la pelea, sino la memoria celular de ser visto. De que alguien, siempre, estaba mirando. Por eso, cuando años después Kimmy le mostrara su pared con la frase de Don Refugio, una frase que aún no se puede revelar, Agosto entendería. No porque lo hubiera leído, sino porque lo había vivido. Porque en la Doctores, la mirada de los vecinos era la única infraestructura que funcionaba. Y esa infraestructura, aunque ningún censo la registrara, seguía en pie. Como el edificio. Como el patio. Como la prensa de la tortillería que nunca dejaba de latir. El narrador, que ha estado en ese patio, puede oírlo todavía. No es una metáfora. Es un latido. Y los que crecieron escuchándolo, conocen muy bien la textura de esos sonidos.</p>
-	 <!-- End of text for Section III -->
- <div style="text-align: center; margin-top: 40px;">
-        <a href="#top" style="color: #ff3401; font-weight: bold; text-decoration: none;">↑ Volver al inicio</a>
+  </section>
+  <br>
+
+  <section id="sec-3">
+    <p style="text-align: center; font-size: 22px;"><strong>III</strong></p>
+    <p>Tres cuadras al este y catorce meses después, en una vecindad de la Colonia Doctores —de esos patios interiores rodeados de departamentos angostos donde el sonido viaja con la indiscreción democrática del transporte público— nació un niño llamado Agosto en abril de 1987.</p>
+    <p>Su madre, Rosario, había elegido el nombre con anticipación y no lo explicaba. Agosto. Un mes de calor y pesadez, de tardes lentas y promesa de lluvia. Su padre, cuyo nombre Rosario trataba como información clasificada, estaba ausente del modo total y corriente que los padres en la Colonia Doctores solían estarlo —no de una manera dramática, ni trágica, sino con la plenitud banal de un camión que simplemente nunca llega y que, al cabo de un rato, dejas de esperar.</p>
+    <p>La vecindad donde Agosto pasó sus primeros años era un museo de la urbanidad mexicana en corte transversal. En la planta baja había una tortillería cuya prensa mecánica iniciaba su golpeteo rítmico a las cinco de la mañana, dándole un latido al edificio. A un lado, una mujer llamada Doña Carmen vendía periódicos, billetes de lotería y consejos, y consideraba los tres productos igualmente especulativos. Arriba, en doce departamentos dispuestos alrededor del patio como celdas alrededor de un claustro, vivían mecánicos, costureras y un luchador retirado llamado El Cóndor de Tacubaya, que nunca había estado en Tacubaya y cuyas rodillas predecían la lluvia con mayor precisión que el Servicio Meteorológico Nacional.</p>
+    <p>El patio mismo era un espacio común. Los niños jugaban allí, los viejos discutían allí, las mujeres tendían la ropa allí en geometrías desafiantes de color —los azules desteñidos y los rojos persistentes de prendas que habían sobrevivido a más ciclos de lavado que la economía a devaluaciones. Fue en ese patio donde Agosto peleó por primera vez, a los cinco años, contra un niño llamado Beto que le había quitado su canica —la buena, la de ojo de buey, la que tenía una espiral azul adentro— y fue allí donde El Cóndor de Tacubaya, observando desde su silla de plástico, le dijo a Rosario: “Su hijo pelea mal, pero pelea. Tráigalo al gimnasio.”</p>
+    <p>El gimnasio era el Gimnasio Herradura, en la calle Doctor Lavista, un segundo piso arriba de una refaccionaria de autos donde el olor a aceite de motor subía por las duelas y se mezclaba con el olor a sudor, a cuero, y algo más, algo químico y antiguo que Agosto después identificaría como el olor de la desesperación controlada. El gimnasio lo manejaba un hombre llamado Maestro Cisneros, que había entrenado a dos campeones nacionales y a un suplente olímpico, y que creía, con una convicción rayana en la teología, que el boxeo no era violencia sino gramática: un lenguaje estructurado del cuerpo donde cada golpe era una cláusula y cada combinación una oración, y la pelea misma una narrativa cuyo significado solo podía entenderse después de la campana final.</p>
+    <p>Agosto no fue bueno al principio. Era pequeño para su edad, y sus reflejos estaban calibrados para el patio, para la improvisación caótica de la pelea callejera, no para la arquitectura disciplinada del ring. Pero el Maestro Cisneros vio algo —o dijo haber visto algo, que en la mitología del boxeo es la misma cosa— y así que Agosto entrenó. Tres días a la semana, luego cinco. Soga, sombra, costal pesado, costal de velocidad, sparring. Aprendió a mantener las manos arriba y la barbilla abajo. Aprendió a respirar por la nariz cuando tenía miedo. Aprendió que el cuerpo, bien entrenado, podía convertirse en una forma de argumento.</p>
+    <p>Apenas tenía ocho años.<sup style="font-size: 12px;">3</sup></p>
+    <br>
+    <p><sup style="font-size: 12px;">3</sup> El narrador, que ha pasado agotadoras horas en ese gimnasio, sentado en una banca de madera mientras los guantes golpeaban el costal con la regularidad de un metrónomo defectuoso, puede confirmar una cosa: la gramática no se enseña. Se encarna. El Maestro Cisneros no explicaba la diferencia entre un jab y un cross. La demostraba. Y el cuerpo de Agosto, ese cuerpo pequeño y todavía descoordinado que cargaría con la ausencia de un padre, con la furia de un barrio y con la pregunta de un amigo desaparecido, fue absorbiendo la gramática golpe por golpe. No la gramática del boxeo. Pero sí la gramática de la resistencia. La que no se aprende en los libros. La que se aprende en el patio, en la vecindad, en la calle donde el sonido viaja con la indiscreción democrática de un lugar donde nadie tiene privacidad y, por lo tanto, todos tienen testimonio. Doña Carmen veía todo desde su puesto de periódicos. El Cóndor de Tacubaya veía todo desde su silla de plástico. La vecindad entera era un ojo colectivo, una retina de doce departamentos que registraba cada golpe, cada caída, cada vez que un niño se levantaba después de perder su canica. Esa retina es la que Agosto llevaría consigo a Princeton, a la Secretaría de Relaciones Exteriores, a Damasco. No la memoria muscular de la pelea, sino la memoria celular de ser visto. De que alguien, siempre, estaba mirando. Por eso, cuando años después Kimmy le mostrara su pared con la frase de Don Refugio, una frase que aún no se puede revelar, Agosto entendería. No porque lo hubiera leído, sino porque lo había vivido. Porque en la Doctores, la mirada de los vecinos era la única infraestructura que funcionaba. Y esa infraestructura, aunque ningún censo la registrara, seguía en pie. Como el edificio. Como el patio. Como la prensa de la tortillería que nunca dejaba de latir. El narrador, que ha estado en ese patio, puede oírlo todavía. No es una metáfora. Es un latido. Y los que crecieron escuchándolo, conocen muy bien la textura de esos sonidos.</p>
+    <!-- End of text for Section III -->
+    <div style="text-align: center; margin-top: 40px;">
+      <a href="#top" style="color: #ff3401; font-weight: bold; text-decoration: none;">↑ Volver al inicio</a>
     </div>
-	</section>
-		<br>
-		<section id="sec-4">
-			<p style="text-align: center; font-size: 22px;"><strong>IV</strong></p>
-	<p>El mismo año en que Agosto comenzó a boxear, en una casa en Coyoacán con demasiados libros y pocos estantes, un niño llamado Aldous se puso un par de tenis de básquetbol por primera vez y entendió de inmediato que había nacido en el país equivocado.</p>
-<p>Los tenis eran Nike Air Jordan —piratas, comprados en el mercado de Tepito, con un swoosh que se curvaba en un ángulo ligeramente incorrecto— pero eso no importaba. Lo que importaba era la sensación. La sensación de amarrárselos, de pararse en ellos, de dar los primeros pasos titubeantes sobre el concreto disparejo de la entrada y percibir que el suelo se había convertido en un cómplice, no en un obstáculo.</p>
-<p>Su nombre completo era Aldous Reyes-Kowalski, producto de una madre mexicana y un padre polaco-estadounidense que había llegado a la Ciudad de México en 1979 para estudiar muralismo y se había quedado porque se enamoró —primero de la ciudad, luego de una mujer llamada Esperanza Reyes, luego de la imposibilidad de dejar cualquiera de los dos. El padre, Tom Kowalski, era un hombre largo y anguloso de Milwaukee que había jugado como ala-pívot en una pequeña universidad de División III y que conservaba, en sus cuarenta y tantos, la torpeza alargada de un cuerpo que alguna vez fue atlético y ahora servía principalmente como vehículo para una decepción académica leve.</p>
-<p>Tom había nombrado a su hijo Aldous en honor a Huxley, que era el tipo de decisión que tenía todo el sentido del mundo en el contexto de una conversación de 1983 entre dos estudiantes de posgrado tomando mezcal en la Zona Rosa, y ningún sentido en el contexto de una primaria mexicana donde el niño tenía que explicar, a diario, que no, su nombre no era Aldo, era Aldous, con la “us”, como el escritor, como <em>Un mundo feliz</em>, que ninguno de sus compañeros había leído porque tenían siete años.</p>
-<p>Aldous era alto. No simplemente alto para ser un niño mexicano —aunque lo era— sino alto en ese modo que señala una relación distinta con el espacio, una verticalidad que atrae la mirada y crea expectativa. A los diez años era el niño más alto de su escuela, y a los doce era más alto que la mayoría de los adultos que conocía, y la expectativa que esto creaba —la demanda implícita de que su cuerpo hiciera algo con toda esa estatura— se convirtió en la ansiedad organizadora de su adolescencia.</p>
-<p>Quería jugar basquetbol. En serio. En un ámbito profesional. Como jugaba Michael Jordan, o Magic Johnson, o (y aquí se notaba la influencia de su padre) Larry Bird, cuyo juego Tom Kowalski describía con la especificidad reverente de un hombre narrando una experiencia religiosa. Aldous veía partidos de la NBA en transmisiones satelitales granulosas, estudiaba las geometrías del <em>pick-and-roll</em>, practicaba su <em>crossover</em> en la entrada de su edificio hasta que los vecinos se quejaban. Era bueno. Era posiblemente muy bueno. Su entrenador de preparatoria, un exjugador semiprofesional llamado Héctor Villaseñor, le dijo a Tom Kowalski que el niño tenía “visión” —esa rara inteligencia espacial que permite a ciertos atletas percibir la cancha no como es, sino como está a punto de ser.</p>
-<p>Pero México, a principios de los noventa, no tenía infraestructura de basquetbol. Tenía ligas —amateur, semiprofesionales, organizadas a la buena de Dios— pero no había un sistema de desarrollo, una ruta clara desde una entrada de edificio en Coyoacán hasta algo parecido a una carrera. La selección nacional existía del modo en que existen muchas instituciones mexicanas: oficial, burocráticamente, pero sin el financiamiento ni la seriedad organizacional para competir al más alto nivel. Las universidades estadounidenses de manera ocasional reclutaban en México para buscar beisbolistas, a veces futbolistas, casi nunca basquetbolistas. La geografía de la oportunidad estaba desalineada con el cuerpo de Aldous, y ningún crossover podría corregirlo.</p>
-<p>Fue lo primero que Aldous aprendió sobre ser mexicano y también millennial, aunque no habría usado esa palabra, que aún no se inventaba, por eso en ese entonces solo decía que era “un mexicano de la primera generación global”: que el deseo y el talento eran necesarios pero no suficientes, que los sistemas destinados a traducir la habilidad individual en logro colectivo estaban, en su país, rotos o ausentes o diseñados para el sueño de otro.</p>
-<p>Siguió jugando de todas formas.<sup style="font-size: 12px;">4</sup></p>
-	<br>
-<p><sup style="font-size: 12px;">4</sup> El narrador, que ha visto los archivos de la CONADE y las listas de reclutamiento universitario de los noventa, puede afirmar con certeza que Aldous no estaba solo. Había cientos como él. Cientos de cuerpos altos y rápidos que se movían por las canchas de la Liga Municipal como fantasmas de un sistema que no existía. La diferencia entre Aldous y los otros no era el talento. Era la capacidad de articular la pérdida. De convertir la frustración en lenguaje. Años después, cuando escribiera un libro sobre el tema de la pérdida y el cuerpo, Aldous estaría traduciendo para todos esos cuerpos anónimos lo que ellos sentían pero no podían decir: que el país no solo no los veía, sino que había diseñado su ceguera como una forma de hacer política. No se trataba de negligencia. Sino de simple arquitectura ideológica. El sistema de desarrollo deportivo mexicano no estaba roto porque nunca había sido construido. Y esa ausencia fundacional era la condición de posibilidad de todo lo demás. Aldous lo entendió antes de tener las palabras para decirlo. Lo entendió en la cancha, en el silencio después del partido, cuando los cuarenta espectadores se iban a sus casas y él se quedaba solo bajo el aro doblado, recogiendo las pelotas. Ese silencio no era una expresión de un vacío interno. Era el sonido de un país que no sabía qué hacer con los cuerpos que producía. El narrador, que ha estado en esa cancha cuando ya todos se fueron, puede oírlo todavía. No es un lamento. Es un diagnóstico. Y los diagnósticos, en México, siempre son también sentencias de muerte. O de vida. Depende de quién los lea.</p>
-		 <!-- End of text for Section IV -->
-  <div style="text-align: center; margin-top: 40px;">
-        <a href="#top" style="color: #ff3401; font-weight: bold; text-decoration: none;">↑ Volver al inicio</a>
+  </section>
+  <br>
+
+  <section id="sec-4">
+    <p style="text-align: center; font-size: 22px;"><strong>IV</strong></p>
+    <p>El mismo año en que Agosto comenzó a boxear, en una casa en Coyoacán con demasiados libros y pocos estantes, un niño llamado Aldous se puso un par de tenis de básquetbol por primera vez y entendió de inmediato que había nacido en el país equivocado.</p>
+    <p>Los tenis eran Nike Air Jordan —piratas, comprados en el mercado de Tepito, con un swoosh que se curvaba en un ángulo ligeramente incorrecto— pero eso no importaba. Lo que importaba era la sensación. La sensación de amarrárselos, de pararse en ellos, de dar los primeros pasos titubeantes sobre el concreto disparejo de la entrada y percibir que el suelo se había convertido en un cómplice, no en un obstáculo.</p>
+    <p>Su nombre completo era Aldous Reyes-Kowalski, producto de una madre mexicana y un padre polaco-estadounidense que había llegado a la Ciudad de México en 1979 para estudiar muralismo y se había quedado porque se enamoró —primero de la ciudad, luego de una mujer llamada Esperanza Reyes, luego de la imposibilidad de dejar cualquiera de los dos. El padre, Tom Kowalski, era un hombre largo y anguloso de Milwaukee que había jugado como ala-pívot en una pequeña universidad de División III y que conservaba, en sus cuarenta y tantos, la torpeza alargada de un cuerpo que alguna vez fue atlético y ahora servía principalmente como vehículo para una decepción académica leve.</p>
+    <p>Tom había nombrado a su hijo Aldous en honor a Huxley, que era el tipo de decisión que tenía todo el sentido del mundo en el contexto de una conversación de 1983 entre dos estudiantes de posgrado tomando mezcal en la Zona Rosa, y ningún sentido en el contexto de una primaria mexicana donde el niño tenía que explicar, a diario, que no, su nombre no era Aldo, era Aldous, con la “us”, como el escritor, como <em>Un mundo feliz</em>, que ninguno de sus compañeros había leído porque tenían siete años.</p>
+    <p>Aldous era alto. No simplemente alto para ser un niño mexicano —aunque lo era— sino alto en ese modo que señala una relación distinta con el espacio, una verticalidad que atrae la mirada y crea expectativa. A los diez años era el niño más alto de su escuela, y a los doce era más alto que la mayoría de los adultos que conocía, y la expectativa que esto creaba —la demanda implícita de que su cuerpo hiciera algo con toda esa estatura— se convirtió en la ansiedad organizadora de su adolescencia.</p>
+    <p>Quería jugar basquetbol. En serio. En un ámbito profesional. Como jugaba Michael Jordan, o Magic Johnson, o (y aquí se notaba la influencia de su padre) Larry Bird, cuyo juego Tom Kowalski describía con la especificidad reverente de un hombre narrando una experiencia religiosa. Aldous veía partidos de la NBA en transmisiones satelitales granulosas, estudiaba las geometrías del <em>pick-and-roll</em>, practicaba su <em>crossover</em> en la entrada de su edificio hasta que los vecinos se quejaban. Era bueno. Era posiblemente muy bueno. Su entrenador de preparatoria, un exjugador semiprofesional llamado Héctor Villaseñor, le dijo a Tom Kowalski que el niño tenía “visión” —esa rara inteligencia espacial que permite a ciertos atletas percibir la cancha no como es, sino como está a punto de ser.</p>
+    <p>Pero México, a principios de los noventa, no tenía infraestructura de basquetbol. Tenía ligas —amateur, semiprofesionales, organizadas a la buena de Dios— pero no había un sistema de desarrollo, una ruta clara desde una entrada de edificio en Coyoacán hasta algo parecido a una carrera. La selección nacional existía del modo en que existen muchas instituciones mexicanas: oficial, burocráticamente, pero sin el financiamiento ni la seriedad organizacional para competir al más alto nivel. Las universidades estadounidenses de manera ocasional reclutaban en México para buscar beisbolistas, a veces futbolistas, casi nunca basquetbolistas. La geografía de la oportunidad estaba desalineada con el cuerpo de Aldous, y ningún crossover podría corregirlo.</p>
+    <p>Fue lo primero que Aldous aprendió sobre ser mexicano y también millennial, aunque no habría usado esa palabra, que aún no se inventaba, por eso en ese entonces solo decía que era “un mexicano de la primera generación global”: que el deseo y el talento eran necesarios pero no suficientes, que los sistemas destinados a traducir la habilidad individual en logro colectivo estaban, en su país, rotos o ausentes o diseñados para el sueño de otro.</p>
+    <p>Siguió jugando de todas formas.<sup style="font-size: 12px;">4</sup></p>
+    <br>
+    <p><sup style="font-size: 12px;">4</sup> El narrador, que ha visto los archivos de la CONADE y las listas de reclutamiento universitario de los noventa, puede afirmar con certeza que Aldous no estaba solo. Había cientos como él. Cientos de cuerpos altos y rápidos que se movían por las canchas de la Liga Municipal como fantasmas de un sistema que no existía. La diferencia entre Aldous y los otros no era el talento. Era la capacidad de articular la pérdida. De convertir la frustración en lenguaje. Años después, cuando escribiera un libro sobre el tema de la pérdida y el cuerpo, Aldous estaría traduciendo para todos esos cuerpos anónimos lo que ellos sentían pero no podían decir: que el país no solo no los veía, sino que había diseñado su ceguera como una forma de hacer política. No se trataba de negligencia. Sino de simple arquitectura ideológica. El sistema de desarrollo deportivo mexicano no estaba roto porque nunca había sido construido. Y esa ausencia fundacional era la condición de posibilidad de todo lo demás. Aldous lo entendió antes de tener las palabras para decirlo. Lo entendió en la cancha, en el silencio después del partido, cuando los cuarenta espectadores se iban a sus casas y él se quedaba solo bajo el aro doblado, recogiendo las pelotas. Ese silencio no era una expresión de un vacío interno. Era el sonido de un país que no sabía qué hacer con los cuerpos que producía. El narrador, que ha estado en esa cancha cuando ya todos se fueron, puede oírlo todavía. No es un lamento. Es un diagnóstico. Y los diagnósticos, en México, siempre son también sentencias de muerte. O de vida. Depende de quién los lea.</p>
+    <!-- End of text for Section IV -->
+    <div style="text-align: center; margin-top: 40px;">
+      <a href="#top" style="color: #ff3401; font-weight: bold; text-decoration: none;">↑ Volver al inicio</a>
     </div>
-		</section>
-			<br>
-	<section id="sec-5">
-			<p style="text-align: center; font-size: 22px;"><strong>V</strong></p>
-	<p>Y luego estaba Kimmy…</p>
-<p>Kimberly Sandoval Herrera —nacida en 1984, criada en la Colonia Guerrero, a dos estaciones de metro al norte de la vecindad de Agosto— era el tipo de niña que los adultos describían como “intensa” cuando se sentían generosos, y “difícil” cuando no. Ordenaba sus colores en secuencia cromática y se angustiaba —genuinamente, fisiológicamente angustiada, con respiración acelerada y una sensación que ella describía como “hormigas dentro del pecho”— cuando alguien alteraba la secuencia. Contaba los pasos de su departamento a la escuela (437) y se sentía obligada a volver a contarlos si perdía la cuenta. Se lavaba las manos hasta que se le agrietaban y sangraban, no porque temiera a los gérmenes —el concepto de gérmenes era, a los seis años, demasiado abstracto para temerle— sino porque el acto de lavarse producía una sensación de completitud, de cierre, que no podía alcanzar de otra manera.</p>
-<p>Su mamá la llevó con un médico, que dijo que estaba nerviosa. Su abuela dijo que era delicada. Su maestra dijo que necesitaba disciplina. Nadie dijo “trastorno obsesivo-compulsivo” porque esto era la Ciudad de México en 1990 y el vocabulario diagnóstico de la salud mental infantil era, en la mayoría de las escuelas públicas y clínicas de barrio, prácticamente inexistente.</p>
-<p>Kimmy aprendió a manejarse sola del modo en que se maneja un país con infraestructura inadecuada: a base de improvisación, rodeos y pura terquedad. Desarrolló rituales que parecían más excentricidades que compulsiones. Ordenaba todo —sus tareas escolares, su recámara, la cocina de su mamá, el armario de la despensa de su iglesia. Descubrió que el acto de imponer orden sobre los espacios externos acallaba el desorden que sentía en el interior, y así ordenó más, y más, y más, hasta que ordenar dejó de ser solo un mecanismo de supervivencia para convertirse en una identidad.</p>
-<p>Para cuando cumplió doce años, estaba organizando su colonia.</p>
-<p>Empezó con algo pequeño: una petición para arreglar la lámpara fundida en la esquina de Mosqueta y Héroes Ferrocarrileros. Luego una campaña para que el camión de la basura pasara con más regularidad en su cuadra. Luego un programa de tutorías para niños más pequeños, instalado en el salón parroquial del Templo de San Hipólito, donde Kimmy se sentaba tras una mesa plegable y ayudaba a niños de segundo año con su tarea de matemáticas y sentía, por primera vez, que las hormigas dentro de su pecho no eran hormigas en absoluto, sino una especie de motor, un motor inquieto que podía, si se le dirigía bien, impulsar algo más allá de sí misma.</p>
-<p>No sabía, a los doce, que ese impulso —esa necesidad compulsiva de arreglar, ordenar, zurcir las costuras deshilachadas de un tejido social que se descosía por todos lados— se convertiría en el trabajo de su vida. No sabía que la colonia que ya estaba tratando de salvar, a su manera pequeña y obsesiva, era la misma colonia donde Agosto aprendía a pelear, y que sus caminos se cruzarían y volverían a cruzarse de maneras que nadie podía predecir.</p>
-<p>Solo sabía que el mundo estaba roto y que no podía dejar de intentar arreglarlo.<sup style="font-size: 12px;">5</sup></p>
-	<br>
-<p><sup style="font-size: 12px;">5</sup> El narrador, que ha leído las notas de terapia de Kimmy años después, puede confirmar que las hormigas nunca se fueron del todo. La medicación las redujo de un enjambre a un par de exploradoras solitarias. La terapia las reeducó, les enseñó que no todas las superficies necesitan ser limpiadas, que no todos los objetos requieren una categoría. Pero las hormigas siguen ahí, como un recordatorio de que el orden es un trabajo constante y nunca terminado.</p>
-	 <!-- End of text for Section V -->
- <div style="text-align: center; margin-top: 40px;">
-        <a href="#top" style="color: #ff3401; font-weight: bold; text-decoration: none;">↑ Volver al inicio</a>
+  </section>
+  <br>
+
+  <section id="sec-5">
+    <p style="text-align: center; font-size: 22px;"><strong>V</strong></p>
+    <p>Y luego estaba Kimmy…</p>
+    <p>Kimberly Sandoval Herrera —nacida en 1984, criada en la Colonia Guerrero, a dos estaciones de metro al norte de la vecindad de Agosto— era el tipo de niña que los adultos describían como “intensa” cuando se sentían generosos, y “difícil” cuando no. Ordenaba sus colores en secuencia cromática y se angustiaba —genuinamente, fisiológicamente angustiada, con respiración acelerada y una sensación que ella describía como “hormigas dentro del pecho”— cuando alguien alteraba la secuencia. Contaba los pasos de su departamento a la escuela (437) y se sentía obligada a volver a contarlos si perdía la cuenta. Se lavaba las manos hasta que se le agrietaban y sangraban, no porque temiera a los gérmenes —el concepto de gérmenes era, a los seis años, demasiado abstracto para temerle— sino porque el acto de lavarse producía una sensación de completitud, de cierre, que no podía alcanzar de otra manera.</p>
+    <p>Su mamá la llevó con un médico, que dijo que estaba nerviosa. Su abuela dijo que era delicada. Su maestra dijo que necesitaba disciplina. Nadie dijo “trastorno obsesivo-compulsivo” porque esto era la Ciudad de México en 1990 y el vocabulario diagnóstico de la salud mental infantil era, en la mayoría de las escuelas públicas y clínicas de barrio, prácticamente inexistente.</p>
+    <p>Kimmy aprendió a manejarse sola del modo en que se maneja un país con infraestructura inadecuada: a base de improvisación, rodeos y pura terquedad. Desarrolló rituales que parecían más excentricidades que compulsiones. Ordenaba todo —sus tareas escolares, su recámara, la cocina de su mamá, el armario de la despensa de su iglesia. Descubrió que el acto de imponer orden sobre los espacios externos acallaba el desorden que sentía en el interior, y así ordenó más, y más, y más, hasta que ordenar dejó de ser solo un mecanismo de supervivencia para convertirse en una identidad.</p>
+    <p>Para cuando cumplió doce años, estaba organizando su colonia.</p>
+    <p>Empezó con algo pequeño: una petición para arreglar la lámpara fundida en la esquina de Mosqueta y Héroes Ferrocarrileros. Luego una campaña para que el camión de la basura pasara con más regularidad en su cuadra. Luego un programa de tutorías para niños más pequeños, instalado en el salón parroquial del Templo de San Hipólito, donde Kimmy se sentaba tras una mesa plegable y ayudaba a niños de segundo año con su tarea de matemáticas y sentía, por primera vez, que las hormigas dentro de su pecho no eran hormigas en absoluto, sino una especie de motor, un motor inquieto que podía, si se le dirigía bien, impulsar algo más allá de sí misma.</p>
+    <p>No sabía, a los doce, que ese impulso —esa necesidad compulsiva de arreglar, ordenar, zurcir las costuras deshilachadas de un tejido social que se descosía por todos lados— se convertiría en el trabajo de su vida. No sabía que la colonia que ya estaba tratando de salvar, a su manera pequeña y obsesiva, era la misma colonia donde Agosto aprendía a pelear, y que sus caminos se cruzarían y volverían a cruzarse de maneras que nadie podía predecir.</p>
+    <p>Solo sabía que el mundo estaba roto y que no podía dejar de intentar arreglarlo.<sup style="font-size: 12px;">5</sup></p>
+    <br>
+    <p><sup style="font-size: 12px;">5</sup> El narrador, que ha leído las notas de terapia de Kimmy años después, puede confirmar que las hormigas nunca se fueron del todo. La medicación las redujo de un enjambre a un par de exploradoras solitarias. La terapia las reeducó, les enseñó que no todas las superficies necesitan ser limpiadas, que no todos los objetos requieren una categoría. Pero las hormigas siguen ahí, como un recordatorio de que el orden es un trabajo constante y nunca terminado.</p>
+    <!-- End of text for Section V -->
+    <div style="text-align: center; margin-top: 40px;">
+      <a href="#top" style="color: #ff3401; font-weight: bold; text-decoration: none;">↑ Volver al inicio</a>
     </div>
-	</section>
+  </section>
+
+  <details class="floating-toc">
+    <summary aria-label="Índice flotante">☰</summary>
+    <div class="menu-content">
+      <a href="#parte-1">Primera Parte</a>
+      <a href="#sec-1">I</a>
+      <a href="#sec-2">II</a>
+      <a href="#sec-3">III</a>
+      <a href="#sec-4">IV</a>
+      <a href="#sec-5">V</a>
+    </div>
+  </details>
+
+  <a href="#top" class="floating-btn" aria-label="Volver arriba">↑</a>
 
 </body>
 </html>
