@@ -76,22 +76,47 @@
       font-family: sans-serif;
     }
 
-    .nav-menu p {
-      margin: 0 0 1.5em;
+    .nav-menu-top {
+      margin-bottom: 10px;
+    }
+
+    .nav-menu-books {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
     }
 
     .nav-menu a {
       display: inline-block;
-      margin: 0 10px;
-      padding: 6px 2px;
-      color: #ff3401;
-      font-weight: bold;
+      padding: 9px 14px;
+      background-color: #ffffff;
+      color: #111111;
+      border: 1px solid #222222;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
       text-decoration: none;
+      line-height: 1.2;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .nav-menu a:hover {
+      border-color: #ff3401;
+      color: #ff3401;
     }
 
     .nav-menu a.active {
-      text-decoration: underline;
-      text-underline-offset: 4px;
+      background-color: #111111;
+      border-color: #111111;
+      color: #ffffff;
+    }
+
+    .nav-menu a.active:hover {
+      background-color: #ff3401;
+      border-color: #ff3401;
+      color: #ffffff;
     }
 
     /* Main Body Styles */
@@ -329,8 +354,8 @@
       }
 
       .nav-menu a {
-        margin: 0 4px;
-        font-size: 14px;
+        padding: 8px 10px;
+        font-size: 11px;
       }
 
       .epigraph {
@@ -341,11 +366,15 @@
 </head>
 <body>
 
-  <nav class="nav-menu">
-    <p><a href="index.html" class="active">Inicio</a></p>
-    <a href="millennials-muertos.html">Millennials Muertos</a> | 
-    <a href="reino-animal.html">Reino Animal</a> | 
-    <a href="bienes-decomisados.html">Bienes Decomisados</a>
+  <nav class="nav-menu" aria-label="Navegación principal">
+    <div class="nav-menu-top">
+      <a href="index.html" class="active">Inicio</a>
+    </div>
+    <div class="nav-menu-books">
+      <a href="millennials-muertos.html">Millennials Muertos</a>
+      <a href="reino-animal.html">Reino Animal</a>
+      <a href="bienes-decomisados.html">Bienes Decomisados</a>
+    </div>
   </nav>
 
   <h1 class="site-title">CRANK.MX</h1>
@@ -368,9 +397,5 @@
     <p>contacto: <em>xyz@crank.mx</em></p>
   </footer>
 
-
-
-
-  
 </body>
 </html>
