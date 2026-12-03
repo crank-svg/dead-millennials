@@ -595,44 +595,65 @@
 
 <script>
   (function () {
-    const STORAGE_KEY = 'crank_font_size_px';
-    const DEFAULT_SIZE = window.innerWidth <= 520 ? 17 : 18;
-    const MIN_SIZE = 15;
-    const MAX_SIZE = 28;
-    const STEP = 2;
+    const STORAGE_KEY = 'crank_font_scale';
+    const MIN_SCALE = 0.85;
+    const MAX_SCALE = 1.6;
+    const STEP = 0.1;
 
-    function getCurrentSize() {
+    // Store each paragraph's original inline font-size once
+    const customSizeParagraphs = Array.from(document.querySelectorAll('p[style*="font-size"]')).map(function (p) {
+      const match = p.style.fontSize.match(/^([\d.]+)(px|em|rem|%)$/i);
+      return {
+        el: p,
+        value: match ? parseFloat(match[1]) : null,
+        unit: match ? match[2] : null
+      };
+    });
+
+    function getScale() {
       const saved = parseFloat(localStorage.getItem(STORAGE_KEY));
-      if (!Number.isNaN(saved)) return saved;
-      return parseFloat(getComputedStyle(document.body).fontSize) || DEFAULT_SIZE;
+      return Number.isNaN(saved) ? 1 : Math.min(MAX_SCALE, Math.max(MIN_SCALE, saved));
     }
 
-    function applySize(px) {
-      const clamped = Math.min(MAX_SIZE, Math.max(MIN_SIZE, px));
-      document.body.style.fontSize = clamped + 'px';
+    function applyScale(scale) {
+      const clamped = Math.min(MAX_SCALE, Math.max(MIN_SCALE, Number(scale.toFixed(2))));
+      const basePx = window.innerWidth <= 520 ? 17 : 18;
+
+      document.body.style.fontSize = (basePx * clamped) + 'px';
+
+      customSizeParagraphs.forEach(function (item) {
+        if (item.value !== null && item.unit) {
+          item.el.style.fontSize = (item.value * clamped) + item.unit;
+        }
+      });
+
       localStorage.setItem(STORAGE_KEY, String(clamped));
     }
 
-    // Apply saved preference immediately
-    if (localStorage.getItem(STORAGE_KEY) !== null) {
-      applySize(getCurrentSize());
+    const initialScale = getScale();
+    if (initialScale !== 1) {
+      applyScale(initialScale);
     }
 
     document.getElementById('font-inc')?.addEventListener('click', function () {
-      applySize(getCurrentSize() + STEP);
+      applyScale(getScale() + STEP);
     });
 
     document.getElementById('font-dec')?.addEventListener('click', function () {
-      applySize(getCurrentSize() - STEP);
+      applyScale(getScale() - STEP);
     });
 
     document.getElementById('font-reset')?.addEventListener('click', function () {
       localStorage.removeItem(STORAGE_KEY);
       document.body.style.fontSize = '';
+      customSizeParagraphs.forEach(function (item) {
+        if (item.value !== null && item.unit) {
+          item.el.style.fontSize = item.value + item.unit;
+        }
+      });
     });
   })();
 </script>
-
 
 </body>
 </html>
