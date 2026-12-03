@@ -694,58 +694,100 @@
     const MAX_SCALE = 1.6;
     const STEP = 0.1;
 
-    // Store each paragraph's original inline font-size once
-    const customSizeParagraphs = Array.from(document.querySelectorAll('p[style*="font-size"]')).map(function (p) {
-      const match = p.style.fontSize.match(/^([\d.]+)(px|em|rem|%)$/i);
+    function readStorage() {
+      try {
+        return localStorage.getItem(STORAGE_KEY);
+      } catch (e) {
+        return null;
+      }
+    }
+
+    function writeStorage(val) {
+      try {
+        localStorage.setItem(STORAGE_KEY, val);
+      } catch (e) {
+        // Ignore storage restrictions
+      }
+    }
+
+    function clearStorage() {
+      try {
+        localStorage.removeItem(STORAGE_KEY);
+      } catch (e) {
+        // Ignore storage restrictions
+      }
+    }
+
+    const paragraphs = Array.from(document.querySelectorAll('p')).map(function (p) {
+      const inlineMatch = (p.style.fontSize || '').trim().match(/^([\d.]+)(px|em|rem|%)$/i);
+      const computedPx = parseFloat(getComputedStyle(p).fontSize) || 18;
       return {
         el: p,
-        value: match ? parseFloat(match[1]) : null,
-        unit: match ? match[2] : null
+        inlineValue: inlineMatch ? parseFloat(inlineMatch[1]) : null,
+        inlineUnit: inlineMatch ? inlineMatch[2] : null,
+        basePx: computedPx
       };
     });
 
     function getScale() {
-      const saved = parseFloat(localStorage.getItem(STORAGE_KEY));
-      return Number.isNaN(saved) ? 1 : Math.min(MAX_SCALE, Math.max(MIN_SCALE, saved));
+      const saved = parseFloat(readStorage());
+      if (Number.isNaN(saved)) return 1;
+      return Math.min(MAX_SCALE, Math.max(MIN_SCALE, saved));
     }
 
-    function applyScale(scale) {
-      const clamped = Math.min(MAX_SCALE, Math.max(MIN_SCALE, Number(scale.toFixed(2))));
-      const basePx = window.innerWidth <= 520 ? 17 : 18;
+    function applyScale(nextScale) {
+      const scale = Math.min(MAX_SCALE, Math.max(MIN_SCALE, Number(nextScale.toFixed(2))));
+      const baseBodyPx = window.innerWidth <= 520 ? 17 : 18;
 
-      document.body.style.fontSize = (basePx * clamped) + 'px';
+      document.body.style.fontSize = (baseBodyPx * scale) + 'px';
 
-      customSizeParagraphs.forEach(function (item) {
-        if (item.value !== null && item.unit) {
-          item.el.style.fontSize = (item.value * clamped) + item.unit;
+      paragraphs.forEach(function (item) {
+        if (scale === 1) {
+          if (item.inlineValue !== null && item.inlineUnit) {
+            item.el.style.fontSize = item.inlineValue + item.inlineUnit;
+          } else {
+            item.el.style.fontSize = '';
+          }
+        } else if (item.inlineValue !== null && item.inlineUnit) {
+          item.el.style.fontSize = (item.inlineValue * scale) + item.inlineUnit;
+        } else {
+          item.el.style.fontSize = (item.basePx * scale) + 'px';
         }
       });
 
-      localStorage.setItem(STORAGE_KEY, String(clamped));
+      writeStorage(String(scale));
+    }
+
+    const incBtn = document.getElementById('font-inc');
+    const decBtn = document.getElementById('font-dec');
+    const resetBtn = document.getElementById('font-reset');
+
+    if (incBtn) {
+      incBtn.addEventListener('click', function (e) {
+        e.preventDefault();
+        applyScale(getScale() + STEP);
+      });
+    }
+
+    if (decBtn) {
+      decBtn.addEventListener('click', function (e) {
+        e.preventDefault();
+        applyScale(getScale() - STEP);
+      });
+    }
+
+    if (resetBtn) {
+      resetBtn.addEventListener('click', function (e) {
+        e.preventDefault();
+        clearStorage();
+        applyScale(1);
+      });
     }
 
     const initialScale = getScale();
     if (initialScale !== 1) {
       applyScale(initialScale);
     }
-
-    document.getElementById('font-inc')?.addEventListener('click', function () {
-      applyScale(getScale() + STEP);
-    });
-
-    document.getElementById('font-dec')?.addEventListener('click', function () {
-      applyScale(getScale() - STEP);
-    });
-
-    document.getElementById('font-reset')?.addEventListener('click', function () {
-      localStorage.removeItem(STORAGE_KEY);
-      document.body.style.fontSize = '';
-      customSizeParagraphs.forEach(function (item) {
-        if (item.value !== null && item.unit) {
-          item.el.style.fontSize = item.value + item.unit;
-        }
-      });
-    });
   })();
 </script>
 
