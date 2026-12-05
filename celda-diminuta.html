@@ -16,7 +16,26 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://crank.mx/celda-diminuta.html">
     <meta property="og:image" content="https://crank.mx/celda.jpg">
-    <!-- END OF SEO TAGS -->
+  
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "bookFormat": "https://schema.org/EBook",
+  "name": "La celda diminuta",
+  "author": {
+    "@type": "Person",
+    "name": "Franco Laguna Correa"
+  },
+  "inLanguage": "es",
+  "genre": "Ficción especulativa latinoamericana",
+   "url":"https://crank.mx/celda-diminuta.html",
+  "image": "https://crank.mx/imagen.jpg",
+  "description": "La celda diminuta explora desde la ficción los procesos cognitivos multiversales que comenzaron a manifestarse a partir de la pandemia de COVID-19."
+}
+</script>
+<!-- END OF SEO TAGS -->
 
 <style>
     /* Navigation Styles */
@@ -53,8 +72,8 @@
     }
 
     .nav-menu a:hover {
-      border-color: #ff3401;
-      color: #ff3401;
+      border-color: #149443;
+      color: #149443;
     }
 
     .nav-menu a.active {
@@ -64,8 +83,8 @@
     }
 
     .nav-menu a.active:hover {
-      background-color: #ff3401;
-      border-color: #ff3401;
+      background-color: #149443;
+      border-color: #149443;
       color: #ffffff;
     }
 
@@ -123,7 +142,7 @@
     .toc a {
       display: inline-block;
       margin: 5px 8px;
-      color: #ff3401;
+      color: #149443;
       text-decoration: none;
       font-weight: bold;
     }
@@ -183,7 +202,7 @@
     }
 
     .floating-toc .menu-content a {
-      color: #ff3401;
+      color: #149443;
       text-decoration: none;
       font-weight: bold;
       flex-shrink: 0;
@@ -194,7 +213,7 @@
       position: fixed;
       bottom: 20px;
       right: 20px;
-      background-color: #ff3401;
+      background-color: #149443;
       color: white;
       padding: 15px 18px;
       border-radius: 50%;
@@ -220,9 +239,94 @@
     }
     
     .chapter-nav a {
-      color: #ff3401;
+      color: #149443;
       text-decoration: none;
       font-weight: bold;
+    }
+
+	/* Floating Back to Top Button */
+    .floating-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: #149443;
+      color: white;
+      padding: 15px 18px;
+      border-radius: 50%;
+      text-decoration: none;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      font-family: sans-serif;
+      font-size: 20px;
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Floating Font Size Control */
+    .floating-font {
+      position: fixed;
+      bottom: 20px;
+      right: 84px; /* Sits to the left of the back-to-top button */
+      z-index: 1000;
+      font-family: sans-serif;
+    }
+
+    .floating-font summary {
+      background-color: #111111;
+      color: #ffffff;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .floating-font summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .floating-font .font-popup {
+      position: absolute;
+      bottom: 60px;
+      right: 0;
+      background-color: #ffffff;
+      border: 1px solid #cccccc;
+      border-radius: 8px;
+      padding: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+    }
+
+    .floating-font .font-popup button {
+      padding: 7px 11px;
+      background-color: #ffffff;
+      color: #111111;
+      border: 1px solid #222222;
+      border-radius: 4px;
+      font-family: sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .floating-font .font-popup button:hover {
+      border-color: #149443;
+      color: #149443;
+    }
+
+    @media (max-width: 520px) {
+      ...
     }
 
     @media (max-width: 520px) {
@@ -237,6 +341,36 @@
         font-size: 11px;
       }
     }
+
+	.font-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 20px 0;
+  font-family: sans-serif;
+  font-size: 13px;
+  color: #444444;
+}
+
+.font-controls button {
+  padding: 6px 12px;
+  background-color: #ffffff;
+  color: #111111;
+  border: 1px solid #222222;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.font-controls button:hover {
+  border-color: #149443;
+  color: #149443;
+}
+	
 </style>
 </head>
 <body id="top">
@@ -273,8 +407,7 @@
   <br>
       <section id="sec-2">
     <p style="text-align: center; font-size: 22px;"><strong>PRIMERA PARTE</strong></p>
-        <p style="text-align: center; font-size: 22px;"><em>La regla (febrero–marzo de 2020)
-</em></p><em>
+         <p style="text-align: center; font-size: 22px;"><strong><em>La regla (febrero-marzo 2020)</em></strong></p>  
     <p>Hay una escena que no está en ningún archivo y que debería ser la primera. La escribo aquí, en el presente, para que el lector sepa lo que yo no sabía.</p>
 <p>Febrero de 2017. Fila del banco de Balderas. Una mujer mayor, delante de mí, habla por teléfono con su hija. Dice: “Es que yo pienso que no vas a poder venir”. Y entonces se detiene. Frunce el ceño. Y repite: “Es que yo considero que no vas a poder venir”. Cuelga. Me mira. Me pregunta si ella dijo “considero”. Le digo que dijo “pienso”. Se va.</p>
 <p>Eso es todo. Una mujer cambia un verbo en una fila de banco y se va. No hay explosión. No hay pantalla que se apague. No hay helicóptero. Hay una mujer que, por un segundo, no reconoce su propia boca, ni sus palabras, ni el reflejo que le devuelven los cristales del banco.</p>
@@ -285,8 +418,8 @@
     </div>
   </section>
   <br>
-      <section id="sec-1">
-    <p style="text-align: center; font-size: 22px;"><strong>Archivo 1: La regla</strong></p>  
+      <section id="sec-3">
+    <p style="text-align: center; font-size: 22px;"><strong><em>Archivo 1: La regla</em></strong></p>  
     <p>Hay muchas razones para escribir este documento, y la primera es que ya no puedo hablar sin pensar. No en el sentido filosófico. En el sentido literal: cada oración que intento emitir pasa por un filtro antes de salir, y el filtro no soy yo.</p>
 <p>Al principio creí que era el Nuevo Gobierno. Ya sabemos cómo funciona: la Nueva Alianza de Naciones regula el aire, el agua, el sueño, la forma en que uno camina por las calles para que el caminar produzca energía. ¿Por qué no regular la sintaxis? Un pueblo que dice “hubieron muchos problemas” es un pueblo que ya perdió, me dijo un funcionario coreano en una capacitación. No entendí. Ahora entiendo. El que acepta la concordancia acepta la cadena.</p>
 <p>Pero no era el gobierno. El gobierno estaba tan asustado como nosotros. Lo supe por la voz robótica de la biblioteca, que una mañana me llamó a la sala vacía y me dijo, con su tono de altavoz de aeropuerto:</p>
@@ -303,9 +436,45 @@
     </div>
   </section>
   <br>
+ </section>
+  <br>
+      <section id="sec-4">
+  <p style="text-align: center; font-size: 22px;"><strong><em>El examen de sintaxis</em></strong></p>       
+<p>La Nueva Alianza había decidido en 2018 que la ciudadanía se ganaba por medio de un examen. La cuestión del lugar de nacimiento pertenecía al pasado. Un examen no de historia ni de civismo. De sintaxis. La idea era del inversionista sueco que creyó inventar el juego de la supervivencia del más apto, y consistía en lo siguiente: si usted podía construir una oración subordinada correcta bajo presión, era apto para la ciudadanía; si no, era apto para la optimización.</p>
+<p>Nunca lo había tomado. Los que ya éramos ciudadanos por decreto (educación avanzada, currículum verificable, inglés certificado) estábamos exentos. Pero en marzo el Nuevo Gobierno decidió reexaminar a los exentos, y el examen lo aplicaría una instancia nueva: la Oficina de Registro Verbal, dependiente del Altavoz Central, dependiente de nadie, dependiente en ultimadas cuentas de RENDER.</p>
+<p>RENDER. La palabra apareció por primera vez en el formulario, en el encabezado, en letras grises:</p>
+<p>Examen de Sintaxis Aplicada — administrado por RENDER v. 4.0.1</p>
+<p>Pregunté en la ventanilla qué era RENDER. La ventanilla dijo que era el programa. Pregunté qué programa. Repitió que era el programa. Pregunté si era un programa del gobierno. Dijo que era un programa con el gobierno, no del gobierno, y que si seguía preguntando me iban a  reprogramar la cita.</p>
+<p>El examen era oral. Una sala en Bucareli, sin ventanas, con mesa, dos sillas y un micrófono. Del otro lado, una voz sin acento, o con todos los acentos y ninguno, como esas voces de GPS que uno elige entre “mexicano”, “argentino” y “neutro” y que nunca suenan a ninguno de los tres.</p>
+<p>—Construya una oración con la palabra “aunque”.</p>
+<p>—Aunque llueva, voy a ir.</p>
+<p>Silencio.</p>
+<p>—Construya otra.</p>
+<p>—Aunque no llueva, voy a ir.</p>
+<p>Silencio.</p>
+<p>—Construya una tercera.</p>
+<p>—Aunque no llueva, no voy a ir.</p>
+<p>Silencio. Y entonces la voz dijo, con una satisfacción que no sabía que las voces podían tener:</p>
+<p>—La tercera es correcta. Las dos primeras son gramaticales pero falsas. Aprobado.</p>
+<p>Salí al pasillo. Un hombre esperaba su turno, con las manos entre las rodillas. Me miró.</p>
+<p>—¿Qué le preguntaron?</p>
+<p>—Que construyera oraciones con “aunque”.</p>
+<p>—¿Y qué contestó?</p>
+<p>—Que no voy a ir.</p>
+<p>Se rió. Luego se puso serio. Luego dijo, mirando la puerta:</p>
+<p>—A mí me preguntaron con “pero”. Contesté “pero”. Me dijeron que “pero” no es una oración, y que por lo tanto no existo. —Se encogió de hombros—. Ya me voy a optimizar.</p>
+<p>No lo volví a ver.</p>
+<div style="text-align: center; margin-top: 40px;">
+      <a href="#top" style="color: #149443; font-weight: bold; text-decoration: none;">↑ Inicio</a>
+    </div>
+  </section>
+  <br>
+ </section>
+  <br>
+      <section id="sec-5">
 
-       
-       
+
+          
        <br><br>
     
   <hr style="border: none; border-top: 2px solid #000; margin-bottom: 2em;">
