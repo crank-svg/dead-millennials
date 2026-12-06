@@ -16,7 +16,26 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://crank.mx/bienes-decomisados.html">
     <meta property="og:image" content="https://crank.mx/path-to-your-image.jpg">
-    <!-- END OF SEO TAGS -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "bookFormat": "https://schema.org/EBook",
+  "name": "Bienes decomisados",
+  "author": {
+    "@type": "Person",
+    "name": "Franco Laguna Correa"
+  },
+  "inLanguage": "es",
+  "genre": "Ficción fronteriza y migratoria",
+   "url":"https://crank.mx/bienes-decomisados.html",
+  "image": "https://crank.mx/imagen.jpg",
+  "description": "Bienes decomisados explora historias de vidas que se intersectan en el contexto fronterizo mexicano."
+}
+</script>
+<!-- END OF SEO TAGS -->
+
 
 <style>
     /* Navigation Styles */
@@ -53,8 +72,8 @@
     }
 
     .nav-menu a:hover {
-      border-color: #ff3401;
-      color: #ff3401;
+      border-color: #149443;
+      color: #149443;
     }
 
     .nav-menu a.active {
@@ -225,6 +244,91 @@
       font-weight: bold;
     }
 
+	/* Floating Back to Top Button */
+    .floating-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: #ff3401;
+      color: white;
+      padding: 15px 18px;
+      border-radius: 50%;
+      text-decoration: none;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      font-family: sans-serif;
+      font-size: 20px;
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Floating Font Size Control */
+    .floating-font {
+      position: fixed;
+      bottom: 20px;
+      right: 84px; /* Sits to the left of the back-to-top button */
+      z-index: 1000;
+      font-family: sans-serif;
+    }
+
+    .floating-font summary {
+      background-color: #111111;
+      color: #ffffff;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .floating-font summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .floating-font .font-popup {
+      position: absolute;
+      bottom: 60px;
+      right: 0;
+      background-color: #ffffff;
+      border: 1px solid #cccccc;
+      border-radius: 8px;
+      padding: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+    }
+
+    .floating-font .font-popup button {
+      padding: 7px 11px;
+      background-color: #ffffff;
+      color: #111111;
+      border: 1px solid #222222;
+      border-radius: 4px;
+      font-family: sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .floating-font .font-popup button:hover {
+      border-color: #ff3401;
+      color: #149443;
+    }
+
+    @media (max-width: 520px) {
+      ...
+    }
+
     @media (max-width: 520px) {
       body {
         margin: 24px auto;
@@ -237,6 +341,36 @@
         font-size: 11px;
       }
     }
+
+	.font-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 20px 0;
+  font-family: sans-serif;
+  font-size: 13px;
+  color: #444444;
+}
+
+.font-controls button {
+  padding: 6px 12px;
+  background-color: #ffffff;
+  color: #111111;
+  border: 1px solid #222222;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.font-controls button:hover {
+  border-color: #ff3401;
+  color: #ff3401;
+}
+	
 </style>
 </head>
 <body id="top">
@@ -246,20 +380,33 @@
       <a href="frontis.html">Primera página</a>
     </div>
     <div class="nav-menu-books">
-       <a href="millennials-muertos.html">Millennials Muertos</a>
+        <a href="millennials-muertos.html">Millennials Muertos</a>
       <a href="reino-animal.html">Reino Animal</a>
       <a href="celda-diminuta.html">La celda diminuta</a>
       <a href="bienes-decomisados.html">Bienes Decomisados</a>
       <a href="seductor.html">El seductor asexual</a>
     </div>
   </nav>
-
+    
   <p style="text-align: center; border-top: 2px solid #000; border-bottom: 2px solid #000; padding: 15px 0; margin-top: 2em; margin-bottom: 2em;">
     <strong style="font-size: 2em;">Bienes Decomisados</strong>
   </p>
   <br>
-  <p style="text-align: right; font-size: 15px;"><em>Para quienes cruzan,</em></p>
-  <p style="text-align: right; font-size: 15px;"><em>y para quienes miran.</em></p>
+
+ <!-- Internal Table of Contents -->
+  <div class="toc">
+    <p>Capítulos</p>
+    <a href="#parte-1">PRIMERA PARTE: CÉDULAS</a> 
+        <a href="#parte-1">SEGUNDA PARTE:  FUEGO DE SIMULACRO</a>
+     <a href="#parte-1">TERCERA PARTE: SIN FECHA</a>
+        <a href="#parte-1">CUARTA PARTE: CUESTIONARIO</a>
+    <br><br>
+    <!-- Uncomment these when you add the next parts -->
+    <!-- <a href="#parte-2">Segunda Parte</a> | <a href="#sec-8">VIII</a> ... -->
+  </div>
+    
+  <p style="text-align: right; font-size: 16px;"><em>Para quienes cruzan,</em></p>
+  <p style="text-align: right; font-size: 16px;"><em>y para quienes miran.</em></p>
   <br>
 
   <p style="text-align: center; font-size: 24px;"><strong>Form CBP-RA-14 · Disposition of Retained Property</strong></p>
@@ -268,7 +415,7 @@
   <br>
 
   <section id="indice">
-    <p style="text-align: center; font-size: 24px;"><strong>ÍNDICE</strong></p>
+    <p style="text-align: center; font-size: 20px;"><strong>ÍNDICE</strong></p>
     <p id="parte-1"><strong>PRIMERA PARTE: CÉDULAS</strong></p>
     <p>1. El imán</p>
     <p>2. Catorce guayabas</p>
@@ -296,6 +443,27 @@
     <p>18. El inspector</p>
     <p>19. Mexicana</p>
   </section>
+
+ <p id="parte-1" style="text-align: center; font-size: 23px;"><strong>PRIMERA PARTE</strong></p>
+     <p id="parte-1" style="text-align: center; font-size: 26px;"><strong>CÉDULAS</strong></p>
+
+ <p id="parte-1" style="text-align: left; font-size: 22px;"><strong>1. El imán</strong></p>
+<p id="parte-1" style="text-align: left; font-size: 18px;"><strong>Cédula 001</strong></p>
+<p id="parte-1" style="text-align: left; font-size: 18px;"><strong>Objeto: Imán de cerámica con forma de guayaba.</strong></p>
+<p id="parte-1" style="text-align: left; font-size: 18px;"><strong>Procedencia: Mochila de lona, propietario varón, nombre ilegible.</strong></p>
+<p id="parte-1" style="text-align: left; font-size: 18px;"><strong>Disposición: Retain.</strong></p>
+
+    <p>Llevaba tres años en el Almacén sin tocar nada que no me correspondiera. Tres años de guantes de látex, formularios en triplicado y la regla de oro de Dale Hollis, mi supervisor, que repetía cada lunes con su acento de Ohio: <em>We don’t own it, we don’t keep it, we don’t read it.</em> Nada es nuestro, nada se guarda, nada se lee. Yo era buena en eso. Por eso me contrataron.</p>
+<p>El Almacén de Propiedad Retenida es un hangar sin ventanas a las afueras de Eagle Pass, Texas, pintado de un blanco sucio que al mediodía parece flotar sobre el asfalto. Todo lo que los agentes de la aduana quitan en el puente termina aquí: comida, medicinas, libros, herramientas, cosas sin nombre. Mi trabajo consiste en describir cada objeto en una cédula, como las que usan los museos, y decidir su destino marcando una de tres casillas: <em>Retain,</em> conservar como evidencia; <em>Destroy,</em> destruir; <em>Return,</em> devolver. Esa tercera casilla, en tres años, no la había marcado nunca. Nadie recuperaba nada. Los dueños ya estaban lejos, o presos, o de regreso al otro lado.</p>
+<p>Yo vivía en el otro lado. Cada mañana cruzaba a pie el Puente Internacional Número Uno de Piedras Negras a Eagle Pass, y cada tarde volvía. Era un viaje de veinte minutos, a veces de dos horas si la fila se atascaba. Al oficial de la caseta, que cambiaba cada semana pero me hacía siempre la misma pregunta, le contestaba en español para ver si alzaba la vista: <em>Citizenship?</em> Mexicana. No la alzaba nunca.</p>
+<p>La mañana en que todo empezó, una tarima de mochilas llegó a mi mesa de trabajo. Las abrí una por una. En la cuarta, entre un cepillo de dientes y un calcetín sin pareja, encontré un imán de refrigerador con forma de guayaba: verde, esmaltado, pintado a mano, con el rabito despostillado.</p>
+<p>Lo sostuve en la palma un buen rato. Un imán es el objeto más pequeño de una casa: lo que sujeta una nota contra una puerta. Quien lo había metido en esa mochila no pensaba en su utilidad. Pensaba en una cocina que había dejado atrás, con una puerta de refrigerador que de pronto se había quedado muda.</p>
+<p>Escribí <em>Retain.</em> No tenía justificación, pero tampoco la necesitaba: nadie revisaba mis casillas.</p>
+
+
+    
+  <br>
+      <section id="sec-1">
 
   <br><br>
     
