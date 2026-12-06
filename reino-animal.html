@@ -87,6 +87,40 @@
       color: #ffffff;
     }
 
+    /* Unified Black Title Block with #F2C211 Title + Inverted Bird Artwork Below */
+    .reino-title-block {
+      background-color: #000000;
+      border-top: 2px solid #000000;
+      border-bottom: 2px solid #000000;
+      padding: 18px 14px 16px;
+      margin-top: 2em;
+      margin-bottom: 2em;
+      text-align: center;
+    }
+
+    .reino-title-text {
+      display: inline-block;
+      background-color: #000000;
+      color: #F2C211 !important;
+      font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+      font-weight: 700;
+      font-size: clamp(1.8rem, 5.5vw, 4rem) !important;
+      text-transform: uppercase;
+      line-height: 0.96;
+      padding: 0.08em 0.14em 0.12em 0.14em;
+    }
+
+    .reino-thumb {
+      display: block;
+      width: auto;
+      max-width: min(210px, 52vw);
+      max-height: 95px;
+      height: auto;
+      margin: 10px auto 0;
+      filter: invert(1) contrast(1.2);
+      mix-blend-mode: screen;
+    }
+
     /* Main Body Styles */
     body {
       max-width: 720px;
@@ -152,7 +186,7 @@
 
     /* Adds a little breathing room when jumping to a section */
     section {
-      scroll-margin-top: 20px; 
+      scroll-margin-top: 20px;
     }
 
     /* Floating TOC Menu */
@@ -170,8 +204,8 @@
       padding: 15px;
       border-radius: 50%;
       cursor: pointer;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
-      list-style: none; 
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+      list-style: none;
       text-align: center;
       font-size: 20px;
     }
@@ -188,7 +222,7 @@
       border: 1px solid #ccc;
       padding: 15px;
       border-radius: 8px;
-      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
       width: 200px;
       max-height: calc(100vh - 165px);
       max-height: calc(100dvh - 165px);
@@ -213,13 +247,14 @@
       bottom: 20px;
       right: 20px;
       background-color: #F2C211;
-      color: white;
+      color: #111111;
       padding: 15px 18px;
       border-radius: 50%;
       text-decoration: none;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
       font-family: sans-serif;
       font-size: 20px;
+      font-weight: bold;
       z-index: 1000;
       display: flex;
       align-items: center;
@@ -236,7 +271,7 @@
       font-family: sans-serif;
       font-size: 16px;
     }
-    
+
     .chapter-nav a {
       color: #F2C211;
       text-decoration: none;
@@ -244,6 +279,10 @@
     }
 
     @media (max-width: 520px) {
+      .reino-title-text {
+        font-size: clamp(1.5rem, 7vw, 2.4rem) !important;
+      }
+
       body {
         margin: 24px auto;
         font-size: 17px;
@@ -272,9 +311,13 @@
     </div>
   </nav>
 
-  <p style="text-align: center; border-top: 2px solid #000; border-bottom: 2px solid #000; padding: 15px 0; margin-top: 2em; margin-bottom: 2em;">
-    <strong style="font-size: 2em;">Reino Animal</strong>
+ <div class="reino-title-block">
+  <p style="margin: 0;">
+    <strong class="reino-title-text">Reino Animal</strong>
   </p>
+
+  <img src="https://crank.mx/Images/reino.jpg" alt="Reino Animal" class="reino-thumb">
+</div>
   <br>	
   
   <p style="text-align: center; font-size: 16px;"><em>No se puede culpar a la juventud por sentir miedo de perder un empleo que les promete poco y les exige sus mejores energías; lo que hagan con ese miedo es lo que determinará los mecanismos del neoliberalismo futuro y la gentrificación cognitiva que está comenzando a dibujar los límites de nuestra libertad ética y nuestras ambiciones materiales.</em></p>				
