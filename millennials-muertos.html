@@ -87,15 +87,26 @@
       color: #ffffff;
     }
 
-/* Small Merged Monument Image + #ff3401 Title */
+/* Unified Black Title Block with Inverted Monument + #ff3401 Title */
+    .monument-title-block {
+      background-color: #000000;
+      border-top: 2px solid #000000;
+      border-bottom: 2px solid #000000;
+      padding: 16px 14px 18px;
+      margin-top: 2em;
+      margin-bottom: 2em;
+      text-align: center;
+    }
+
     .monument-thumb {
       display: block;
       width: auto;
       max-width: min(140px, 34vw);
       max-height: 115px;
       height: auto;
-      margin: 0 auto 4px;
-      mix-blend-mode: multiply;
+      margin: 0 auto 6px;
+      filter: invert(1) contrast(1.15);
+      mix-blend-mode: screen;
     }
 
     .monument-title-text {
@@ -107,7 +118,7 @@
       font-size: clamp(1.8rem, 5.5vw, 4rem) !important;
       text-transform: uppercase;
       line-height: 0.96;
-      padding: 0.14em 0.14em 0.12em 0.14em;
+      padding: 0.08em 0.14em 0.12em 0.14em;
     }
 
     /* Main Body Styles */
@@ -386,11 +397,12 @@
     </div>
   </nav>
 
-<div class="monument-title-block" style="text-align: center; border-top: 2px solid #000; border-bottom: 2px solid #000; padding: 14px 0; margin-top: 2em; margin-bottom: 2em;">
+	Title MILLENNIALS MUERTOS
+	<div class="monument-title-block">
   <img src="https://crank.mx/Images/revolucion.jpg" alt="Monumento a la Revolución" class="monument-thumb">
 
   <p style="margin: 0;">
-    <strong class="monument-title-text" style="font-size: 2em;">Millennials Muertos</strong>
+    <strong class="monument-title-text">Millennials Muertos</strong>
   </p>
 </div>
 	
