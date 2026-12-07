@@ -115,64 +115,24 @@
       margin: 0;
     }
 
-/* Title Block with Pre-Colored Blue Emblem + #133FD4 Title on Top */
-    .emblem-title-block {
-      position: relative;
-      overflow: hidden;
-      background-color: #133FD4;
+    /* Clean Emblem Title Block (Title Baked Into Artwork) */
+    .celda-emblem-block {
       border-top: 2px solid #000000;
       border-bottom: 2px solid #000000;
-      padding: 36px 18px;
+      padding: 16px 0;
       margin-top: 2em;
       margin-bottom: 2em;
       text-align: center;
-      min-height: 240px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
     }
 
-    .emblem-title-block::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background-image: var(--emblem-url);
-      background-size: contain;
-      background-position: center;
-      background-repeat: no-repeat;
-      filter: contrast(1.2);
-      mix-blend-mode: multiply;
-      opacity: 0.92;
-      pointer-events: none;
-      z-index: 0;
+    .celda-emblem-img {
+      display: block;
+      width: 100%;
+      max-width: 380px;
+      height: auto;
+      margin: 0 auto;
     }
 
-    .emblem-title-block::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(circle at center, rgba(19, 63, 212, 0.08) 30%, rgba(19, 63, 212, 0.45) 100%);
-      pointer-events: none;
-      z-index: 1;
-    }
-
-    .emblem-title-text {
-      position: relative;
-      z-index: 2;
-      display: inline-block;
-      background-color: rgba(19, 63, 212, 0.58);
-      color: var(--title-accent, #FFFFFF);
-      font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
-      font-weight: 700;
-      font-size: clamp(1.6rem, 4.8vw, 3.2rem);
-      text-transform: uppercase;
-      line-height: 1.08;
-      letter-spacing: 0.02em;
-      padding: 0.18em 0.32em;
-      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.75);
-      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
-    }
-	
     /* Main Body Styles */
     body {
       max-width: 720px;
@@ -238,7 +198,7 @@
 
     /* Adds a little breathing room when jumping to a section */
     section {
-      scroll-margin-top: 20px; 
+      scroll-margin-top: 20px;
     }
 
     /* Floating TOC Menu */
@@ -257,7 +217,7 @@
       border-radius: 50%;
       cursor: pointer;
       box-shadow: 0 4px 10px rgba(0,0,0,0.3);
-      list-style: none; 
+      list-style: none;
       text-align: center;
       font-size: 20px;
     }
@@ -322,7 +282,7 @@
       font-family: sans-serif;
       font-size: 16px;
     }
-    
+
     .chapter-nav a {
       color: #133FD4;
       text-decoration: none;
@@ -396,8 +356,8 @@
         font-size: clamp(1.35rem, 6.5vw, 2.2rem);
       }
 
-      .emblem-title-text {
-        font-size: clamp(1.4rem, 6.5vw, 2.4rem);
+      .celda-emblem-img {
+        max-width: 100%;
       }
 
       body {
@@ -460,8 +420,8 @@
  <div style="max-width: 620px; margin: 3em auto; padding: 0 1.5em;
             font-family: Georgia, 'Times New Roman', serif; color: #000;">
 
-<div class="emblem-title-block" style="--title-accent: #FFFFFF; --emblem-url: url('https://crank.mx/Images/aguiritmo.jpg');">
-  <span class="emblem-title-text">La celda diminuta</span>
+<div class="celda-emblem-block">
+  <img src="https://crank.mx/Images/eagle.jpg" alt="La Celda Diminuta" class="celda-emblem-img">
 </div>
 
  <!-- Internal Table of Contents -->
