@@ -100,8 +100,8 @@
     }
 
     .celda-title-heading {
-      margin: 0.3;
-      line-height: 2.05;
+      margin: 0.3em 0;
+      line-height: 1.15;
     }
 
     .celda-title-text {
@@ -113,6 +113,62 @@
       text-transform: lowercase;
       letter-spacing: 0.02em;
       margin: 0;
+    }
+
+    /* Title Block with Background Emblem Image & Title on Top */
+    .emblem-title-block {
+      position: relative;
+      overflow: hidden;
+      background-color: #000000;
+      border-top: 2px solid #000000;
+      border-bottom: 2px solid #000000;
+      padding: 28px 18px;
+      margin-top: 2em;
+      margin-bottom: 2em;
+      text-align: center;
+      min-height: 150px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .emblem-title-block::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: var(--emblem-url);
+      background-size: contain;
+      background-position: center;
+      background-repeat: no-repeat;
+      filter: invert(1) contrast(1.25) brightness(0.65);
+      opacity: 0.45;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .emblem-title-block::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at center, rgba(0, 0, 0, 0.45) 0%, rgba(0, 0, 0, 0.85) 100%);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .emblem-title-text {
+      position: relative;
+      z-index: 2;
+      display: inline-block;
+      background-color: #000000;
+      color: var(--title-accent, #133FD4);
+      font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+      font-weight: 700;
+      font-size: clamp(1.7rem, 5.2vw, 3.6rem);
+      text-transform: uppercase;
+      line-height: 1.02;
+      letter-spacing: 0.02em;
+      padding: 0.14em 0.24em;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.75);
     }
 
     /* Main Body Styles */
@@ -338,6 +394,10 @@
         font-size: clamp(1.35rem, 6.5vw, 2.2rem);
       }
 
+      .emblem-title-text {
+        font-size: clamp(1.4rem, 6.5vw, 2.4rem);
+      }
+
       body {
         margin: 24px auto;
         font-size: 17px;
@@ -398,10 +458,8 @@
  <div style="max-width: 620px; margin: 3em auto; padding: 0 1.5em;
             font-family: Georgia, 'Times New Roman', serif; color: #000;">
 
- <div class="celda-title-frame" style="max-width: 620px; margin: 2em auto; padding: 0 1.5em; text-align: center;">
-  <h1 class="celda-title-heading">
-    <strong class="celda-title-text">La celda diminuta</strong>
-  </h1>
+<div class="emblem-title-block" style="--title-accent: #ff3401; --emblem-url: url('https://crank.mx/Images/aguila.jpg');">
+  <span class="emblem-title-text">Millennials Muertos</span>
 </div>
 
  <!-- Internal Table of Contents -->
