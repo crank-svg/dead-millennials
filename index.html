@@ -1,3 +1,4 @@
+HTML
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -21,7 +22,7 @@
   <meta property="og:image" content="https://crank.mx/Images/favicon.jpg">
 
   <style>
-    * {
+    *, *::before, *::after {
       box-sizing: border-box;
     }
 
@@ -45,23 +46,23 @@
       text-align: center;
     }
 
-   .splash-link {
-    display: inline-block;
-    max-width: 340px;
-    width: 100%;
-    text-decoration: none;
-  }
+    .splash-link {
+      display: inline-block;
+      max-width: 340px;
+      width: 100%;
+      text-decoration: none;
+    }
 
-  .splash-link img {
-    display: block;
-    width: auto;
-    max-width: 100%;
-    max-height: 45vh;
-    max-height: 45dvh;
-    margin: 0 auto;
-    border: 1px solid #000000;
-    transition: transform 0.18s ease, opacity 0.18s ease;
-  }
+    .splash-link img {
+      display: block;
+      width: auto;
+      max-width: 100%;
+      max-height: 45vh;
+      max-height: 45dvh;
+      margin: 0 auto;
+      border: 1px solid #000000;
+      transition: transform 0.18s ease, opacity 0.18s ease;
+    }
 
     .splash-link:hover img,
     .splash-link:focus-visible img {
@@ -69,24 +70,41 @@
       transform: scale(1.01);
     }
 
-.splash-caption {
-  display: block;
-  width: 100%;
-  margin-top: 14px;
-  padding-left: 0.14em;
-  text-align: center;
-  text-indent: 0;
-  font-family: sans-serif;
-  font-size: 22px;
-  font-weight: 900;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: #111111;
-}
+    .splash-caption {
+      display: block;
+      width: 100%;
+      margin-top: 14px;
+      padding-left: 0.14em;
+      text-align: center;
+      text-indent: 0;
+      font-family: sans-serif;
+      font-size: 20px;
+      font-weight: 900;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #111111;
+      transition: color 0.15s ease;
+    }
 
     .splash-link:hover .splash-caption,
     .splash-link:focus-visible .splash-caption {
       color: #ff3401;
+    }
+
+    @media (max-width: 520px) {
+      .splash-link {
+        max-width: 240px;
+      }
+
+      .splash-link img {
+        max-height: 38vh;
+        max-height: 38dvh;
+      }
+
+      .splash-caption {
+        font-size: 16px;
+        letter-spacing: 0.12em;
+      }
     }
   </style>
 </head>
