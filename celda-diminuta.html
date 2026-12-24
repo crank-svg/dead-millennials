@@ -16,6 +16,15 @@
       --paper-shadow: 0 12px 36px rgba(0, 0, 0, 0.10), 0 2px 6px rgba(0, 0, 0, 0.06);
     }
 
+      /* Floating Font Size Control */
+        .floating-font {
+          position: fixed;
+          bottom: 20px;
+          right: 84px;
+          z-index: 1000;
+          font-family: sans-serif;
+        }
+
     * {
       box-sizing: border-box;
     }
@@ -1129,5 +1138,16 @@
       document.getElementById('progressBar').style.width = progress + '%';
     });
   </script>
+
+  <!-- Floating Font Size Control -->
+    <details class="floating-font">
+      <summary aria-label="Ajustar tamaño de letra">Aa</summary>
+      <div class="font-popup" role="group" aria-label="Tamaño de letra">
+        <button type="button" class="font-dec" aria-label="Reducir letra">A−</button>
+        <button type="button" class="font-reset" aria-label="Tamaño normal">A</button>
+        <button type="button" class="font-inc" aria-label="Aumentar letra">A+</button>
+      </div>
+    </details>
+  
 </body>
 </html>
