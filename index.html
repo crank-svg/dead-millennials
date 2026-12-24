@@ -21,6 +21,16 @@
   <meta property="og:image" content="https://crank.mx/Images/favicon.jpg">
 
   <style>
+    :root {
+      --desk-bg: #e9e9ec;
+      --paper-bg: #ffffff;
+      --ink: #1f1f22;
+      --muted: #5c5c63;
+      --accent: #ff3401;
+      --rule: #dcdce2;
+      --paper-shadow: 0 12px 36px rgba(0, 0, 0, 0.12), 0 2px 6px rgba(0, 0, 0, 0.06);
+    }
+
     *, *::before, *::after {
       box-sizing: border-box;
     }
@@ -29,90 +39,166 @@
       margin: 0;
       padding: 0;
       min-height: 100%;
-      background-color: #ffffff;
-      color: #111111;
-      font-family: Georgia, serif;
+      background-color: var(--desk-bg);
+      color: var(--ink);
+      font-family: "Georgia", "Times New Roman", serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 100%;
+      background: var(--ink);
+      z-index: 1000;
     }
 
     .splash-wrap {
       min-height: 100vh;
       min-height: 100dvh;
       display: flex;
-      flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 24px 20px;
+      padding: 36px 20px;
+    }
+
+    .cover-sheet {
+      width: 100%;
+      max-width: 560px;
+      background: var(--paper-bg);
+      box-shadow: var(--paper-shadow);
+      border-radius: 2px;
+      padding: 36px 36px 32px;
       text-align: center;
     }
 
     .splash-link {
-      display: inline-block;
-      max-width: 340px;
-      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
       text-decoration: none;
+      color: inherit;
     }
 
-    .splash-link img {
-      display: block;
-      width: auto;
-      max-width: 100%;
-      max-height: 45vh;
-      max-height: 45dvh;
-      margin: 0 auto;
-      border: 1px solid #000000;
-      transition: transform 0.18s ease, opacity 0.18s ease;
+    .cover-frame {
+      width: 100%;
+      border: 1px solid var(--rule);
+      border-radius: 2px;
+      overflow: hidden;
+      background: #faf9f6;
     }
 
-    .splash-link:hover img,
-    .splash-link:focus-visible img {
-      opacity: 0.94;
-      transform: scale(1.01);
-    }
-
-    .splash-caption {
+    .cover-frame img {
       display: block;
       width: 100%;
+      height: auto;
+      max-height: 68vh;
+      max-height: 68dvh;
+      object-fit: contain;
+      transition: transform 0.25s ease, opacity 0.25s ease;
+    }
+
+    .splash-link:hover .cover-frame img,
+    .splash-link:focus-visible .cover-frame img {
+      transform: scale(1.012);
+      opacity: 0.97;
+    }
+
+    .enter-signal {
+      margin-top: 22px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 12px 26px;
+      border: 1.5px solid var(--ink);
+      border-radius: 2px;
+      background: var(--paper-bg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--ink);
+      transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .enter-arrow {
+      display: inline-block;
+      transition: transform 0.2s ease;
+    }
+
+    .splash-link:hover .enter-signal,
+    .splash-link:focus-visible .enter-signal {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #ffffff;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
+    }
+
+    .splash-link:hover .enter-arrow-left,
+    .splash-link:focus-visible .enter-arrow-left {
+      transform: translateX(4px);
+      color: var(--accent);
+    }
+
+    .splash-link:hover .enter-arrow-right,
+    .splash-link:focus-visible .enter-arrow-right {
+      transform: translateX(-4px);
+      color: var(--accent);
+    }
+
+    .splash-meta {
       margin-top: 14px;
-      padding-left: 0.14em;
-      text-align: center;
-      text-indent: 0;
-      font-family: sans-serif;
-      font-size: 20px;
-      font-weight: 900;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 11px;
       letter-spacing: 0.14em;
       text-transform: uppercase;
-      color: #111111;
-      transition: color 0.15s ease;
+      color: var(--muted);
     }
 
-    .splash-link:hover .splash-caption,
-    .splash-link:focus-visible .splash-caption {
-      color: #ff3401;
+    .splash-link:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 6px;
+      border-radius: 2px;
     }
 
     @media (max-width: 520px) {
-      .splash-link {
-        max-width: 240px;
+      .cover-sheet {
+        padding: 20px 18px 22px;
       }
 
-      .splash-link img {
-        max-height: 38vh;
-        max-height: 38dvh;
+      .cover-frame img {
+        max-height: 60vh;
+        max-height: 60dvh;
       }
 
-      .splash-caption {
-        font-size: 16px;
-        letter-spacing: 0.12em;
+      .enter-signal {
+        width: 100%;
+        padding: 12px 16px;
+        font-size: 13px;
+        letter-spacing: 0.15em;
       }
     }
   </style>
 </head>
 <body>
   <main class="splash-wrap">
-    <a href="frontis.html" class="splash-link" aria-label="Entrar a crank.mx">
-      <img src="https://crank.mx/Images/favicon.jpg" alt="Portada de entrada a crank.mx">
-   <span class="splash-caption">← Entrar →</span>
-    </a>
+    <section class="cover-sheet" aria-label="Portada de crank.mx">
+      <a href="frontis.html" class="splash-link" aria-label="Entrar a crank.mx">
+        <span class="cover-frame">
+          <img src="https://crank.mx/Images/entrar.jpg" alt="Portada de Lecturas electrónicas gratuitas crank.mx">
+        </span>
+        <span class="enter-signal">
+          <span class="enter-arrow enter-arrow-left" aria-hidden="true">&rarr;</span>
+          <span>Entrar</span>
+          <span class="enter-arrow enter-arrow-right" aria-hidden="true">&larr;</span>
+        </span>
+      </a>
+      <p class="splash-meta">Pulsa la portada o el botón &middot; Entrar</p>
+    </section>
   </main>
 </body>
 </html>
