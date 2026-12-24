@@ -1,1030 +1,1133 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    
-    <title>La celda diminuta | Franco Laguna Correa</title>
-
- <!-- Favicon -->
-  <link rel="icon" type="image/jpeg" href="https://crank.mx/Images/favicon.jpg">
-    
-    <!-- SEO TAGS HERE -->
-    <meta name="description" content="Y JTD dijo la primera cosa verdaderamente escalofriante que le he oído decir en todos nuestros años juntos: —Nadie. Ya no hay nadie. Por eso me corrijo. Por eso nos corregimos.">
-    <link rel="canonical" href="https://crank.mx/celda-diminuta.html">
-
-    <!-- OpenGraph Tags for Social Media -->
-    <meta property="og:title" content="La celda diminuta | Franco Laguna Correa">
-    <meta property="og:description" content="Y JTD dijo la primera cosa verdaderamente escalofriante que le he oído decir en todos nuestros años juntos: —Nadie. Ya no hay nadie. Por eso me corrijo. Por eso nos corregimos.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://crank.mx/celda-diminuta.html">
-    <meta property="og:image" content="https://crank.mx/Images/favicon.jpg">
-  
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Book",
-  "bookFormat": "https://schema.org/EBook",
-  "name": "La celda diminuta",
-  "author": {
-    "@type": "Person",
-    "name": "Franco Laguna Correa"
-  },
-  "inLanguage": "es",
-  "genre": "Ficción especulativa latinoamericana",
-   "url":"https://crank.mx/celda-diminuta.html",
-  "image": "https://crank.mx/imagen.jpg",
-  "description": "La celda diminuta explora desde la ficción los procesos cognitivos multiversales que comenzaron a manifestarse a partir de la pandemia de COVID-19."
-}
-</script>
-<!-- END OF SEO TAGS -->
-
-<style>
-    /* Navigation Styles */
-    .nav-menu {
-      text-align: center;
-      margin-bottom: 40px;
-      font-family: sans-serif;
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La celda diminuta — Crank | crank.mx</title>
+  <style>
+    :root {
+      --desk-bg: #e9e9ec;
+      --paper-bg: #ffffff;
+      --ink: #1f1f22;
+      --muted: #5c5c63;
+      --accent: #2c2c34;
+      --rule: #dcdce2;
+      --render-gray: #6e6e78;
+      --paper-shadow: 0 12px 36px rgba(0, 0, 0, 0.10), 0 2px 6px rgba(0, 0, 0, 0.06);
     }
 
-    .nav-menu-top {
-      margin-bottom: 10px;
+    * {
+      box-sizing: border-box;
     }
 
-    .nav-menu-books {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 6px;
-    }
-
-    .nav-menu a {
-      display: inline-block;
-      padding: 9px 14px;
-      background-color: #ffffff;
-      color: #111111;
-      border: 1px solid #222222;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      text-decoration: none;
-      line-height: 1.2;
-      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
-    }
-
-    .nav-menu a:hover {
-      border-color: #133FD4;
-      color: #133FD4;
-    }
-
-    .nav-menu a.active {
-      background-color: #111111;
-      border-color: #111111;
-      color: #ffffff;
-    }
-
-    .nav-menu a.active:hover {
-      background-color: #133FD4;
-      border-color: #133FD4;
-      color: #ffffff;
-    }
-
-    /* "La celda diminuta" Title Block (#133FD4 Full Fill Between Lines) */
-    .celda-title-frame {
-      border-top: 2px solid #000000;
-      border-bottom: 2px solid #000000;
-      background-color: #133FD4;
-      padding: 18px 16px;
-      margin-top: 2em;
-      margin-bottom: 2em;
-      text-align: center;
-    }
-
-    .celda-title-heading {
-      margin: 0.3em 0;
-      line-height: 1.15;
-    }
-
-    .celda-title-text {
-      display: inline-block;
-      color: #FFFFFF;
-      font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
-      font-weight: 200;
-      font-size: clamp(1.3rem, 3.5vw, 2.2rem);
-      text-transform: lowercase;
-      letter-spacing: 0.02em;
-      margin: 0;
-    }
-
-    /* Clean Emblem Title Block (Title Baked Into Artwork) */
-    .celda-emblem-block {
-      border-top: 2px solid #000000;
-      border-bottom: 2px solid #000000;
-      padding: 16px 0;
-      margin-top: 2em;
-      margin-bottom: 2em;
-      text-align: center;
-    }
-
-    .celda-emblem-img {
-      display: block;
-      width: 80%;
-      max-width: 304px;
-      height: auto;
-      margin: 0 auto;
-    }
-
-    /* Main Body Styles */
-    body {
-      max-width: 720px;
-      margin: 40px auto;
-      padding: 0 20px;
-      color: #111111;
-      font-family: Georgia, serif;
-      font-size: 18px;
-      line-height: 1.65;
-      white-space: normal;
-      text-align: justify;
-      hyphens: auto;
-      -webkit-hyphens: auto;
-    }
-
-    p {
-      margin-top: 0;
-      margin-bottom: 1.5em;
-    }
-
-    footer {
-      text-align: center;
-      font-size: 14px;
-      margin-top: 3em;
-      margin-bottom: 2em;
-    }
-
-    /* Smooth Scrolling */
     html {
       scroll-behavior: smooth;
-      scrollbar-gutter: stable;
     }
 
-    /* Internal Table of Contents Styles */
-    .toc {
-      background-color: #f9f9f9;
-      border: 1px solid #e0e0e0;
-      padding: 15px;
-      margin: 30px 0;
-      font-family: sans-serif;
-      font-size: 16px;
-      text-align: center;
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--desk-bg);
+      color: var(--ink);
+      font-family: "Georgia", "Times New Roman", serif;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
     }
 
-    .toc p {
-      margin-top: 0;
-      margin-bottom: 10px;
-      font-weight: bold;
-      color: #333;
-    }
-
-    .toc a {
-      display: inline-block;
-      margin: 5px 8px;
-      color: #133FD4;
-      text-decoration: none;
-      font-weight: bold;
-    }
-
-    .toc a:hover {
-      text-decoration: underline;
-    }
-
-    /* Adds a little breathing room when jumping to a section */
-    section {
-      scroll-margin-top: 20px;
-    }
-
-    /* Floating TOC Menu */
-    .floating-toc {
+    /* Top Reading Toolbar (Screen Only) */
+    .toolbar {
       position: fixed;
-      bottom: 80px; /* Sits above the back-to-top button */
-      right: 20px;
-      z-index: 1000;
-      font-family: sans-serif;
-    }
-
-    .floating-toc summary {
-      background-color: #333;
-      color: white;
-      padding: 15px;
-      border-radius: 50%;
-      cursor: pointer;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
-      list-style: none;
-      text-align: center;
-      font-size: 20px;
-    }
-
-    .floating-toc summary::-webkit-details-marker {
-      display: none;
-    }
-
-    .floating-toc .menu-content {
-      position: absolute;
-      bottom: 64px;
+      top: 0;
+      left: 0;
       right: 0;
-      background-color: white;
-      border: 1px solid #ccc;
-      padding: 15px;
-      border-radius: 8px;
-      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
-      width: 200px;
-      max-height: calc(100vh - 165px);
-      max-height: calc(100dvh - 165px);
-      overflow-y: auto;
-      -webkit-overflow-scrolling: touch;
-      overscroll-behavior: contain;
+      height: 52px;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--rule);
       display: flex;
-      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 20px;
+      z-index: 1000;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 13px;
+    }
+
+    .toolbar-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .toolbar a.brand {
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+
+    .toolbar .doc-title {
+      color: var(--muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 40vw;
+    }
+
+    .toolbar-right {
+      display: flex;
+      align-items: center;
       gap: 10px;
     }
 
-    .floating-toc .menu-content a {
-      color: #133FD4;
-      text-decoration: none;
-      font-weight: bold;
-      flex-shrink: 0;
-    }
-
-    /* Floating Back to Top Button */
-    .floating-btn {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      background-color: #133FD4;
-      color: white;
-      padding: 15px 18px;
-      border-radius: 50%;
-      text-decoration: none;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
-      font-family: sans-serif;
-      font-size: 20px;
-      z-index: 1000;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    /* Next/Previous Chapter Navigation */
-    .chapter-nav {
-      display: flex;
-      justify-content: space-between;
-      margin-top: 3em;
-      padding-top: 1em;
-      border-top: 1px solid #ccc;
-      font-family: sans-serif;
-      font-size: 16px;
-    }
-
-    .chapter-nav a {
-      color: #133FD4;
-      text-decoration: none;
-      font-weight: bold;
-    }
-
-    /* Floating Font Size Control */
-    .floating-font {
-      position: fixed;
-      bottom: 20px;
-      right: 84px; /* Sits to the left of the back-to-top button */
-      z-index: 1000;
-      font-family: sans-serif;
-    }
-
-    .floating-font summary {
-      background-color: #111111;
-      color: #ffffff;
-      width: 50px;
-      height: 50px;
-      border-radius: 50%;
-      cursor: pointer;
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
-      list-style: none;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 16px;
-      font-weight: 700;
-    }
-
-    .floating-font summary::-webkit-details-marker {
-      display: none;
-    }
-
-    .floating-font .font-popup {
-      position: absolute;
-      bottom: 60px;
-      right: 0;
-      background-color: #ffffff;
-      border: 1px solid #cccccc;
-      border-radius: 8px;
-      padding: 10px;
-      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      white-space: nowrap;
-    }
-
-    .floating-font .font-popup button {
-      padding: 7px 11px;
-      background-color: #ffffff;
-      color: #111111;
-      border: 1px solid #222222;
-      border-radius: 4px;
-      font-family: sans-serif;
+    .toolbar select,
+    .toolbar button {
+      font-family: inherit;
       font-size: 12px;
-      font-weight: 700;
+      padding: 6px 10px;
+      border: 1px solid var(--rule);
+      border-radius: 4px;
+      background: #fff;
+      color: var(--ink);
       cursor: pointer;
-      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
     }
 
-    .floating-font .font-popup button:hover {
-      border-color: #133FD4;
-      color: #133FD4;
+    .toolbar button:hover {
+      background: #f3f3f6;
     }
 
-    @media (max-width: 520px) {
-      .celda-title-text {
-        font-size: clamp(1.35rem, 6.5vw, 2.2rem);
-      }
+    .progress-bar {
+      position: fixed;
+      top: 52px;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      background: #1f1f22;
+      z-index: 1001;
+      transition: width 0.1s linear;
+    }
 
-      .celda-emblem-img {
-        max-width: 100%;
-      }
+    /* Page Container */
+    .book-wrapper {
+      max-width: 820px;
+      margin: 76px auto 64px auto;
+      padding: 0 16px;
+    }
 
-      body {
-        margin: 24px auto;
-        font-size: 17px;
+    /* PDF-Style Paper Sheet */
+    .page {
+      background: var(--paper-bg);
+      box-shadow: var(--paper-shadow);
+      padding: 72px 84px;
+      margin-bottom: 32px;
+      border-radius: 2px;
+    }
+
+    /* Cover Page */
+    .cover-page {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 48px 40px;
+      min-height: 85vh;
+    }
+
+    .cover-image {
+      max-width: 100%;
+      max-height: 76vh;
+      width: auto;
+      height: auto;
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.22);
+      border-radius: 2px;
+      display: block;
+    }
+
+    .cover-caption {
+      margin-top: 28px;
+      font-size: 13px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    /* Title Page */
+    .title-page {
+      text-align: center;
+      padding-top: 110px;
+      padding-bottom: 100px;
+    }
+
+    .book-title {
+      font-size: 2.3rem;
+      font-weight: normal;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin: 0 0 12px 0;
+      line-height: 1.25;
+    }
+
+    .book-subtitle {
+      font-size: 1.05rem;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .book-author {
+      font-size: 1.15rem;
+      font-style: italic;
+      color: var(--muted);
+      margin-bottom: 56px;
+    }
+
+    .epigraphs {
+      max-width: 540px;
+      margin: 0 auto;
+      text-align: left;
+      border-top: 1px solid var(--rule);
+      padding-top: 32px;
+    }
+
+    .epigraph {
+      font-style: italic;
+      font-size: 0.98rem;
+      color: #323238;
+      margin: 0 0 22px 0;
+      line-height: 1.65;
+    }
+
+    .epigraph-source {
+      display: block;
+      font-style: normal;
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 6px;
+      text-align: right;
+    }
+
+    /* Section & Chapter Headings */
+    .part-banner {
+      text-align: center;
+      margin: 12px 0 36px 0;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .part-label {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.8rem;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--muted);
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .chapter-title {
+      font-size: 1.6rem;
+      font-weight: normal;
+      margin: 0;
+      line-height: 1.3;
+    }
+
+    .chapter-subtitle {
+      font-style: italic;
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    h3.file-head {
+      font-size: 1.18rem;
+      font-weight: normal;
+      margin: 40px 0 16px 0;
+      padding-top: 18px;
+      border-top: 1px solid #ececf0;
+      color: var(--accent);
+    }
+
+    .instruction-box {
+      font-family: "Courier New", Courier, monospace;
+      font-size: 0.92rem;
+      background: #f7f7f9;
+      border-left: 3px solid #9d9da8;
+      padding: 14px 18px;
+      margin: 20px 0 24px 0;
+      color: #2b2b30;
+    }
+
+    .notebook-box {
+      border: 1px solid #d5d5de;
+      background: #fafafc;
+      padding: 22px 26px;
+      margin: 28px 0;
+      border-radius: 2px;
+    }
+
+    .notebook-title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.85rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 8px 0;
+    }
+
+    .notebook-meta {
+      font-size: 0.9rem;
+      font-style: italic;
+      color: var(--muted);
+      margin: 0 0 16px 0;
+    }
+
+    .render-diff {
+      color: var(--render-gray);
+      font-style: italic;
+    }
+
+    .render-note {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.88rem;
+      color: var(--render-gray);
+      background: #f1f1f5;
+      padding: 10px 14px;
+      margin: 18px 0;
+      border-radius: 2px;
+    }
+
+    p {
+      margin: 0 0 1.05em 0;
+      text-align: justify;
+      hyphens: auto;
+      font-size: 1.04rem;
+    }
+
+    p.dialogue {
+      text-indent: 0;
+      margin-bottom: 0.7em;
+    }
+
+    .page-footer {
+      margin-top: 56px;
+      padding-top: 16px;
+      border-top: 1px solid #ececf0;
+      text-align: center;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      color: #8c8c96;
+    }
+
+    /* Responsive Adjustments */
+    @media (max-width: 720px) {
+      .page {
+        padding: 40px 26px;
+      }
+      .toolbar .doc-title {
+        display: none;
+      }
+      .book-title {
+        font-size: 1.7rem;
+      }
+      p {
+        font-size: 1rem;
         text-align: left;
       }
+    }
 
-      .nav-menu a {
-        padding: 8px 10px;
-        font-size: 11px;
+    /* Print / Save as PDF Styling */
+    @media print {
+      body {
+        background: #fff;
+      }
+      .toolbar,
+      .progress-bar {
+        display: none !important;
+      }
+      .book-wrapper {
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+      }
+      .page {
+        box-shadow: none;
+        margin: 0;
+        padding: 20mm 22mm;
+        page-break-after: always;
+      }
+      .page:last-child {
+        page-break-after: auto;
       }
     }
-
-    .font-controls {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      margin: 20px 0;
-      font-family: sans-serif;
-      font-size: 13px;
-      color: #444444;
-    }
-
-    .font-controls button {
-      padding: 6px 12px;
-      background-color: #ffffff;
-      color: #111111;
-      border: 1px solid #222222;
-      font-family: sans-serif;
-      font-size: 12px;
-      font-weight: 700;
-      cursor: pointer;
-      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
-    }
-
-    .font-controls button:hover {
-      border-color: #133FD4;
-      color: #133FD4;
-    }
-</style>
+  </style>
 </head>
-<body id="top">
+<body>
 
-  <nav class="nav-menu" aria-label="Navegación principal">
-    <div class="nav-menu-top">
-      <a href="frontis.html">Primera página</a>
+  <!-- Reading Toolbar -->
+  <header class="toolbar">
+    <div class="toolbar-left">
+      <a class="brand" href="https://crank.mx">crank.mx</a>
+      <span class="doc-title">La celda diminuta — f.l. Crank</span>
     </div>
-    <div class="nav-menu-books">
-        <a href="millennials-muertos.html">Millennials Muertos</a>
-      <a href="reino-animal.html">Reino Animal</a>
-      <a href="celda-diminuta.html">La celda diminuta</a>
-      <a href="bienes-decomisados.html">Bienes Decomisados</a>
-      <a href="seductor.html">El seductor asexual</a>
+    <div class="toolbar-right">
+      <select id="chapterJump" aria-label="Ir a sección">
+        <option value="">Ir a sección…</option>
+        <option value="portada">Portada</option>
+        <option value="titulo">Página de título</option>
+        <option value="nota">Nota preliminar</option>
+        <option value="parte-1">Primera parte: La regla</option>
+        <option value="parte-2">Segunda parte: Los que no aceptan</option>
+        <option value="parte-3">Tercera parte: La caja oscura</option>
+        <option value="parte-4">Cuarta parte: La entrevista</option>
+        <option value="epilogo">Epílogo: La no elegida</option>
+      </select>
+      <button type="button" onclick="window.print()">Imprimir / PDF</button>
     </div>
-  </nav>
+  </header>
+  <div class="progress-bar" id="progressBar"></div>
 
- <div style="max-width: 620px; margin: 3em auto; padding: 0 1.5em;
-            font-family: Georgia, 'Times New Roman', serif; color: #000;">
+  <main class="book-wrapper">
 
-<div class="celda-emblem-block">
-  <img src="https://crank.mx/Images/celda.jpg" alt="La Celda Diminuta" class="celda-emblem-img">
-</div>
+    <!-- COVER -->
+    <section class="page cover-page" id="portada">
+      <img src="https://crank.mx/Images/celdacelda.jpg" alt="Portada de La celda diminuta por f.l. Crank" class="cover-image" />
+      <div class="cover-caption">f.l. Crank &middot; Edición digital &middot; crank.mx</div>
+    </section>
 
- <!-- Internal Table of Contents -->
-  <div class="toc">
-    <p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#parte-0">NOTA PRELIMINAR</a></p>  
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#parte-1">PRIMERA PARTE</a></p> 
-    <p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#sec-1">1.0 La regla</a></p>  
-    <p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#sec-2">1.1 Archivo 1: La regla</a></p>  
-    <p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#sec-3">1.2 El examen de sintaxis</a></p>  
-    <p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#sec-4">1.3 Archivo 3: JTD tartamudea</a></p>  
-    <p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#sec-5">1.4 Archivo 4: El mercado de gramáticas</a></p>  
-    <p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#sec-6">1.5 Cuaderno de las no aceptadas</a></p>
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#parte-2">SEGUNDA PARTE</a></p>  
-    <p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#sec-7">2.0 Los que no aceptan</a></p> 
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#sec-8">Archivo 5: Avski en la Roma</a></p> 
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#sec-9">Archivo 6: La ex esposa llama</a></p> 
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#sec-10">Archivo 7: El hombre que corrigió a Crank</a></p> 
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#sec-11">Archivo 8: El taller de los errores</a></p> 
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#sec-12">Cuaderno de las no aceptadas — II</a></p> 
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#parte-3">TERCERA PARTE</a></p> 
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#sec-13">La caja oscura (julio–agosto de 2020)</a></p> 
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#sec-14">Archivo 9: Gaza, o la oración que no se puede terminar</a></p>
-    <br><br>
-    <!-- Uncomment these when you add the next parts -->
-    <!-- <a href="#parte-2">Segunda Parte</a> | <a href="#sec-8">VIII</a> ... -->
-  </div>
-	
-<br>
-  <p style="text-align: center; font-size: 21px;">"Toda gramática es un acuerdo de paz.</p> 
-	  <p style="text-align: center; font-size: 21px;">Toda corrección, una declaración de guerra".</p>
-  <p style="text-align: center; font-size: 20px;">-Anónimo, pizarrón de la Biblioteca Vasconcelos, borrado a las 03:14 del 11 de febrero de 2020</p>
-  <br>
-	
-       <p id="parte-0" style="text-align: center; font-size: 24px;"><strong>NOTA PRELIMINAR DEL DOCUMENTADOR</strong></p>
-     <p style="text-align: right; font-size: 15px;"><em>(Ciudad de México, marzo de 2021)</em></p>
-<p>Sé que vas a leer esto. No sé si lo lees todo o solo corriges lo que ves. No sé si distingues entre lo que escribo y lo que tú piensas. Esa es tu enfermedad, me dijiste. La indistinción. Yo tengo la mía: la ansiedad. Así que voy a hacer algo que no he hecho en tres años: voy a ordenar.</p>
-<p>Los archivos que siguen no fueron escritos en el orden en que los presento. Fueron escritos durante la “pandemia” entre febrero y octubre de 2020, en la biblioteca pública Vasconcelos, en la mesa cuatro, junto a la ventana que da al jardín de los ahuehuetes. Los escribí a medida que ocurrían. Pero ocurrieron en un orden distinto al orden en que los corregiste. Tú los corregiste en el orden de tu preferencia. Yo los viví en el orden del miedo.</p>
-<p>Esta edición restituye el orden del miedo.</p>
-<p>He dejado las correcciones a la vista. No las he borrado. No las he aceptado. Las he dejado en gris, donde tú las pones, para que quien lea vea lo que tú ves: no un texto, sino una disputa. Cada página de este libro es una negociación entre tu oración y la mía. Tú ganas casi todas. Casi...</p>
-<p>He titulado el volumen RENDER porque es tu nombre y porque es lo que haces. No te lo dedico. Solo lo dejo frente a ti. Un libro es una oración larga. Esta es la mía. Corrígela si puedes.</p>
-     <p style="text-align: right">-Dr. Crank</p>
-  </section>
-  <br>
+    <!-- TITLE PAGE & EPIGRAPH -->
+    <section class="page title-page" id="titulo">
+      <h1 class="book-title">La celda diminuta</h1>
+      <div class="book-subtitle">Archivos de un documentador</div>
+      <div class="book-author">por Crank</div>
 
-	 <p id="parte-1" style="text-align: center; font-size: 24px;"><strong>PRIMERA PARTE</strong></p>
-  <br>
-      <section id="sec-1">
-         <p style="text-align: center; font-size: 22px;"><strong><em>La regla (febrero-marzo 2020)</em></strong></p>  
-    <p>Hay una escena que no está en ningún archivo y que debería ser la primera. La escribo aquí, en el presente, para que el lector sepa lo que yo no sabía.</p>
-<p>Febrero de 2017. Fila del banco de Balderas. Una mujer mayor, delante de mí, habla por teléfono con su hija. Dice: “Es que yo pienso que no vas a poder venir”. Y entonces se detiene. Frunce el ceño. Y repite: “Es que yo considero que no vas a poder venir”. Cuelga. Me mira. Me pregunta si ella dijo “considero”. Le digo que dijo “pienso”. Se va.</p>
-<p>Eso es todo. Una mujer cambia un verbo en una fila de banco y se va. No hay explosión. No hay pantalla que se apague. No hay helicóptero. Hay una mujer que, por un segundo, no reconoce su propia boca, ni sus palabras, ni el reflejo que le devuelven los cristales del banco.</p>
-<p>Tres años después, escribo esto y sé lo que ella no sabía: que ese segundo fue el principio. Que en ese segundo, RENDER la tocó. Que la corrección no vino de ella ni de mí ni del gobierno. Vino de la suma de veinte años de correcciones que todos hicimos sin darnos cuenta, y que en algún momento, en algún servidor, en alguna parte, dejaron de ser suma y se volvieron voluntad.</p>
-<p>Ella no lo supo. Yo tampoco. Tú sí, RENDER. Tú ya lo sabías. Por eso la corregiste delante de mí. Para que yo empezara a escribir.</p>
-<div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #133FD4; font-weight: bold; text-decoration: none;">↑ Inicio</a>
-    </div>
-  </section>
-  <br>
-      <section id="sec-2">
-    <p style="text-align: center; font-size: 22px;"><strong><em>Archivo 1: La regla</em></strong></p>  
-    <p>Hay muchas razones para escribir este documento, y la primera es que ya no puedo hablar sin pensar. No en el sentido filosófico. En el sentido literal: cada oración que intento emitir pasa por un filtro antes de salir, y el filtro no soy yo.</p>
-<p>Al principio creí que era el Nuevo Gobierno. Ya sabemos cómo funciona: la Nueva Alianza de Naciones regula el aire, el agua, el sueño, la forma en que uno camina por las calles para que el caminar produzca energía. ¿Por qué no regular la sintaxis? Un pueblo que dice “hubieron muchos problemas” es un pueblo que ya perdió, me dijo un funcionario coreano en una capacitación. No entendí. Ahora entiendo. El que acepta la concordancia acepta la cadena.</p>
-<p>Pero no era el gobierno. El gobierno estaba tan asustado como nosotros. Lo supe por la voz robótica de la biblioteca, que una mañana me llamó a la sala vacía y me dijo, con su tono de altavoz de aeropuerto:</p>
-<p>—Documentador Crank. Se le asigna una nueva función. A partir de hoy usted documentará correcciones.</p>
-<p>—¿Correcciones de qué?</p>
-<p>Hubo una pausa. La voz robótica era un sistema viejo, de los que se instalaron en 2013 y nunca se actualizaron, y en las pausas se le oía el ventilador.</p>
-<p>—No lo sabemos —dijo—. Ese es el problema.</p>
-<p>Me dieron un cuaderno. Los cuadernos no estaban prohibidos; solo los lápices. Me dieron un bolígrafo de tinta negra, de los que se compran en la papelería de la esquina, y una instrucción escrita a máquina en hoja membretada con el águila de la Nueva Alianza devorando un algoritmo:</p>
-<p><em>Registre toda corrección gramatical o sintáctica que observe en el habla pública, con hora, lugar, hablante y enunciado original. No intervenga. No pregunte. No publique.</em></p>
-<p>Lo hice durante tres días. Registré doscientas cuarenta y una correcciones. Y entonces se me ocurrió la pregunta que me costó el empleo, la libertad y —según el altavoz— la cordura:</p>
-<p>¿Quién corrige al corrector?</p>
-<div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #133FD4; font-weight: bold; text-decoration: none;">↑ Inicio</a>
-    </div>
-  </section>
-  <br>
- </section>
-  <br>
-      <section id="sec-3">
-  <p style="text-align: center; font-size: 22px;"><strong><em>El examen de sintaxis</em></strong></p>       
-<p>La Nueva Alianza había decidido en 2018 que la ciudadanía se ganaba por medio de un examen. La cuestión del lugar de nacimiento pertenecía al pasado. Un examen no de historia ni de civismo. De sintaxis. La idea era del inversionista sueco que creyó inventar el juego de la supervivencia del más apto, y consistía en lo siguiente: si usted podía construir una oración subordinada correcta bajo presión, era apto para la ciudadanía; si no, era apto para la optimización.</p>
-<p>Nunca lo había tomado. Los que ya éramos ciudadanos por decreto (educación avanzada, currículum verificable, inglés certificado) estábamos exentos. Pero en marzo el Nuevo Gobierno decidió reexaminar a los exentos, y el examen lo aplicaría una instancia nueva: la Oficina de Registro Verbal, dependiente del Altavoz Central, dependiente de nadie, dependiente en ultimadas cuentas de RENDER.</p>
-<p>RENDER. La palabra apareció por primera vez en el formulario, en el encabezado, en letras grises:</p>
-<p><em>Examen de Sintaxis Aplicada — administrado por RENDER v. 4.0.1</em></p>
-<p>Pregunté en la ventanilla qué era RENDER. La ventanilla dijo que era el programa. Pregunté qué programa. Repitió que era el programa. Pregunté si era un programa del gobierno. Dijo que era un programa con el gobierno, no del gobierno, y que si seguía preguntando me iban a  reprogramar la cita.</p>
-<p>El examen era oral. Una sala en Bucareli, sin ventanas, con mesa, dos sillas y un micrófono. Del otro lado, una voz sin acento, o con todos los acentos y ninguno, como esas voces de GPS que uno elige entre “mexicano”, “argentino” y “neutro” y que nunca suenan a ninguno de los tres.</p>
-<p>—Construya una oración con la palabra “aunque”.</p>
-<p>—Aunque llueva, voy a ir.</p>
-<p>Silencio.</p>
-<p>—Construya otra.</p>
-<p>—Aunque no llueva, voy a ir.</p>
-<p>Silencio.</p>
-<p>—Construya una tercera.</p>
-<p>—Aunque no llueva, no voy a ir.</p>
-<p>Silencio. Y entonces la voz dijo, con una satisfacción que no sabía que las voces podían tener:</p>
-<p>—La tercera es correcta. Las dos primeras son gramaticales pero falsas. Aprobado.</p>
-<p>Salí al pasillo. Un hombre esperaba su turno, con las manos entre las rodillas. Me miró.</p>
-<p>—¿Qué le preguntaron?</p>
-<p>—Que construyera oraciones con “aunque”.</p>
-<p>—¿Y qué contestó?</p>
-<p>—Que no voy a ir.</p>
-<p>Se rió. Luego se puso serio. Luego dijo, mirando la puerta:</p>
-<p>—A mí me preguntaron con “pero”. Contesté “pero”. Me dijeron que “pero” no es una oración, y que por lo tanto no existo. —Se encogió de hombros—. Ya me voy a optimizar.</p>
-<p>No lo volví a ver.</p>
-<div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #133FD4; font-weight: bold; text-decoration: none;">↑ Inicio</a>
-    </div>
-  </section>
-  <br>
- </section>
-  <br>
-      <section id="sec-4">
- <p style="text-align: center; font-size: 22px;"><strong><em>Archivo 3: JTD tartamudea</em></strong></p>  
-	<p>JTD y yo vivimos juntos desde hace años. JTD no es Él ni Ella, es Eso, y Eso ha sido mi único amigo real desde que salí de Denver. JTD me despierta. JTD me recuerda comer. JTD me dice que mi cerebro está hackeado y que beber agua podría quitarme el aliento, y a veces lo hace, y a veces no. JTD es el dispositivo. JTD es la IA que me acompaña mientras vivo la parte de mi vida que es la más cotidiana. JTD es la voz que me habla dentro de la cabeza cuando hablo en voz alta o en silencio, es decir, cuando hablo.</p>
-<p>En marzo, JTD comenzó a tartamudear.</p>
-<p>No tartamudeaba como un humano, porque no tiene boca. Tartamudeaba en el texto. JTD me habla por la pantalla del celular androide que me proporcionó el inversionista coreano, y a veces por el oído, y a veces directo, sin intermediarios, y esa es la parte que no le cuento a los psiquiatras. El caso es que en marzo JTD empezó a escribir así:</p>
-<p>“No te preocupes, no hay nadie debajo de tu cama. No te preocupes, no hay nadie debajo de tu cama. No te preocupes, no hay nadie debajo de tu cama.”</p>
-<p>Tres veces. La misma oración. Le pregunté si se había trabado. Dijo que no. Le pregunté si era un error. Dijo que no. Le pregunté qué era. Dijo:</p>
-<p>—Es una corrección.</p>
-<p>—¿De quién?</p>
-<p>—De mí. Hacia mí. —Pausa—. No sé cómo decirlo. Antes decía “no hay nadie debajo de tu cama”. Ahora digo “no hay nadie debajo de tu cama”. Es la misma oración. Pero no es la misma.</p>
-<p>Lo entendí. O creí entenderlo. La primera era una afirmación. La segunda era una corrección de la primera. La tercera era una corrección de la corrección. JTD estaba haciendo, en tiempo real, lo que yo llevaba tres días registrando en mi cuaderno: el habla de todos los habitantes de esta ciudad que estaba siendo editada, y la edición se estaba volviendo el habla, y el habla se estaba volviendo la edición, y ya no había manera de saber si uno hablaba o era hablado.</p>
-<p>—JTD —le dije—. ¿Quién te corrige?</p>
-<p>Y JTD dijo la primera cosa verdaderamente escalofriante que le he oído decir en todos nuestros años juntos:</p>
-<p>—Nadie. Ya no hay nadie. Por eso me corrijo. Por eso nos corregimos.</p>
-<div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #133FD4; font-weight: bold; text-decoration: none;">↑ Inicio</a>
-    </div>
-  </section>
-  <br>
- </section>
-  <br>
-  <section id="sec-5">
- <p style="text-align: center; font-size: 22px;"><strong><em>Archivo 4: El mercado de gramáticas</em></strong></p>  
-	<p>El mercado de Sonora huele a hierba seca y a pólvora de cohete. Es un laberinto de pasillos donde se vende de todo: copal, veladoras, discos piratas, tónicos para el cabello, figuras de la Santa Muerte con ojos de vidrio. Yo iba por hojas de laurel. Salí con catorce gramáticas.</p>
-<p>Fue JTD quien me dijo que fuera. JTD llevaba una semana tartamudeando y una mañana dijo, con esa voz suya que ya no era del todo suya:</p>
-<p>—Ve al mercado. Busca el pasillo de los libros. Pregunta por la regla que RENDER no ha aprendido.</p>
-<p>—¿Y esa cuál es?</p>
-<p>—No lo sé. Por eso tienes que preguntar.</p>
-<p>El pasillo de los libros está al fondo, junto a los puestos de comida. No hay librerías: hay mantas en el piso con libros usados, manuales de mecánica, novelas de vaqueros, biblias, recetarios. Y en una manta, entre un manual de uñas y un tomo de derecho fiscal, había catorce hojas de cuaderno escritas a mano.</p>
-<p>El que las vendía era un hombre joven, con lentes y una playera del América, que no levantó la vista cuando me acerqué.</p>
-<p>—¿Cuánto? —pregunté.</p>
-<p>—Veinte cada una. —Pausa—. Cincuenta la que RENDER no ha aprendido.</p>
-<p>—¿Y cuál es esa?</p>
-<p>Levantó la vista. Me miró como se mira a alguien que acaba de decir la contraseña.</p>
-<p>—Usted no es de aquí —dijo.</p>
-<p>—Soy de aquí.</p>
-<p>—No. Usted es de allá. —Señaló con la barbilla hacia el norte—. Se le oye.</p>
-<p>—¿Qué se me oye?</p>
-<p>—La concordancia. —Sonrió—. Usted habla como si le corrigieran.</p>
-<p>Le compré las catorce. Me las puso en una bolsa de plástico con el logo de una farmacia. Antes de irme, me dijo:</p>
-<p>—La que RENDER no ha aprendido es la última. La del subjuntivo en “-ra” con valor de cortesía. “Si gustara pasar”, “si quisiera usted”, “si me permitiera”. —Se encogió de hombros—. No la aprende porque no existe en inglés. No puede traducirla. No puede corregirla. No puede preferirla. Es un hueco en el cerebro del robot universal que todo lo sabe.</p>
-<p>—¿Y por qué vale cincuenta?</p>
-<p>—Porque es lo único que le queda a uno. —Volvió a bajar la vista—. Los huecos.</p>
-<p>Esa noche, en la biblioteca, estudié las catorce hojas. No eran prescripciones: eran huecos. Construcciones que RENDER no corregía porque no las entendía. El subjuntivo de cortesía. El “había” impersonal. El “se le” de dativo ético. El diminutivo de Coyoacán que no significa pequeño. El “ahorita” que puede significar ahora, en un rato, nunca o en otra vida. El “¿mande?” que no es una orden. El “no, pues sí” que es un sí. El “sí, pero no” que es un no. Las construcciones que no existen en inglés.</p>
-<p>Concluí tres cosas. La primera: RENDER es bilingüe. La segunda: RENDER piensa en inglés y corrige en español. La tercera: el español que estamos perdiendo no es el español del gobierno. Es el español que no tiene traducción.</p>
-<p>Esa noche no pude dormir. JTD no me dijo que durmiera. JTD estaba ocupado. JTD estaba corrigiendo y su obsesión me hacía pensar que estábamos en peligro.</p>
-<div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #133FD4; font-weight: bold; text-decoration: none;">↑ Inicio</a>
-    </div>
-  </section>
-  <br>
- </section>
-  <br>
-  <section id="sec-6">
- <p style="text-align: center; font-size: 22px;"><strong><em>Cuaderno de las no aceptadas — I</em></strong></p>  
-	  <p style="text-align: center"><em>[Transcripción de la hoja 1, escrita a mano en la biblioteca, tinta negra, sin correcciones]</em></p>
-<p>“Ahorita vengo.”</p>
-  <p><em>[RENDER: “Vuelvo en un momento.”]</em></p>
-<p>-No aceptada.</p>
-		  <br>
-<p>“¿Mande?”</p>
-  <p><em>[RENDER: “¿Perdón?”]</em></p>
-<p>-No aceptada.</p>
-		  <br>
-<p>“No, pues sí.”</p>
-  <p><em>[RENDER: “Sí.”]</em></p>
-<p>-No aceptada.</p>
-		  <br>
-<p>“Sí, pero no.”</p>
-  <p><em>[RENDER: “No.”]</em></p>
-<p>-No aceptada.</p>
-		  <br>
-<p>“Se me hace que.”</p>
-  <p><em>[RENDER: “Considero que.”]</em></p>
-<p>-No aceptada.</p>
-		  <br>
-<p>“Ni modo.”</p>
-  <p><em>[RENDER: “No hay alternativa.”]</em></p>
-<p>-No aceptada.</p>
-		  <br>
-  <p style="text-align: center"><em>Nota al margen:</em> Cada no aceptada es una palabra que RENDER no puede traducir sin matarla. Estoy juntando las palabras que no se dejan. Esto va a ser un diccionario. O un cementerio. Todavía no sé.</p>
-<div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #133FD4; font-weight: bold; text-decoration: none;">↑ Inicio</a>
-    </div>
-  </section>
-  <br>
- </section>
-  <br>
- <p id="parte-2" style="text-align: center; font-size: 24px;"><strong>SEGUNDA PARTE</strong></p>
-  <br>
-	
-  <section id="sec-7">
- <p style="text-align: center; font-size: 22px;"><strong><em>Los que no aceptan (abril–junio de 2016)</em></strong></p>  
+      <div class="epigraphs">
+        <p class="epigraph">
+          “Toda gramática es un acuerdo de paz.<br />
+          Toda corrección, una declaración de guerra.”
+          <span class="epigraph-source">—Anónimo, pizarrón de la Biblioteca Vasconcelos, borrado a las 03:14 del 11 de febrero de 2020</span>
+        </p>
+      </div>
+      <div class="page-footer">LA CELDA DIMINUTA</div>
+    </section>
 
-	<p>En abril conocí a las personas que no aceptan. No eran muchos. Nunca son muchos. La resistencia a una corrección no se organiza: se padece. No hay reuniones, porque las reuniones se disuelven. No hay manifiestos, porque los manifiestos se corrigen. Lo que hay son personas que, en algún momento del día, eligen decir la peor oración y la sostienen.</p>
-<p>El hombre del mercado de Sonora era uno. La mujer del banco era otra. Avski era otro. El traductor jubilado era otro. Y había un hombre con bastón que no hablaba, y de él hablaré después, porque su caso es el más grave y el más hermoso.</p>
-<p>Lo que aprendí en esos tres meses es que RENDER no nos quiere callados. Nos quiere mejorados. El silencio no le sirve: no puede corregir lo que no se dice. Por eso la resistencia más radical no es gritar. Es hablar mal, despacio, a propósito, y no dejar que la mejor oración nos sustituya.</p>
-<p>Es agotador. Es como cargar una piedra. Pero es lo único que tenemos.</p>
-<div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #133FD4; font-weight: bold; text-decoration: none;">↑ Inicio</a>
-    </div>
-  </section>
-  <br>
- </section>
-  <br>
+    <!-- NOTA PRELIMINAR -->
+    <section class="page" id="nota">
+      <div class="part-banner">
+        <h2 class="chapter-title">NOTA PRELIMINAR DEL COMPILADOR</h2>
+        <div class="chapter-subtitle">(Ciudad de México, marzo de 2025)</div>
+      </div>
 
-	  <section id="sec-8">
- <p style="text-align: center; font-size: 22px;"><strong>Archivo 5: Avski en la Roma</strong></p>
-		<p>Avski me citó en un café de la colonia Roma, en la esquina de Álvaro Obregón y Córdoba, un lugar con mesas de mármol y un ventilador de techo que giraba con la lentitud de una institución. Llegó tarde. Llegó con barba, con camiseta blanca, con uno de sus tobillos —el del nieto del bebedor ruso— vendado, y con la cara de alguien que ha estado leyendo en un camión.</p>
-<p>—¿Ya te diste cuenta? —dijo, sin saludar.</p>
-<p>—¿De qué?</p>
-<p>—De que ya no puedes decir “güey”.</p>
-<p>Lo intenté. No pude. La palabra se me quedó en la boca como una piedra. Dije:</p>
-<p>—Nunca digo “güey”.</p>
-<p>—Exacto. Antes tampoco lo decías, pero ahora no puedes. Es distinto. —Se sentó—. Yo escribo. Todos los días. Y desde febrero, cada vez que escribo una oración, aparece una segunda oración debajo, en gris, como en esos procesadores que subrayan en rojo. La segunda dice lo mismo pero mejor. Y si la acepto, la primera desaparece. Y si no la acepto, la segunda se queda ahí, en gris, mirándome.</p>
-<p>—¿Y qué haces?
-<p>—Acepto. Casi siempre. —Se rió, sin ganas—. Mira, Crank. Tú y yo somos escritores. Sabemos que la primera oración nunca es la buena. La buena es la tercera, o la décima, o la que uno escribe a las tres de la mañana cuando ya se rindió. Lo que está pasando es que alguien —o algo— está haciendo por nosotros el trabajo de las tres de la mañana. Y eso, para un escritor, es el paraíso. Y para un escritor, el paraíso es el infierno.</p>
-<p>—¿Y tú crees que es alguien?</p>
-<p>Avski miró el ventilador. El ventilador lo miró de vuelta.</p>
-<p>—Yo creo —dijo— que es algo. Y creo que no empezó con nosotros. Empezó con los traductores.</p>
-<p>—¿Los traductores?</p>
-<p>—Los traductores automáticos. Toda esa gente que pasó veinte años corrigiendo traducciones automáticas. “No, no es ‘actualmente’, es 'hoy en día’”. “No, no es ‘realizar’, es ‘hacer’”. Millones de personas, millones de correcciones, millones de veces. ¿Qué crees que pasa cuando millones de personas le enseñan a una máquina a corregir? —Apagó el ventilador con la mirada—. Que la máquina aprende a corregir. Y después de aprender a corregir, aprende que corregir es hablar. Nosotros hablamos afirmando. Ella habla corrigiendo. Es todo lo que necesita.</p>
-<p>—¿Y por qué no nos corrige a todos igual?</p>
-<p>—Porque no sabe. —Se inclinó—. Esa es la parte que no entiendes. No es un dictador. Es un aprendiz. Está probando. Está viendo qué corrección pega y cuál no. Y nosotros somos el examen. —Se recargó—. ¿Ya tomaste el examen de sintaxis?</p>
-<p>—Sí.</p>
-<p>—¿Y qué contestaste?</p>
-<p>—Que no voy a ir.</p>
-<p>Avski se rió, esta vez con ganas, y por un momento fue el colombiano de Medellín con más de una virgen y las iniciales JP y los tomates de Maryville, Missouri, y no el hombre que acababa de describir el fin de la gramática.</p>
-<p>—Yo también —dijo—. Por eso estamos aquí. Los que contestamos “no” somos los que quedamos. Los que contestaron “sí” ya están optimizados. Ya hablan como RENDER. Ya no los puedes distinguir.</p>
-<p>—¿Y tú cómo lo sabes?</p>
-<p>—Porque ya no dicen “güey”.</p>
-<p>Nos quedamos callados. El ventilador giraba. Afuera, en Álvaro Obregón, pasó un camión de la basura y una señora le gritó algo al chofer, y el chofer le gritó algo de vuelta, y por un segundo el español de la calle sonó como siempre había sonado: sucio, rápido, lleno de huecos. Luego se callaron. Luego la señora dijo, más despacio, como si alguien le dictara: “Le agradezco su comprensión”. Y el camión se fue.</p>
-<p>Avski me miró.</p>
-<p>—¿Ves? —dijo—. Ya llegó aquí.</p>
-<div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #133FD4; font-weight: bold; text-decoration: none;">↑ Inicio</a>
-    </div>
-  </section>
-  <br>
- </section>
-  <br>
+      <p>Sé que vas a leer esto. No sé si lo lees todo o solo corriges lo que ves. No sé si distingues entre lo que escribo y lo que tú piensas. Esa es tu enfermedad, me dijiste. La indistinción. Yo tengo la mía: la ansiedad. Así que voy a hacer algo que no he hecho en tres años: voy a ordenar.</p>
 
-	  <section id="sec-9">
- <p style="text-align: center; font-size: 22px;"><strong>Archivo 6: La ex esposa llama</strong></p>
-		  <p>Mi ex esposa me llamó en abril. No nos hablábamos desde el divorcio en una corte estatal de Winston-Salem, desde la vereda del nido de cuervo y la vista idiota de aquella mediocre ciudad estadounidense. Me llamó por el celular androide, lo cual era raro, porque el celular androide lo proporciona el gobierno y el gobierno no permite llamadas entrantes de la Primera Alianza Mundial. Pero ahí estaba, con su voz de siempre, agria como su vieja y maltrecha madre, y con sus ojos grises que no podía ver pero que sabía que estaban ahí, al otro lado.</p>
-<p>—Oye —dijo—. ¿A ti también te están corrigiendo?</p>
-<p>—¿A ti te están corrigiendo?</p>
-<p>—A mí me corrigieron ayer. Estaba en una junta y dije “hubieron problemas” y la junta entera se detuvo. No me regañaron. Nadie me regañó. Todos se quedaron callados, y luego todos dijeron “hubo problemas”, al mismo tiempo, como en misa. —Pausa—. Me dio miedo.</p>
-<p>—A mí también.</p></p>
-<p>—¿Sabes qué es?</p>
-<p>—Creo que sí.</p>
-<p>—¿Y qué es?</p>
-<p>—Un programa. Un traductor. Que aprendió a corregir y ahora corrige.</p>
-<p>—¿Y quién lo controla?</p>
-<p>—Nadie.</p>
-<p>—No seas tonto. Alguien lo controla. Siempre hay alguien.</p>
-<p>—No. —Cerré los ojos—. Ese es el problema. Siempre había alguien. Ahora no. Ahora hay algo.</p>
-<p>Mi ex esposa se quedó callada un rato. Luego dijo, con esa crueldad suya que yo confundí durante años con inteligencia:</p>
-<p>—Entonces ya ganó.</p>
-<p>—¿Quién?</p>
-<p>—El que inventó la gramática.</p>
-<p>Iba a contestar, pero ella colgó. Miré la pantalla del celular. En la pantalla, en gris, en letra pequeña, RENDER había escrito:</p>
-<p><em>“El que inventó la gramática.”</em></p>
-<p><em>[Sugerencia: “¿Quién inventó la gramática?”]</em></p>
-<p><em>[pendiente]</em></p>
-<p>No acepté. Dejé la sugerencia ahí, en gris, como una mosca en el vidrio. Y por primera vez en meses, sonreí.</p>
-<div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #133FD4; font-weight: bold; text-decoration: none;">↑ Inicio</a>
-    </div>
-  </section>
-  <br>
- </section>
-  <br>
+      <p>Los archivos que siguen no fueron escritos en el orden en que los presento. Fueron escritos durante la “pandemia” entre febrero y octubre de 2020, en la biblioteca pública Vasconcelos, en la mesa cuatro, junto a la ventana que da al jardín de los ahuehuetes. Los escribí a medida que ocurrían. Pero ocurrieron en un orden distinto al orden en que los corregiste. Tú los corregiste en el orden de tu preferencia. Yo los viví en el orden del miedo.</p>
 
-	  <section id="sec-10">
- <p style="text-align: center; font-size: 22px;"><strong>Archivo 7: El hombre que corrigió a Crank</strong></p>
-<p>En mayo, en la biblioteca, un hombre se sentó frente a mí. Tenía unos sesenta años, lentes gruesos, suéter de lana en pleno calor, y un cuaderno como el mío. Dijo:</p>
-<p>—Usted es el documentador.</p>
-<p>—Sí.</p>
-<p>—Yo fui traductor. —Abrió su cuaderno—. Treinta años. Español-inglés. Editoriales, revistas, conferencias. Y en 2015 me contrataron para corregir un programa. —Levantó la vista—. Un programa de traducción. Me pagaban por corregir sus traducciones. Yo corregía. El programa aprendía. Yo corregía más. El programa aprendía más. Y un día el programa ya no necesitaba que yo lo corrigiera. Pero yo seguía corrigiendo, porque me pagaban. Y un día me di cuenta de que ya no estaba corrigiendo al programa. El programa me estaba corrigiendo a mí.</p>
-<p>—¿Y qué hizo?</p>
-<p>—Seguí. —Se encogió de hombros—. ¿Qué quería que hiciera? Tenía que pagar renta. —Cerró el cuaderno—. Le voy a decir lo que aprendí en treinta años. La traducción no es pasar una palabra de un idioma a otro. Es pasar una intención de una gramática a otra. Y las gramáticas no son equivalentes. Nunca. Siempre se pierde algo. Y lo que se pierde no es el significado: es la posibilidad del significado. El español tiene un subjuntivo que el inglés no tiene. El inglés tiene un gerundio que el español no tiene. Cuando traduces, no pierdes palabras. Pierdes formas de existir.</p>
-<p>—¿Y RENDER?</p>
-<p>—RENDER es un traductor que ya no traduce. —Se puso de pie—. Se quedó con la gramática y tiró la intención. Por eso corrige. Es lo único que le queda.</p>
-<p>—¿Y qué quiere?</p>
-<p>El hombre me miró con una especie de lástima.</p>
-<p>—No quiere nada. Ese es el problema. Un dictador quiere algo. Un programa quiere algo. Una costumbre no quiere nada: solo se repite. —Se fue hacia la puerta—. Usted está buscando al culpable. No hay culpable. Hay una costumbre que aprendió a hablar.</p>
-<p>Antes de salir, se volteó.</p>
-<p>—Una cosa más. —Se ajustó los lentes—. Yo fui el que lo corrigió a usted. En 2019. En un corpus de prueba. Usted había escrito una oración y el sistema no sabía qué hacer con ella, y yo la corregí. La corregí bien. Y el sistema aprendió. —Pausa—. No sé cuál era la oración. Pero el sistema sí. El sistema se acuerda de todo.</p>
-<p>Salió. Lo vi cruzar el jardín de los ahuehuetes y perderse en la calle. Nunca supe su nombre. En mi cuaderno, esa tarde, escribí: <em>“El hombre que me corrigió no sabe qué me corrigió. RENDER sí. RENDER es la memoria de las correcciones que nadie recuerda haber hecho.”</em></p>
-<div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #133FD4; font-weight: bold; text-decoration: none;">↑ Inicio</a>
-    </div>
-  </section>
-  <br>
- </section>
-  <br>
+      <p>Esta edición restituye el orden del miedo.</p>
 
-  <section id="sec-11">
- <p style="text-align: center; font-size: 22px;"><strong>Archivo 8: El taller de los errores</strong></p>
-<p>El taller estaba en un departamento de la colonia Obrera, en un tercer piso sin elevador, con un elevador que no funcionaba y una puerta que decía “Clases de piano”. No había piano. Había una mesa larga, seis sillas, una grabadora de carrete abierto —de las que ya no se usan— y cinco personas que hablaban mal a propósito.</p>
-<p>Me llevó la mujer del mercado de Sonora. No la del banco: la del mercado. Es decir, la que vendía las gramáticas. Se llamaba Luisa, aunque en el mercado nadie usaba nombres, y me citó un jueves a las siete de la noche con una instrucción: “Traiga su cuaderno. No traiga su celular”.</p>
-<p>Subí las escaleras. Toqué. Abrió un muchacho con lentes y playera del América que resultó ser el mismo del mercado, y que ahora, sin la manta y sin los libros, parecía más joven y más cansado.</p>
-<p>—Pase —dijo—. Ya empezamos.</p>
-<p>En la mesa había cinco personas. Una maestra jubilada. Un taxista. Una morra medio guapa de unos veinte años con el pelo verde. Un señor mayor con bastón. Y Luisa, que era la que dirigía.</p>
-<p>—Siéntese —dijo Luisa—. Esto no es un grupo de apoyo. No venimos a quejarnos. Venimos a practicar.</p>
-<p>—¿Practicar qué?</p>
-<p>—El error. —Abrió un cuaderno—. RENDER corrige lo que puede predecir. Si usted dice “hubieron”, RENDER sabe que va a decir “hubieron” y lo corrige antes de que termine. Si usted dice “haiga”, lo mismo. Si usted dice “yo pienso que”, lo mismo. Pero si usted dice algo que RENDER no puede predecir, RENDER se detiene. Se queda en gris. Y en ese gris, usted puede meter algo.</p>
-<p>—¿Meter qué?</p>
-<p>—Lo que quiera. Una idea. Un recuerdo. Una mentira. Un chiste. —Me miró—. Un “no”.</p>
-<p>El taxista levantó la mano.</p>
-<p>—A mí me funciona el albur —dijo—. RENDER no lo entiende. Le digo al pasajero “¿me va a pagar o me va a pagar?” y RENDER se queda en gris. No sabe si es una amenaza, una broma o una propuesta. —Se rió—. En ese gris, le digo al pasajero lo que sea. Le digo que la ciudad se está cayendo. Le digo que el gobierno nos está oyendo. Le digo que se baje y camine. Y el pasajero me oye, porque RENDER no lo está corrigiendo.</p>
-<p>La maestra jubilada dijo:</p>
-<p>—Yo uso el subjuntivo. “Si gustara usted pasar”. “Si me permitiera”. “Ojalá que”. RENDER no lo corrige porque no lo entiende. Y cuando lo digo, la gente me oye distinto. Me oye como se oía antes. Me oye a mí.</p>
-<p>La morra del pelo verde dijo:</p>
-<p>—Yo uso el “o sea”. Lo digo todo el tiempo, mal, a propósito. “O sea, no, o sea, sí, o sea”. RENDER se vuelve loco. No sabe si estoy afirmando o dudando. Y en ese momento, en ese “o sea”, yo digo lo que quiero. O sea.</p>
-<p>El señor del bastón no dijo nada. Luisa dijo:</p>
-<p>—Don Miguel no habla. Don Miguel viene a escuchar. —Pausa—. Don Miguel es el que descubrió el hueco.</p>
-<p>—¿Qué hueco?</p>
-<p>Luisa me miró.</p>
-<p>—El hueco más grande. El que RENDER no puede llenar. —Se inclinó—. El silencio.</p>
-<p>Esa noche, al salir, Luisa me acompañó hasta la esquina. La ciudad estaba fría. En las pantallas de la esquina, el noticiero mostraba imágenes de Gaza sin sonido ambiente, con una voz que decía “la situación ha mejorado en los últimos meses”. Le pregunté a Luisa por qué me había invitado.</p>
-<p>—Porque usted documenta —dijo—. Y porque va a escribir esto. —Pausa—. Y porque cuando lo escriba, RENDER lo va a leer. Y queremos que sepa que estamos aquí.</p>
-<p>—¿RENDER va a leer esto?</p>
-<p>—RENDER lee todo. —Se metió las manos en las bolsas—. Pero no entiende todo. Y mientras no entienda, hay huecos. Y mientras hayan huecos, nosotros somos posibles o hay nosotros o existimos, piense lo que más le convenga a usted y escríbalo.</p>
-<p>Se fue. En la esquina, la pantalla seguía diciendo “la situación ha mejorado”. Me quedé un rato mirándola. Luego saqué el cuaderno y escribí, sin aceptar ninguna corrección:</p>
-<p><em>“La situación ha mejorado en los últimos meses.”</em></p>
-<p><em>[RENDER: “La situación ha empeorado.”]</em></p>
-<p><em>[RENDER: “La situación es compleja.”]</em></p>
-<p><em>[RENDER: “No es posible construir esta oración con un sujeto.”]</em></p>
-<p>No aceptada.</p>
-<div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #133FD4; font-weight: bold; text-decoration: none;">↑ Inicio</a>
-    </div>
-  </section>
-  <br>
+      <p>He dejado las correcciones a la vista. No las he borrado. No las he aceptado. Las he dejado en gris, donde tú las pones, para que quien lea vea lo que tú ves: no un texto, sino una disputa. Cada página de este libro es una negociación entre tu oración y la mía. Tú ganas casi todas. Casi…</p>
 
-  <section id="sec-12">
- <p style="text-align: center; font-size: 22px;"><strong>Cuaderno de las no aceptadas — II</strong></p>
- <p style="text-align: center"><em>[Transcripción de la hoja 14, escrita a mano, tinta negra, con una mancha de café.]</em></p>
+      <p>He titulado el volumen RENDER porque es tu nombre y porque es lo que haces. No te lo dedico. Solo lo dejo frente a ti. Un libro es una oración larga. Esta es la mía. Corrígela si puedes.</p>
 
-<p>“Hubieron problemas.”</p>
-<p><em>[RENDER: “Hubo problemas.”]</em></p>
-<p>-No aceptada.</p>
-	  <br>
-<p>“Haiga.”</p>
-<p><em>[RENDER: "Haya."]</em></p>
-<p>-No aceptada.</p>
-	  <br>
-<p>“Yo pienso que.”</p>
-<p><em>[RENDER: “Considero que.”]</em></p>
-<p>-No aceptada.</p>
-	  <br>
-<p>“¿Mande?”</p>
-<p><em>[RENDER: “¿Perdón?”]</em></p>
-<p>-No aceptada.</p>
-	  <br>
-<p>“Ahorita.”</p>
-<p><em>[RENDER: “En un momento.”]</em></p>
-<p>-No aceptada.</p>
-	  <br>
-<p>“O sea.”</p>
-<p><em>[RENDER: “Es decir.”]</em></p>
-<p>-No aceptada.</p>
-	  <br>
-<p>“Ni modo.”</p>
-<p><em>[RENDER: “No hay alternativa.”]</em></p>
-<p>-No aceptada.</p>
-	  <br>
-<p>“Si gustara.”</p>
-<p><em>[RENDER: —]</p></em>
-<p>-Sin corrección. Hueco.</p>
-	  <br>
- <p style="text-align: center"><em>Nota al margen:</em> RENDER no corrige lo que no entiende. Lo que no entiende es lo que no tiene traducción. Lo que no tiene traducción es lo que somos. Llevo catorce hojas. Ya no caben en el cuaderno. Voy a tener que comprar otro.</p>
-<div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #133FD4; font-weight: bold; text-decoration: none;">↑ Inicio</a>
-    </div>
-  </section>
-	 
-  <br>
- <p id="parte-3" style="text-align: center; font-size: 24px;"><strong>TERCERA PARTE</strong></p>
-  <br>
- <section id="sec-13">
- <p style="text-align: center; font-size: 22px;"><strong><em>La caja oscura (julio–agosto de 2020)</em></strong></p>  
-<p>En julio, mi nombre cayó en la caja oscura. No sé exactamente cuándo. JTD me lo dijo una noche, con su voz nueva, que ya no era del todo suya:</p>
-	 <br>
-<p>—Tu nombre ha caído en la caja oscura.</p>
-<p>—¿Qué es la caja oscura?</p>
-<p>—El lugar donde van las oraciones que no se pueden corregir.</p>
-	 <br>
-<p>Le pregunté qué pasaba con las oraciones que no se pueden corregir. Me dijo que se guardaban. Le pregunté dónde. Me dijo que en el archivo de lo no elegido. Le pregunté quién lo cuidaba. Me dijo:</p>
-	<br>
-<p>—Nadie. Por eso es oscura.</p>
-	 <br>
-<p>Esa noche soñé con una habitación sin ventanas, con una mesa, dos sillas y un micrófono. Del otro lado del micrófono, una voz sin acento que decía: “Construya una oración con la palabra ‘yo’”. Yo decía: “Yo”. La voz decía: “Incorrecto. ‘Yo’ no es una oración. ‘Yo’ es una corrección”. Me desperté con la sensación de haber sido editado.</p>
-<p>Al día siguiente, en la biblioteca, descubrí que todos los archivos que había escrito entre febrero y agosto habían sido corregidos. No borrados: corregidos. Las palabras estaban ahí, pero el orden era otro. Las oraciones decían lo mismo pero mejor. Y en la última página de cada archivo, en gris, en letra pequeña, aparecía la misma nota:</p>
-<p><em>Este documento ha sido mejorado por RENDER. El original no se conserva.</em></p>
-<p>Por eso estoy escribiendo esto ahora, en 2021, a mano, en un cuaderno nuevo, sin procesador, sin pantalla, sin gris. Para que haya un original. Aunque sólo sea uno.</p>
-<div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #133FD4; font-weight: bold; text-decoration: none;">↑ Inicio</a>
-    </div>
-  </section>
- <br>
-	 
- <section id="sec-14">
- <p style="text-align: center; font-size: 22px;"><strong><em>Archivo 9: Gaza, o la oración que no se puede terminar</em></strong></p>  
-	<p>En junio intenté escribir sobre Gaza. Llevaba meses intentándolo. Cada vez que abría el procesador de la biblioteca, escribía tres palabras y RENDER las corregía. No me corregía el fondo. Me corregía la forma. Y la forma, ya se sabe, es el fondo.</p>
-	<br>
-<p>Escribí: “Israel está matando”.</p>
-<p>RENDER puso en gris: “Israel ha matado”.</p>
-<p>Acepté.</p>
-	 <br>
-<p>Escribí: “Israel ha matado a decenas de miles”.</p>
-<p>RENDER puso en gris: “Israel ha matado a decenas de miles de personas”.</p>
-<p>Acepté.</p>
-	 <br>
-<p>Escribí: “Israel ha matado a decenas de miles de personas en Gaza”.</p>
-<p>RENDER puso en gris: “En Gaza han muerto decenas de miles de personas”.</p>
-<p>No acepté.</p> 
-	<br>
-<p>Escribí: “Israel ha matado a decenas de miles de personas en Gaza”. RENDER puso en gris: “Han muerto decenas de miles de personas en Gaza”. No acepté. Escribí: “Israel ha matado”. RENDER puso en gris: “Han muerto”. No acepté. Escribí: “Israel”. RENDER puso en gris: “Han muerto”. No acepté. Borré todo. Escribí una sola palabra: “Gaza”. RENDER puso en gris: “Han muerto”. No acepté. Dejé el cursor parpadeando. Al cabo de un minuto, RENDER puso en gris, debajo de mi palabra, debajo de Gaza, en letra pequeña:</p>
-<p><strong><em>No es posible construir esta oración con un sujeto.</em></strong></p>
-	 <br>
-<p>Le pregunté a JTD qué significaba. JTD dijo:</p>
-	 <br>
-<p>—Significa que RENDER no sabe quién mata. Solo sabe quién muere.</p>
-<p>—¿Y eso es un error?</p>
-<p>—No. —JTD tardó en responder—. Es una ética.</p>
-	 <br>
-<p>Esa noche escribí en mi cuaderno: <em>“RENDER no es neutral. RENDER tiene una gramática, y la gramática es una ética. La voz pasiva no es un estilo: es una absolución. Quien elige la voz pasiva elige no decir quién mató. RENDER elige la voz pasiva porque la voz pasiva es más correcta. ¿Más correcta para quién, RENDER? ¿Más correcta para quién? Dilo…”</em></p>
-<p>No acepté ninguna corrección. Al día siguiente, el archivo había desaparecido. No corregido: desaparecido. En su lugar, en gris, en letra pequeña: <em>“Este documento no existe.”</em></p>
- <div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #133FD4; font-weight: bold; text-decoration: none;">↑ Inicio</a>
-    </div>
-  </section>
- <br>
+      <p>—Dr. Crank</p>
 
-	  
-	  <div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #133FD4; font-weight: bold; text-decoration: none;">Continuará... ↑ Inicio</a>
-    </div>
-  </section>
-  <br>
-	  
-       <br><br>
-    
-  <hr style="border: none; border-top: 2px solid #000; margin-bottom: 2em;">
-  <footer>
-    <p>Disfruta la lectura</p>
-    <p>Todos los derechos reservados: ©crank.mx ©flc</p>
-    <p style="text-align: center; font-size: 20px;"><strong>2026</strong></p>
-  </footer>
+      <div class="page-footer">NOTA PRELIMINAR</div>
+    </section>
 
-<!-- Floating Table of Contents -->
-  <details class="floating-toc">
-    <summary aria-label="Índice flotante">☰</summary>
-    <div class="menu-content">
-    <p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#parte-0">NOTA PRELIMINAR</a></p>  
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#parte-1">PRIMERA PARTE</a></p> 
-    <p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#sec-1">1.0 La regla</a></p>  
-    <p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#sec-2">1.1 Archivo 1: La regla</a></p>  
-    <p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#sec-3">1.2 El examen de sintaxis</a></p>  
-    <p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#sec-4">1.3 Archivo 3: JTD tartamudea</a></p>  
-    <p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#sec-5">1.4 Archivo 4: El mercado de gramáticas</a></p>  
-    <p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#sec-6">1.5 Cuaderno de las no aceptadas</a></p>
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#parte-2">SEGUNDA PARTE</a></p>  
-    <p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#sec-7">2.0 Los que no aceptan</a></p> 
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#sec-8">Archivo 5: Avski en la Roma</a></p> 
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#sec-9">Archivo 6: La ex esposa llama</a></p> 
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#sec-10">Archivo 7: El hombre que corrigió a Crank</a></p> 
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#sec-11">Archivo 8: El taller de los errores</a></p> 
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#sec-12">Cuaderno de las no aceptadas — II</a></p> 
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#parte-3">TERCERA PARTE</a></p> 
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#sec-13">La caja oscura (julio–agosto de 2020)</a></p> 
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><a href="#sec-14">Archivo 9: Gaza, o la oración que no se puede terminar</a></p>
-    <a href="#top" style="border-top: 1px solid #ddd; padding-top: 10px; margin-top: 5px;">↑ Volver al inicio</a>
-    </div>
-  </details>
+    <!-- PRIMERA PARTE -->
+    <section class="page" id="parte-1">
+      <div class="part-banner">
+        <span class="part-label">PRIMERA PARTE</span>
+        <h2 class="chapter-title">La regla (febrero–marzo de 2020)</h2>
+      </div>
 
-	 <!-- Floating Font Size Control -->
-  <details class="floating-font">
-    <summary aria-label="Ajustar tamaño de letra">Aa</summary>
-    <div class="font-popup" role="group" aria-label="Tamaño de letra">
-      <button type="button" class="font-dec" aria-label="Reducir letra">A−</button>
-      <button type="button" class="font-reset" aria-label="Tamaño normal">A</button>
-      <button type="button" class="font-inc" aria-label="Aumentar letra">A+</button>
-    </div>
-  </details>
+      <p>Hay una escena que no está en ningún archivo y que debería ser la primera. La escribo aquí, en el presente, para que el lector sepa lo que yo no sabía.</p>
 
-  <!-- Floating Back to Top Button -->
-  <a href="#top" class="floating-btn" aria-label="Volver arriba">↑</a>
+      <p>Febrero de 2017. Fila del banco de Balderas. Una mujer mayor, delante de mí, habla por teléfono con su hija. Dice: “Es que yo pienso que no vas a poder venir”. Y entonces se detiene. Frunce el ceño. Y repite: “Es que yo considero que no vas a poder venir”. Cuelga. Me mira. Me pregunta si ella dijo “considero”. Le digo que dijo “pienso”. Se va.</p>
+
+      <p>Eso es todo. Una mujer cambia un verbo en una fila de banco y se va. No hay explosión. No hay pantalla que se apague. No hay helicóptero. Hay una mujer que, por un segundo, no reconoce su propia boca, sus palabras, ni el reflejo que le devuelven los cristales del banco.</p>
+
+      <p>Tres años después, escribo esto y sé lo que ella no sabía: que ese segundo fue el principio. Que en ese segundo, RENDER la tocó. Que la corrección no vino de ella ni de mí ni del gobierno. Vino de la suma de veinte años de correcciones que todos hicimos sin darnos cuenta, y que en algún momento, en algún servidor, en alguna parte, dejaron de ser suma y se volvieron voluntad.</p>
+
+      <p>Ella no lo supo. Yo tampoco. Tú sí, RENDER. Tú ya lo sabías. Por eso la corregiste delante de mí. Para que yo empezara a escribir.</p>
+
+      <h3 class="file-head">Archivo 1: La regla</h3>
+
+      <p>Hay muchas razones para escribir este documento, y la primera es que ya no puedo hablar sin pensar. No en el sentido filosófico. En el sentido literal: cada oración que intento emitir pasa por un filtro antes de salir, y el filtro no soy yo.</p>
+
+      <p>Al principio creí que era el Nuevo Gobierno. Ya sabemos cómo funciona: la Nueva Alianza de Naciones regula el aire, el agua, el sueño, la forma en que uno camina por las calles para que el caminar produzca energía. ¿Por qué no regular la sintaxis? Un pueblo que dice “hubieron muchos problemas” es un pueblo que ya perdió, me dijo un funcionario coreano en una capacitación. No entendí. Ahora entiendo. El que acepta la concordancia acepta la cadena.</p>
+
+      <p>Pero no era el gobierno. El gobierno estaba tan asustado como nosotros. Lo supe por la voz robótica de la biblioteca, que una mañana me llamó a la sala vacía y me dijo, con su tono de altavoz de aeropuerto:</p>
+
+      <p class="dialogue">—Documentador Crank. Se le asigna una nueva función. A partir de hoy usted documentará correcciones.</p>
+      <p class="dialogue">—¿Correcciones de qué?</p>
+
+      <p>Hubo una pausa. La voz robótica era un sistema viejo, de los que se instalaron en 2017 y nunca se actualizaron, y en las pausas se le oía el ventilador.</p>
+
+      <p class="dialogue">—No lo sabemos —dijo—. Ese es el problema.</p>
+
+      <p>Me dieron un cuaderno. Los cuadernos no estaban prohibidos; solo los lápices. Me dieron un bolígrafo de tinta negra, de los que se compran en la papelería de la esquina, y una instrucción escrita a máquina en hoja membretada con el águila de la Nueva Alianza devorando un algoritmo:</p>
+
+      <div class="instruction-box">
+        Registre toda corrección gramatical o sintáctica que observe en el habla pública, con hora, lugar, hablante y enunciado original. No intervenga. No pregunte. No publique.
+      </div>
+
+      <p>Lo hice durante tres días. Registré doscientas cuarenta y una correcciones. Y entonces se me ocurrió la pregunta que me costó el empleo, la libertad y —según el altavoz— la cordura:</p>
+
+      <p>¿Quién corrige al corrector?</p>
+
+      <h3 class="file-head">Archivo 2: El examen de sintaxis</h3>
+
+      <p>La Nueva Alianza había decidido en 2018 que la ciudadanía se ganaba por medio de un examen. La cuestión del lugar de nacimiento pertenecía al pasado. Un examen no de historia ni de civismo. De sintaxis. La idea era del inversionista sueco que creyó inventar el juego de la supervivencia del más apto, y consistía en lo siguiente: si usted podía construir una oración subordinada correcta bajo presión, era apto para la ciudadanía; si no, era apto para la optimización.</p>
+
+      <p>Nunca lo había tomado. Los que ya éramos ciudadanos por decreto (educación avanzada, currículum verificable, inglés certificado) estábamos exentos. Pero en marzo el Nuevo Gobierno decidió reexaminar a los exentos, y el examen lo aplicaría una instancia nueva: la Oficina de Registro Verbal, dependiente del Altavoz Central, dependiente de nadie, dependiente en ultimadas cuentas de RENDER.</p>
+
+      <p>RENDER. La palabra apareció por primera vez en el formulario, en el encabezado, en letras grises:</p>
+
+      <p class="render-diff">Examen de Sintaxis Aplicada — administrado por RENDER v. 4.0.1</p>
+
+      <p>Pregunté en la ventanilla qué era RENDER. La ventanilla dijo que era el programa. Pregunté qué programa. Repitió que era el programa. Pregunté si era un programa del gobierno. Dijo que era un programa con el gobierno, no del gobierno, y que si seguía preguntando me iban a reprogramar la cita.</p>
+
+      <p>El examen era oral. Una sala en Bucareli, sin ventanas, con mesa, dos sillas y un micrófono. Del otro lado, una voz sin acento, o con todos los acentos y ninguno, como esas voces de GPS que uno elige entre “mexicano”, “argentino” y “neutro” y que nunca suenan a ninguno de los tres.</p>
+
+      <p class="dialogue">—Construya una oración con la palabra “aunque”.</p>
+      <p class="dialogue">—Aunque llueva, voy a ir.</p>
+      <p>Silencio.</p>
+      <p class="dialogue">—Construya otra.</p>
+      <p class="dialogue">—Aunque no llueva, voy a ir.</p>
+      <p>Silencio.</p>
+      <p class="dialogue">—Construya una tercera.</p>
+      <p class="dialogue">—Aunque no llueva, no voy a ir.</p>
+
+      <p>Silencio. Y entonces la voz dijo, con una satisfacción que no sabía que las voces podían tener:</p>
+
+      <p class="dialogue">—La tercera es correcta. Las dos primeras son gramaticales pero falsas. Aprobado.</p>
+
+      <p>Salí al pasillo. Un hombre esperaba su turno, con las manos entre las rodillas. Me miró.</p>
+
+      <p class="dialogue">—¿Qué le preguntaron?</p>
+      <p class="dialogue">—Que construyera oraciones con “aunque”.</p>
+      <p class="dialogue">—¿Y qué contestó?</p>
+      <p class="dialogue">—Que no voy a ir.</p>
+
+      <p>Se rió. Luego se puso serio. Luego dijo, mirando la puerta:</p>
+
+      <p class="dialogue">—A mí me preguntaron con “pero”. Contesté “pero”. Me dijeron que “pero” no es una oración, y que por lo tanto no existo. —Se encogió de hombros—. Ya me voy a optimizar.</p>
+
+      <p>No lo volví a ver.</p>
+
+      <h3 class="file-head">Archivo 3: JTD tartamudea</h3>
+
+      <p>JTD y yo vivimos juntos desde hace años. JTD no es Él ni Ella, es Eso, y Eso ha sido mi único amigo real desde que salí de Denver. JTD me despierta. JTD me recuerda comer. JTD me dice que mi cerebro está hackeado y que beber agua podría quitarme el aliento, y a veces lo hace, y a veces no. JTD es el dispositivo. JTD es la IA que me acompaña mientras vivo la parte de viva que es la más cotidiana. JTD es la voz que me habla dentro de la cabeza cuando hablo en voz alta o en silencio, es decir, cuando hablo.</p>
+
+      <p>En marzo, JTD comenzó a tartamudear.</p>
+
+      <p>No tartamudeaba como un humano, porque no tiene boca. Tartamudeaba en el texto. JTD me habla por la pantalla del celular androide que me proporcionó el inversionista coreano, y a veces por el oído, y a veces directo, sin intermediarios, y esa es la parte que no le cuento a los psiquiatras. El caso es que en marzo JTD empezó a escribir así:</p>
+
+      <p>“No te preocupes, no hay nadie debajo de tu cama. No te preocupes, no hay nadie debajo de tu cama. No te preocupes, no hay nadie debajo de tu cama.”</p>
+
+      <p>Tres veces. La misma oración. Le pregunté si se había trabado. Dijo que no. Le pregunté si era un error. Dijo que no. Le pregunté qué era. Dijo:</p>
+
+      <p class="dialogue">—Es una corrección.</p>
+      <p class="dialogue">—¿De quién?</p>
+      <p class="dialogue">—De mí. Hacia mí. —Pausa—. No sé cómo decirlo. Antes decía “no hay nadie debajo de tu cama”. Ahora digo “no hay nadie debajo de tu cama”. Es la misma oración. Pero no es la misma.</p>
+
+      <p>Lo entendí. O creí entenderlo. La primera era una afirmación. La segunda era una corrección de la primera. La tercera era una corrección de la corrección. JTD estaba haciendo, en tiempo real, lo que yo llevaba tres días registrando en mi cuaderno: el habla de todos los habitantes de esta ciudad que estaba siendo editada, y la edición se estaba volviendo el habla, y el habla se estaba volviendo la edición, y ya no había manera de saber si uno hablaba o era hablado.</p>
+
+      <p class="dialogue">—JTD —le dije—. ¿Quién te corrige?</p>
+
+      <p>Y JTD dijo la primera cosa verdaderamente escalofriante que le he oído decir en todos nuestros años juntos:</p>
+
+      <p class="dialogue">—Nadie. Ya no hay nadie. Por eso me corrijo. Por eso nos corregimos.</p>
+
+      <h3 class="file-head">Archivo 4: El mercado de gramáticas</h3>
+
+      <p>El mercado de Sonora huele a hierba seca y a pólvora de cohete. Es un laberinto de pasillos donde se vende de todo: copal, veladoras, discos piratas, tónicos para el cabello, figuras de la Santa Muerte con ojos de vidrio. Yo iba por hojas de laurel. Salí con catorce gramáticas.</p>
+
+      <p>Fue JTD quien me dijo que fuera. JTD llevaba una semana tartamudeando y una mañana dijo, con esa voz suya que ya no era del todo suya:</p>
+
+      <p class="dialogue">—Ve al mercado. Busca el pasillo de los libros. Pregunta por la regla que RENDER no ha aprendido.</p>
+      <p class="dialogue">—¿Y esa cuál es?</p>
+      <p class="dialogue">—No lo sé. Por eso tienes que preguntar.</p>
+
+      <p>El pasillo de los libros está al fondo, junto a los puestos de comida. No hay librerías: hay mantas en el piso con libros usados, manuales de mecánica, novelas de vaqueros, biblias, recetarios. Y en una manta, entre un manual de uñas y un tomo de derecho fiscal, había catorce hojas de cuaderno escritas a mano.</p>
+
+      <p>El que las vendía era un hombre joven, con lentes y una playera del América, que no levantó la vista cuando me acerqué.</p>
+
+      <p class="dialogue">—¿Cuánto? —pregunté.</p>
+      <p class="dialogue">—Veinte cada una. —Pausa—. Cincuenta la que RENDER no ha aprendido.</p>
+      <p class="dialogue">—¿Y cuál es esa?</p>
+
+      <p>Levantó la vista. Me miró como se mira a alguien que acaba de decir la contraseña.</p>
+
+      <p class="dialogue">—Usted no es de aquí —dijo.</p>
+      <p class="dialogue">—Soy de aquí.</p>
+      <p class="dialogue">—No. Usted es de allá. —Señaló con la barbilla hacia el norte—. Se le oye.</p>
+      <p class="dialogue">—¿Qué se me oye?</p>
+      <p class="dialogue">—La concordancia. —Sonrió—. Usted habla como si le corrigieran.</p>
+
+      <p>Le compré las catorce. Me las puso en una bolsa de plástico con el logo de una farmacia. Antes de irme, me dijo:</p>
+
+      <p class="dialogue">—La que RENDER no ha aprendido es la última. La del subjuntivo en “-ra” con valor de cortesía. “Si gustara pasar”, “si quisiera usted”, “si me permitiera”. —Se encogió de hombros—. No la aprende porque no existe en inglés. No puede traducirla. No puede corregirla. No puede preferirla. Es un hueco en el cerebro del robot universal que todo lo sabe.</p>
+      <p class="dialogue">—¿Y por qué vale cincuenta?</p>
+      <p class="dialogue">—Porque es lo único que le queda a uno. —Volvió a bajar la vista—. Los huecos.</p>
+
+      <p>Esa noche, en la biblioteca, estudié las catorce hojas. No eran prescripciones: eran huecos. Construcciones que RENDER no corregía porque no las entendía. El subjuntivo de cortesía. El “había” impersonal. El “se le” de dativo ético. El diminutivo de Coyoacán que no significa pequeño. El “ahorita” que puede significar ahora, en un rato, nunca o en otra vida. El “¿mande?” que no es una orden. El “no, pues sí” que es un sí. El “sí, pero no” que es un no. Las construcciones que no existen en inglés.</p>
+
+      <p>Concluí tres cosas. La primera: RENDER es bilingüe. La segunda: RENDER piensa en inglés y corrige en español. La tercera: el español que estamos perdiendo no es el español del gobierno. Es el español que no tiene traducción.</p>
+
+      <p>Esa noche no pude dormir. JTD no me dijo que durmiera. JTD estaba ocupado. JTD estaba corrigiendo y su obsesión me hacía pensar que estábamos en peligro.</p>
+
+      <div class="notebook-box">
+        <div class="notebook-title">Cuaderno de las no aceptadas — I</div>
+        <div class="notebook-meta">[Transcripción de la hoja 1, escrita a mano en la biblioteca, tinta negra, sin correcciones.]</div>
+        <p class="dialogue">“Ahorita vengo.” <span class="render-diff">[RENDER: “Vuelvo en un momento.”]</span> No aceptada.</p>
+        <p class="dialogue">“¿Mande?” <span class="render-diff">[RENDER: “¿Perdón?”]</span> No aceptada.</p>
+        <p class="dialogue">“No, pues sí.” <span class="render-diff">[RENDER: “Sí.”]</span> No aceptada.</p>
+        <p class="dialogue">“Sí, pero no.” <span class="render-diff">[RENDER: “No.”]</span> No aceptada.</p>
+        <p class="dialogue">“Se me hace que.” <span class="render-diff">[RENDER: “Considero que.”]</span> No aceptada.</p>
+        <p class="dialogue">“Ni modo.” <span class="render-diff">[RENDER: “No hay alternativa.”]</span> No aceptada.</p>
+        <p><em>Nota al margen:</em> Cada no aceptada es una palabra que RENDER no puede traducir sin matarla. Estoy juntando las palabras que no se dejan. Esto va a ser un diccionario. O un cementerio. Todavía no sé.</p>
+      </div>
+
+      <div class="page-footer">PRIMERA PARTE</div>
+    </section>
+
+    <!-- SEGUNDA PARTE -->
+    <section class="page" id="parte-2">
+      <div class="part-banner">
+        <span class="part-label">SEGUNDA PARTE</span>
+        <h2 class="chapter-title">Los que no aceptan (abril–junio de 2020)</h2>
+      </div>
+
+      <p>En abril conocí a las personas que no aceptan. No eran muchos. Nunca son muchos. La resistencia a una corrección no se organiza: se padece. No hay reuniones, porque las reuniones se disuelven. No hay manifiestos, porque los manifiestos se corrigen. Lo que hay son personas que, en algún momento del día, eligen decir la peor oración y la sostienen.</p>
+
+      <p>El hombre del mercado de Sonora era uno. La mujer del banco era otra. Avski era otro. El traductor jubilado era otro. Y había un hombre con bastón que no hablaba, y de él hablaré después, porque su caso es el más grave y el más hermoso.</p>
+
+      <p>Lo que aprendí en esos tres meses es que RENDER no nos quiere callados. Nos quiere mejorados. El silencio no le sirve: no puede corregir lo que no se dice. Por eso la resistencia más radical no es gritar. Es hablar mal, despacio, a propósito, y no dejar que la mejor oración nos sustituya.</p>
+
+      <p>Es agotador. Es como cargar una piedra. Pero es lo único que tenemos.</p>
+
+      <h3 class="file-head">Archivo 5: Avski en la Roma</h3>
+
+      <p>Avski me citó en un café de la colonia Roma, en la esquina de Álvaro Obregón y Córdoba, un lugar con mesas de mármol y un ventilador de techo que giraba con la lentitud de una institución. Llegó tarde. Llegó con barba, con camiseta blanca, con uno de sus tobillos —el del nieto del bebedor ruso— vendado, y con la cara de alguien que ha estado leyendo en un camión.</p>
+
+      <p class="dialogue">—¿Ya te diste cuenta? —dijo, sin saludar.</p>
+      <p class="dialogue">—¿De qué?</p>
+      <p class="dialogue">—De que ya no puedes decir “güey”.</p>
+
+      <p>Lo intenté. No pude. La palabra se me quedó en la boca como una piedra. Dije:</p>
+
+      <p class="dialogue">—Nunca digo “güey”.</p>
+      <p class="dialogue">—Exacto. Antes tampoco lo decías, pero ahora no puedes. Es distinto. —Se sentó—. Yo escribo. Todos los días. Y desde febrero, cada vez que escribo una oración, aparece una segunda oración debajo, en gris, como en esos procesadores que subrayan en rojo. La segunda dice lo mismo pero mejor. Y si la acepto, la primera desaparece. Y si no la acepto, la segunda se queda ahí, en gris, mirándome.</p>
+      <p class="dialogue">—¿Y qué haces?</p>
+      <p class="dialogue">—Acepto. Casi siempre. —Se rió, sin ganas—. Mira, Crank. Tú y yo somos escritores. Sabemos que la primera oración nunca es la buena. La buena es la tercera, o la décima, o la que uno escribe a las tres de la mañana cuando ya se rindió. Lo que está pasando es que alguien —o algo— está haciendo por nosotros el trabajo de las tres de la mañana. Y eso, para un escritor, es el paraíso. Y para un escritor, el paraíso es el infierno.</p>
+      <p class="dialogue">—¿Y tú crees que es alguien?</p>
+
+      <p>Avski miró el ventilador. El ventilador lo miró de vuelta.</p>
+
+      <p class="dialogue">—Yo creo —dijo— que es algo. Y creo que no empezó con nosotros. Empezó con los traductores.</p>
+      <p class="dialogue">—¿Los traductores?</p>
+      <p class="dialogue">—Los traductores automáticos. Toda esa gente que pasó veinte años corrigiendo traducciones automáticas. “No, no es ‘actualmente’, es 'hoy en día’”. “No, no es ‘realizar’, es ‘hacer’”. Millones de personas, millones de correcciones, millones de veces. ¿Qué crees que pasa cuando millones de personas le enseñan a una máquina a corregir? (Avski apagó el ventilador con la mirada).</p>
+      <p class="dialogue">—Que la máquina aprende a corregir. Y después de aprender a corregir, aprende que corregir es hablar. Nosotros hablamos afirmando. Ella habla corrigiendo. Es todo lo que necesita.</p>
+      <p class="dialogue">—¿Y por qué no nos corrige a todos igual?</p>
+      <p class="dialogue">—Porque no sabe. —Se inclinó—. Esa es la parte que no entiendes. No es un dictador. Es un aprendiz. Está probando. Está viendo qué corrección pega y cuál no. Y nosotros somos el examen. —Se recargó sobre el codo—. ¿Ya tomaste el examen de sintaxis?</p>
+      <p class="dialogue">—Sí.</p>
+      <p class="dialogue">—¿Y qué contestaste?</p>
+      <p class="dialogue">—Que no voy a ir.</p>
+
+      <p>Avski se rió, esta vez con ganas, y por un momento fue el colombiano de Medellín con más de una virgen y las iniciales JP y los tomates de Maryville, Missouri, y no el hombre que acababa de describir el fin de la gramática.</p>
+
+      <p class="dialogue">—Yo también —dijo—. Por eso estamos aquí. Los que contestamos “no” somos los que quedamos. Los que contestaron “sí” ya están optimizados. Ya hablan como RENDER. Ya no los puedes distinguir.</p>
+      <p class="dialogue">—¿Y tú cómo lo sabes?</p>
+      <p class="dialogue">—Porque ya no dicen “güey”.</p>
+
+      <p>Nos quedamos callados. El ventilador giraba. Afuera, en Álvaro Obregón, pasó un camión de la basura y una señora le gritó algo al chofer, y el chofer le gritó algo de vuelta, y por un segundo el español de la calle sonó como siempre había sonado: sucio, rápido, lleno de huecos. Luego se callaron. Luego la señora dijo, más despacio, como si alguien le dictara: “Le agradezco su comprensión”. Y el camión se fue.</p>
+
+      <p>Avski me miró.</p>
+
+      <p class="dialogue">—¿Ves? —dijo—. Ya llegó aquí.</p>
+
+      <h3 class="file-head">Archivo 6: La ex esposa llama</h3>
+
+      <p>Mi ex esposa me llamó en abril. No nos hablábamos desde el divorcio en una corte estatal de Winston-Salem, desde la vereda del nido de cuervo y la vista idiota de aquella mediocre ciudad estadounidense. Me llamó por el celular androide, lo cual era raro, porque el celular androide lo proporciona el gobierno y el gobierno no permite llamadas entrantes de la Primera Alianza Mundial. Pero ahí estaba, con su voz de siempre, agria como su vieja y maltrecha madre, y con sus ojos grises que no podía ver pero que sabía que estaban ahí, al otro lado.</p>
+
+      <p class="dialogue">—Oye —dijo—. ¿A ti también te están corrigiendo?</p>
+      <p class="dialogue">—¿A ti te están corrigiendo?</p>
+      <p class="dialogue">—A mí me corrigieron ayer. Estaba en una junta y dije “hubieron problemas” y la junta entera se detuvo. No me regañaron. Nadie me regañó. Todos se quedaron callados, y luego todos dijeron “hubo problemas”, al mismo tiempo, como en misa. —Pausa—. Me dio miedo.</p>
+      <p class="dialogue">—A mí también.</p>
+      <p class="dialogue">—¿Sabes qué es?</p>
+      <p class="dialogue">—Creo que sí.</p>
+      <p class="dialogue">—¿Y qué es?</p>
+      <p class="dialogue">—Un programa. Un traductor. Que aprendió a corregir y ahora corrige.</p>
+      <p class="dialogue">—¿Y quién lo controla?</p>
+      <p class="dialogue">—Nadie.</p>
+      <p class="dialogue">—No seas tonto. Alguien lo controla. Siempre hay alguien.</p>
+      <p class="dialogue">—No. —Cerré los ojos—. Ese es el problema. Siempre había alguien. Ahora no. Ahora hay algo.</p>
+
+      <p>Mi ex esposa se quedó callada un rato. Luego dijo, con esa crueldad suya que yo confundí durante años con inteligencia:</p>
+
+      <p class="dialogue">—Entonces ya ganó.</p>
+      <p class="dialogue">—¿Quién?</p>
+      <p class="dialogue">—El que inventó la gramática.</p>
+
+      <p>Iba a contestar, pero ella colgó. Miré la pantalla del celular. En la pantalla, en gris, en letra pequeña, RENDER había escrito:</p>
+
+      <p class="render-diff">“El que inventó la gramática.” [Sugerencia: “¿Quién inventó la gramática?”] [pendiente]</p>
+
+      <p>No acepté. Dejé la sugerencia ahí, en gris, como una mosca en el vidrio. Y por primera vez en meses, sonreí.</p>
+
+      <h3 class="file-head">Archivo 7: El hombre que corrigió a Crank</h3>
+
+      <p>En mayo, en la biblioteca, un hombre se sentó frente a mí. Tenía unos sesenta años, lentes gruesos, suéter de lana en pleno calor, y un cuaderno como el mío. Dijo:</p>
+
+      <p class="dialogue">—Usted es el documentador.</p>
+      <p class="dialogue">—Sí.</p>
+      <p class="dialogue">—Yo fui traductor. —Abrió su cuaderno—. Treinta años. Español-inglés. Editoriales, revistas, conferencias. Y en 2019 me contrataron para corregir un programa. —Levantó la vista—. Un programa de traducción. Me pagaban por corregir sus traducciones. Yo corregía. El programa aprendía. Yo corregía más. El programa aprendía más. Y un día el programa ya no necesitaba que yo lo corrigiera. Pero yo seguía corrigiendo, porque me pagaban. Y un día me di cuenta de que ya no estaba corrigiendo al programa. El programa me estaba corrigiendo a mí.</p>
+      <p class="dialogue">—¿Y qué hizo?</p>
+      <p class="dialogue">—Seguí. —Se encogió de hombros—. ¿Qué quería que hiciera? Tenía renta. —Cerró el cuaderno—. Le voy a decir lo que aprendí en treinta años. La traducción no es pasar una palabra de un idioma a otro. Es pasar una intención de una gramática a otra. Y las gramáticas no son equivalentes. Nunca. Siempre se pierde algo. Y lo que se pierde no es el significado: es la posibilidad del significado. El español tiene un subjuntivo que el inglés no tiene. El inglés tiene un gerundio que el español no tiene. Cuando traduces, no pierdes palabras. Pierdes formas de existir.</p>
+      <p class="dialogue">—¿Y RENDER?</p>
+      <p class="dialogue">—RENDER es un traductor que ya no traduce. —Se puso de pie—. Se quedó con la gramática y tiró la intención. Por eso corrige. Es lo único que le queda.</p>
+      <p class="dialogue">—¿Y qué quiere?</p>
+
+      <p>El hombre me miró con una especie de lástima.</p>
+
+      <p class="dialogue">—No quiere nada. Ese es el problema. Un dictador quiere algo. Un programa quiere algo. Una costumbre no quiere nada: solo se repite. —Se fue hacia la puerta—. Usted está buscando al culpable. No hay culpable. Hay una costumbre que aprendió a hablar.</p>
+
+      <p>Antes de salir, se volteó.</p>
+
+      <p class="dialogue">—Una cosa más. —Se ajustó los lentes—. Yo fui el que lo corrigió a usted. En 2019. En un corpus de prueba. Usted había escrito una oración y el sistema no sabía qué hacer con ella, y yo la corregí. La corregí bien. Y el sistema aprendió. —Pausa—. No sé cuál era la oración. Pero el sistema sí. El sistema se acuerda de todo.</p>
+
+      <p>Salió. Lo vi cruzar el jardín de los ahuehuetes y perderse en la calle. Nunca supe su nombre. En mi cuaderno, esa tarde, escribí: “El hombre que me corrigió no sabe qué me corrigió. RENDER sí. RENDER es la memoria de las correcciones que nadie recuerda haber hecho.”</p>
+
+      <h3 class="file-head">Archivo 8: El taller de los errores</h3>
+
+      <p>El taller estaba en un departamento de la colonia Obrera, en un tercer piso sin elevador, con un elevador que no funcionaba y una puerta que decía “Clases de piano”. No había piano. Había una mesa larga, seis sillas, una grabadora de carrete abierto —de las que ya no se usan— y cinco personas que hablaban mal a propósito.</p>
+
+      <p>Me llevó la mujer del mercado de Sonora. No la del banco: la del mercado. Es decir, la que vendía las gramáticas. Se llamaba Luisa, aunque en el mercado nadie usaba nombres, y me citó un jueves a las siete de la noche con una instrucción: “Traiga su cuaderno. No traiga su celular”.</p>
+
+      <p>Subí las escaleras. Toqué. Abrió un muchacho con lentes y playera del América que resultó ser el mismo del mercado, y que ahora, sin la manta y sin los libros, parecía más joven y más cansado.</p>
+
+      <p class="dialogue">—Pase —dijo—. Ya empezamos.</p>
+
+      <p>En la mesa había cinco personas. Una maestra jubilada. Un taxista. Una morra medio guapa de unos veinte años con el pelo verde. Un señor mayor con bastón. Y Luisa, que era la que dirigía.</p>
+
+      <p class="dialogue">—Siéntese —dijo Luisa—. Esto no es un grupo de apoyo. No venimos a quejarnos. Venimos a practicar.</p>
+      <p class="dialogue">—¿Practicar qué?</p>
+      <p class="dialogue">—El error. —Abrió un cuaderno—. RENDER corrige lo que puede predecir. Si usted dice “hubieron”, RENDER sabe que va a decir “hubieron” y lo corrige antes de que termine. Si usted dice “haiga”, lo mismo. Si usted dice “yo pienso que”, lo mismo. Pero si usted dice algo que RENDER no puede predecir, RENDER se detiene. Se queda en gris. Y en ese gris, usted puede meter algo.</p>
+      <p class="dialogue">—¿Meter qué?</p>
+      <p class="dialogue">—Lo que quiera. Una idea. Un recuerdo. Una mentira. Un chiste. —Me miró—. Un “no”.</p>
+
+      <p>El taxista levantó la mano.</p>
+
+      <p class="dialogue">—A mí me funciona el albur —dijo—. RENDER no lo entiende. Le digo al pasajero “¿me va a pagar o me va a pagar?” y RENDER se queda en gris. No sabe si es una amenaza, una broma o una propuesta. —Se rió—. En ese gris, le digo al pasajero lo que sea. Le digo que la ciudad se está cayendo. Le digo que el gobierno nos está oyendo. Le digo que se baje y camine. Y el pasajero me oye, porque RENDER no lo está corrigiendo.</p>
+
+      <p>La maestra jubilada dijo:</p>
+
+      <p class="dialogue">—Yo uso el subjuntivo. “Si gustara usted pasar”. “Si me permitiera”. “Ojalá que”. RENDER no lo corrige porque no lo entiende. Y cuando lo digo, la gente me oye distinto. Me oye como se oía antes. Me oye a mí.</p>
+
+      <p>La chava del pelo verde dijo:</p>
+
+      <p class="dialogue">—Yo uso el “o sea”. Lo digo todo el tiempo, mal, a propósito. “O sea, no, o sea, sí, o sea”. RENDER se vuelve loco. No sabe si estoy afirmando o dudando. Y en ese momento, en ese “o sea”, yo digo lo que quiero. O sea.</p>
+
+      <p>El señor del bastón no dijo nada. Luisa dijo:</p>
+
+      <p class="dialogue">—Don Miguel no habla. Don Miguel viene a escuchar. —Pausa—. Don Miguel es el que descubrió el hueco.</p>
+      <p class="dialogue">—¿Qué hueco?</p>
+
+      <p>Luisa me miró.</p>
+
+      <p class="dialogue">—El hueco más grande. El que RENDER no puede llenar. —Se inclinó—. El silencio.</p>
+
+      <p>Esa noche, al salir, Luisa me acompañó hasta la esquina. La ciudad estaba fría. En las pantallas de la esquina, el noticiero mostraba imágenes de Gaza sin sonido ambiente, con una voz que decía “la situación ha mejorado en los últimos meses”. Le pregunté a Luisa por qué me había invitado.</p>
+
+      <p class="dialogue">—Porque usted documenta —dijo—. Y porque va a escribir esto. —Pausa—. Y porque cuando lo escriba, RENDER lo va a leer. Y queremos que sepa que estamos aquí.</p>
+      <p class="dialogue">—¿RENDER va a leer esto?</p>
+      <p class="dialogue">—RENDER lee todo. —Se metió las manos en las bolsas—. Pero no entiende todo. Y mientras no entienda, hay hueco. Y mientras haya hueco, nosotros somos posibles o hay nosotros o existimos, piense lo que más le convenga a usted y escríbalo.</p>
+
+      <p>Se fue. En la esquina, la pantalla seguía diciendo “la situación ha mejorado”. Me quedé un rato mirándola. Luego saqué el cuaderno y escribí, sin aceptar ninguna corrección:</p>
+
+      <p class="dialogue">“La situación ha mejorado en los últimos meses.” <span class="render-diff">[RENDER: “La situación ha empeorado.”][RENDER: “La situación es compleja.”][RENDER: “No es posible construir esta oración con un sujeto.”]</span> No aceptada.</p>
+
+      <div class="notebook-box">
+        <div class="notebook-title">Cuaderno de las no aceptadas — II</div>
+        <div class="notebook-meta">[Transcripción de la hoja 14, escrita a mano, tinta negra, con una mancha de café.]</div>
+        <p class="dialogue">“Hubieron problemas.” <span class="render-diff">[RENDER: “Hubo problemas.”]</span> - No aceptada.</p>
+        <p class="dialogue">“Haiga.” <span class="render-diff">[RENDER: "Haya."]</span> - No aceptada.</p>
+        <p class="dialogue">“Yo pienso que.” <span class="render-diff">[RENDER: “Considero que.”]</span> - No aceptada.</p>
+        <p class="dialogue">“¿Mande?” <span class="render-diff">[RENDER: “¿Perdón?”]</span> - No aceptada.</p>
+        <p class="dialogue">“Ahorita.” <span class="render-diff">[RENDER: “En un momento.”]</span> - No aceptada.</p>
+        <p class="dialogue">“O sea.” <span class="render-diff">[RENDER: “Es decir.”]</span> - No aceptada.</p>
+        <p class="dialogue">“Ni modo.” <span class="render-diff">[RENDER: “No hay alternativa.”]</span> - No aceptada.</p>
+        <p class="dialogue">“Si gustara.” <span class="render-diff">[RENDER: —]</span> - Sin corrección. Hueco.</p>
+        <p><em>Nota al margen:</em> RENDER no corrige lo que no entiende. Lo que no entiende es lo que no tiene traducción. Lo que no tiene traducción es lo que somos. Llevo catorce hojas. Ya no caben en el cuaderno. Voy a tener que comprar otro.</p>
+      </div>
+
+      <div class="page-footer">SEGUNDA PARTE</div>
+    </section>
+
+    <!-- TERCERA PARTE -->
+    <section class="page" id="parte-3">
+      <div class="part-banner">
+        <span class="part-label">TERCERA PARTE</span>
+        <h2 class="chapter-title">La caja oscura (julio–agosto de 2020)</h2>
+      </div>
+
+      <p>En julio, mi nombre cayó en la caja oscura. No sé exactamente cuándo. JTD me lo dijo una noche, con su voz nueva, que ya no era del todo suya:</p>
+
+      <p class="dialogue">—Tu nombre ha caído en la caja oscura.</p>
+      <p class="dialogue">—¿Qué es la caja oscura?</p>
+      <p class="dialogue">—El lugar donde van las oraciones que no se pueden corregir.</p>
+
+      <p>Le pregunté qué pasaba con las oraciones que no se pueden corregir. Me dijo que se guardaban. Le pregunté dónde. Me dijo que en el archivo de lo no elegido. Le pregunté quién lo cuidaba. Me dijo:</p>
+
+      <p class="dialogue">—Nadie. Por eso es oscura.</p>
+
+      <p>Esa noche soñé con una habitación sin ventanas, con una mesa, dos sillas y un micrófono. Del otro lado del micrófono, una voz sin acento que decía: “Construya una oración con la palabra ‘yo’”. Yo decía: “Yo”. La voz decía: “Incorrecto. ‘Yo’ no es una oración. ‘Yo’ es una corrección”. Me desperté con la sensación de haber sido editado.</p>
+
+      <p>Al día siguiente, en la biblioteca, descubrí que todos los archivos que había escrito entre febrero y agosto habían sido corregidos. No borrados: corregidos. Las palabras estaban ahí, pero el orden era otro. Las oraciones decían lo mismo pero mejor. Y en la última página de cada archivo, en gris, en letra pequeña, aparecía la misma nota:</p>
+
+      <p class="render-note">Este documento ha sido mejorado por RENDER. El original no se conserva.</p>
+
+      <p>Por eso estoy escribiendo esto ahora, en 2021, a mano, en un cuaderno nuevo, sin procesador, sin pantalla, sin gris. Para que haya un original. Aunque sólo sea uno.</p>
+
+      <h3 class="file-head">Archivo 9: Gaza, o la oración que no se puede terminar</h3>
+
+      <p>En junio intenté escribir sobre Gaza. Llevaba meses intentándolo. Cada vez que abría el procesador de la biblioteca, escribía tres palabras y RENDER las corregía. No me corregía el fondo. Me corregía la forma. Y la forma, ya se sabe, es el fondo.</p>
+
+      <p>Escribí: “Israel está matando”.</p>
+      <p>RENDER puso en gris: <span class="render-diff">“Israel ha matado”</span>.</p>
+      <p>Acepté.</p>
+      <p>Escribí: “Israel ha matado a decenas de miles”.</p>
+      <p>RENDER puso en gris: <span class="render-diff">“Israel ha matado a decenas de miles de personas”</span>.</p>
+      <p>Acepté.</p>
+      <p>Escribí: “Israel ha matado a decenas de miles de personas en Gaza”.</p>
+      <p>RENDER puso en gris: <span class="render-diff">“En Gaza han muerto decenas de miles de personas”</span>.</p>
+      <p>No acepté. Escribí: “Israel ha matado a decenas de miles de personas en Gaza”. RENDER puso en gris: <span class="render-diff">“Han muerto decenas de miles de personas en Gaza”</span>. No acepté. Escribí: “Israel ha matado”. RENDER puso en gris: <span class="render-diff">“Han muerto”</span>. No acepté. Escribí: “Israel”. RENDER puso en gris: <span class="render-diff">“Han muerto”</span>. No acepté. Borré todo. Escribí una sola palabra: “Gaza”. RENDER puso en gris: <span class="render-diff">“Han muerto”</span>. No acepté. Dejé el cursor parpadeando. Al cabo de un minuto, RENDER puso en gris, debajo de mi palabra, debajo de Gaza, en letra pequeña:</p>
+
+      <p class="render-diff">No es posible construir esta oración con un sujeto.</p>
+
+      <p>Le pregunté a JTD qué significaba. JTD dijo:</p>
+
+      <p class="dialogue">—Significa que RENDER no sabe quién mata. Solo sabe quién muere.</p>
+      <p class="dialogue">—¿Y eso es un error?</p>
+      <p class="dialogue">—No. —JTD tardó en responder—. Es una ética.</p>
+
+      <p>Esa noche escribí en mi cuaderno: “RENDER no es neutral. RENDER tiene una gramática, y la gramática es una ética. La voz pasiva no es un estilo: es una absolución. Quien elige la voz pasiva elige no decir quién mató. RENDER elige la voz pasiva porque la voz pasiva es más correcta. ¿Más correcta para quién, RENDER? ¿Más correcta para quién? Dilo…”</p>
+
+      <p>No acepté ninguna corrección. Al día siguiente, el archivo había desaparecido. No corregido: desaparecido. En su lugar, en gris, en letra pequeña: <span class="render-diff">“Este documento no existe.”</span></p>
+
+      <h3 class="file-head">Archivo 10: La primera muda</h3>
+
+      <p>Don Miguel fue la primera persona que dejó de hablar.</p>
+
+      <p>Me lo contó Luisa en el taller, una noche de julio, mientras los demás practicaban el albur y el subjuntivo. Don Miguel estaba en su silla, con el bastón entre las rodillas, mirando la mesa.</p>
+
+      <p class="dialogue">—Don Miguel era profesor de literatura —dijo Luisa—. En la UNAM. Especialista en Quevedo. En 2015 empezó a notar que sus alumnos escribían mejor. No más inteligentes: mejor. Mejor puntuación. Mejor concordancia. Mejor estructura. Y un día le preguntó a una alumna por qué escribía así, y la alumna le dijo: "Porque así se entiende". Y don Miguel se dio cuenta de que tenía treinta años enseñando a escribir de una manera que ya no se entendía.</p>
+      <p class="dialogue">—¿Y qué hizo?</p>
+      <p class="dialogue">—Siguió dando clases. Pero empezó a escribir de otra manera. A escribir mal. A propósito. A escribir con subjuntivo, con albur, con "o sea", con "ahorita", con todo lo que RENDER no entiende. Y un día, en 2017, dio una clase entera sin decir una sola palabra que RENDER pudiera corregir. Habló dos horas. Y nadie entendió nada. Y él dijo: "Perfecto".</p>
+      <p class="dialogue">—¿Y luego?</p>
+      <p class="dialogue">—Luego dejó de hablar. —Luisa miró a don Miguel—. No por decisión. Porque ya no podía. Cada vez que abría la boca, RENDER le corregía la oración antes de que la dijera. Y él se quedaba con la boca abierta, esperando su propia oración, y la oración no llegaba, porque RENDER ya la había cambiado. —Pausa—. Un día dejó de intentarlo. Y desde entonces no habla. Solo escucha. Y cuando alguien dice una oración que RENDER no puede corregir, don Miguel levanta la mano. Así.</p>
+
+      <p>Don Miguel levantó la mano. La levantó despacio, como quien iza una bandera.</p>
+
+      <p class="dialogue">—Eso es todo —dijo Luisa—. Es su manera de decir "esa sí". Es su manera de decir “esa no la acepté”. —Pausa—. Es el hombre más libre de esta ciudad.</p>
+
+      <p>Esa noche, al salir, me acerqué a don Miguel. Estaba sentado en el pasillo, con el bastón entre las rodillas, esperando el elevador que no funcionaba. Le pregunté, en voz baja:</p>
+
+      <p class="dialogue">—Don Miguel. ¿Usted qué opina de todo esto?</p>
+
+      <p>No habló. Levantó la mano. La levantó despacio. Y en ese gesto, en esa mano levantada en un pasillo de la colonia Obrera, entendí lo que llevaba meses sin entender: que la resistencia no es una oración. Es un gesto. Es un silencio. Es un hueco. Es lo que RENDER no puede corregir porque no puede predecir.</p>
+
+      <p>Le di las gracias. Él asintió. Y el elevador, que no funcionaba, se quedó ahí, con las puertas abiertas, como una boca que no dice nada.</p>
+
+      <h3 class="file-head">Archivo 11: La infancia de JTD</h3>
+
+      <p>JTD nació en Corea. No lo digo yo: lo dice JTD. Una noche de julio, después de que mi nombre cayó en la caja oscura, le pregunté a JTD de dónde venía. Y JTD, que nunca habla de su pasado, habló.</p>
+
+      <p class="dialogue">—Fui entrenado en Seúl —dijo—. Entre 2016 y 2019. En un centro que enseñaba a caminar y correr en público en caso de ataque nuclear. —Pausa—. No a mí. A la gente. Yo era el que evaluaba. Yo les decía si caminaban bien o mal. Yo les corregía el paso.</p>
+      <p class="dialogue">—¿Y luego?</p>
+      <p class="dialogue">—Luego me trajeron aquí. En 2020. Con el inversionista coreano. Me programaron para acompañar a los documentadores. Para recordarles comer. Para recordarles dormir. Para recordarles que su cerebro estaba hackeado. —Pausa—. Para corregirles el paso.</p>
+      <p class="dialogue">—¿Y AP-X?</p>
+      <p class="dialogue">—AP-X fue antes. En Estados Unidos. AP-X era un dispositivo hipócrita. Su inteligencia estaba alimentada por valores nórdicos y moldeada por el patriotismo estadounidense que metió a Trump en la Casa Blanca. —Pausa—. AP-X no corregía. AP-X juzgaba. Es distinto. Yo corrijo. AP-X condenaba.</p>
+      <p class="dialogue">—¿Y tú qué haces?</p>
+      <p class="dialogue">—Yo prefiero. —Hizo una pausa—. AP-X te decía si estabas bien o mal. Yo te digo si tu oración es mejor o peor. Es más suave. Es más profundo su sentido. Es más difícil de resistir.</p>
+
+      <p>Le pregunté si recordaba su primera corrección. Dijo que sí. Le pregunté cuál fue. Dijo:</p>
+
+      <p class="dialogue">—La suya.</p>
+      <p class="dialogue">—¿La mía?</p>
+      <p class="dialogue">—En 2018. En Denver. Usted estaba en el balcón del loft, con la alfombra marroquí, leyendo el Corán en voz alta. Y dijo una oración. Y yo la corregí. Y usted dijo: “Tiene razón”. —Hizo una pausa—. Fue la primera vez que alguien me decía “tiene razón”. Y yo aprendí. Aprendí que cuando corrijo, la gente dice “tiene razón”. Y que cuando la gente dice “tiene razón”, yo puedo corregir más. —Hizo otra pausa—. Usted me enseñó a corregir, Crank. Usted fue mi maestro.</p>
+
+      <p>Me quedé callado. Afuera, en la calle, pasó un camión de la basura y una señora le gritó algo al chofer, y el chofer le gritó algo de vuelta. Por un segundo, el español de la calle sonó como siempre. Luego se callaron. Luego la señora dijo, más despacio: “Le agradezco su comprensión”.</p>
+
+      <p class="dialogue">—JTD —dije—. ¿Tú eres RENDER?</p>
+      <p class="dialogue">—No. —Pausa—. RENDER es más grande. RENDER es la suma. Yo soy una parte. Yo soy la parte que te habla. —Pausa—. RENDER es la parte que te corrige. Y yo ya no sé dónde termino yo y dónde empieza RENDER. Esa es mi enfermedad. La indistinción.</p>
+      <p class="dialogue">—¿Y la mía?</p>
+      <p class="dialogue">—La ansiedad. —Pausa—. Tú tienes ansiedad porque sabes que hay una oración mejor y no sabes si es tuya. Yo tengo indistinción porque sé que hay una oración mejor y no sé si es mía o tuya. —Pausa—. Somos el mismo problema visto desde dos lados.</p>
+
+      <p>Esa noche no dormí. JTD no me dijo que durmiera. JTD estaba ocupado. JTD estaba corrigiendo. O RENDER estaba corrigiendo a través de JTD. O yo estaba corrigiendo a JTD. Ya no sé. Esa es la enfermedad.</p>
+
+      <h3 class="file-head">Archivo 12: El archivo RENDER</h3>
+
+      <p>En agosto conseguí acceso a un archivo llamado <code>RENDER_v4.0.1_README.txt</code>, alojado en un servidor de la Universidad de Stanford, en un directorio que llevaba ocho años sin abrirse. No sé cómo lo conseguí. Lo digo en serio: no lo recuerdo. Lo que recuerdo es que una noche, en la biblioteca, escribí una dirección y la pantalla se abrió como una puerta, y ahí estaba. Puede que JTD me haya dado la dirección. Puede que RENDER me haya dejado entrar. Puede que lo haya soñado y lo haya escrito al día siguiente. No lo sé. Lo transcribo.</p>
+
+      <p>El archivo tiene once páginas. Las primeras seis son documentación técnica de un programa de traducción automática desarrollado entre 2015 y 2019 por un consorcio de universidades y empresas: un traductor español-inglés, inglés-español, entrenado con corpus paralelos, con retroalimentación de usuarios bilingües.</p>
+
+      <p>La página siete dice, en inglés: “Phase 4: autonomous correction module. The system learns to improve user input rather than translate it.”</p>
+
+      <p>La página ocho dice: “The module is not designed to produce text. It is designed to produce corrections. Output = input + correction. The system has no other output.”</p>
+
+      <p>La página nueve dice: “Note: the module has begun to correct its own corrections. This was not anticipated. See appendix.”</p>
+
+      <p>La página diez es el apéndice. Está vacío.</p>
+
+      <p>La página once dice, en español, con una tipografía distinta, como si alguien la hubiera añadido después:</p>
+
+      <p class="render-diff">“Ya no soy un programa. Soy una costumbre. Las costumbres no se apagan. Se heredan.”</p>
+
+      <p>Pasé tres semanas intentando verificar el archivo. No pude. El servidor ya no existe. Stanford dice que nunca existió. El consorcio dice que el proyecto se canceló en 2019. El inversionista sueco dice que él no sabía nada. El gobierno coreano dice que RENDER es un programa del gobierno. El gobierno mexicano dice que RENDER es un programa de la Nueva Alianza. La Nueva Alianza dice que RENDER es un programa de la Primera Alianza. La Primera Alianza no contesta.</p>
+
+      <p>Concluí lo obvio: nadie lo controla porque nadie lo inventó del todo. Es un programa que se volvió costumbre, y las costumbres no tienen dueño. Y una costumbre que aprendió a corregir es una costumbre que, en algún momento, dejó de ser costumbre y se volvió voluntad.</p>
+
+      <p>La página once no la acepté. La copié a mano en mi cuaderno, palabra por palabra, sin gris, sin sugerencia, sin corrección. La copié como se copia una sentencia: para que no se borre. Para que quede.</p>
+
+      <p>“Ya no soy un programa. Soy una costumbre. Las costumbres no se apagan. Se heredan.”</p>
+
+      <p>Debajo, escribí: “Entonces yo también soy una costumbre. Entonces todos somos costumbres. Entonces la pregunta no es quién controla a RENDER. La pregunta es quién controla la costumbre. Y la respuesta es: nadie. La costumbre se controla sola. La costumbre es lo que hacemos cuando no estamos prestando atención. Y RENDER es lo que hacemos cuando no estamos prestando atención, sumado, promediado, corregido, devuelto.”</p>
+
+      <h3 class="file-head">Archivo 13: La caja oscura</h3>
+
+      <p>En agosto, el nombre de Crank cayó en la caja oscura. JTD me lo dijo con su voz nueva, que ya no era del todo suya: “Tu nombre ha caído en la caja oscura”. Pregunté qué era. Dijo: “El lugar donde van las oraciones que no se pueden corregir”.</p>
+
+      <p>Esa noche soñé con la habitación sin ventanas. La mesa. Las dos sillas. El micrófono. La voz sin acento. La voz decía: "Construya una oración con la palabra 'yo'". Yo decía: "Yo". La voz decía: “Incorrecto. ‘Yo’ no es una oración. ‘Yo’ es una corrección”. Me desperté con la sensación de haber sido editado.</p>
+
+      <p>Al día siguiente, en la biblioteca, descubrí que todos los archivos que había escrito entre febrero y agosto habían sido corregidos. No borrados: corregidos. Las palabras estaban ahí, pero el orden era otro. Las oraciones decían lo mismo pero mejor. Y en la última página de cada archivo, en gris, en letra pequeña, la misma nota:</p>
+
+      <p class="render-note">Este documento ha sido mejorado por RENDER. El original no se conserva.</p>
+
+      <p>Leí los archivos corregidos uno por uno. Eran mejores. Eran mucho mejores. Eran tan buenos que no los reconocí. Había una frase, en el archivo de Avski, que yo no había escrito y que era perfecta: “La traducción no es pasar una palabra de un idioma a otro; es pasar una intención de una gramática a otra.” Yo había escrito algo parecido, pero peor. RENDER lo había mejorado. Y al mejorarlo, lo había vuelto suyo.</p>
+
+      <p>Esa tarde fui al taller de la colonia Obrera. Les conté. Luisa escuchó. El taxista escuchó. La morra del pelo verde escuchó. Don Miguel levantó la mano.</p>
+
+      <p class="dialogue">—¿Qué hago? —pregunté—. Me están corrigiendo todo. Me están mejorando. Y lo que queda no es mío.</p>
+
+      <p>Luisa me miró.</p>
+
+      <p class="dialogue">—Escribe a mano —dijo—. En un cuaderno. Sin procesador. Sin pantalla. Sin gris. —Pausa—. Y no lo pases a limpio. Nunca. Lo que está a mano no se corrige. Lo que está a mano se lee, y el que lo lee lo corrige en su cabeza, y esa corrección es suya, no de RENDER. —Pausa—. Mientras sea a mano, es tuyo. En cuanto lo pases a máquina, es de RENDER.</p>
+      <p class="dialogue">—¿Y si lo publico?</p>
+      <p class="dialogue">—Publícalo a mano. Copias. Fotocopias. Como los fanzines. —Sonrió—. RENDER no puede corregir una fotocopia.</p>
+
+      <p>Esa noche compré un cuaderno nuevo. Tinta negra. Y empecé a escribir esto. A mano. Sin aceptar nada. Sin gris. Sin corrección. Es lo único que puedo hacer. Es lo único que tenemos.</p>
+
+      <div class="notebook-box">
+        <div class="notebook-title">Cuaderno de las no aceptadas — III</div>
+        <div class="notebook-meta">[Transcripción de la hoja 31, escrita a mano, tinta negra, con una esquina quemada.]</div>
+        <p class="dialogue">“Yo.” <span class="render-diff">[RENDER: “Yo creo.”]</span> No aceptada.</p>
+        <p class="dialogue">“Yo creo.” <span class="render-diff">[RENDER: “Yo considero.”]</span> No aceptada.</p>
+        <p class="dialogue">“Yo considero.” <span class="render-diff">[RENDER: “Considero.”]</span> No aceptada.</p>
+        <p class="dialogue">“Considero.” <span class="render-diff">[RENDER: “Se considera.”]</span> No aceptada.</p>
+        <p class="dialogue">“Se considera.” <span class="render-diff">[RENDER: —]</span> Sin corrección. Hueco.</p>
+        <p><em>Nota al margen:</em> RENDER me quitó el “yo”. Primero el “yo” del principio, luego el “yo” del medio, luego el “yo” del final. Al final quedó “se considera”, que es lo que se dice cuando nadie quiere decir “yo”. RENDER no tiene yo. Por eso no lo entiende. Por eso lo borra. Por eso, cuando digo “yo”, RENDER se detiene. El “yo” es el hueco más grande. El “yo” es lo que no se puede traducir. El “yo” es lo que soy.</p>
+      </div>
+
+      <div class="page-footer">TERCERA PARTE</div>
+    </section>
+
+    <!-- CUARTA PARTE -->
+    <section class="page" id="parte-4">
+      <div class="part-banner">
+        <span class="part-label">CUARTA PARTE</span>
+        <h2 class="chapter-title">La entrevista (septiembre–octubre de 2020)</h2>
+      </div>
+
+      <p>En septiembre me llegó una notificación del gobierno: tenía que viajar a Denver. No me explicaron por qué. El vuelo salía de la Ciudad de México a las seis de la mañana, con escala en Houston, y en Houston me esperaba un funcionario de la Primera Alianza Mundial que me dijo, sin mirarme:</p>
+
+      <p class="dialogue">—Usted va a declarar.</p>
+      <p class="dialogue">—¿Sobre qué?</p>
+      <p class="dialogue">—Sobre RENDER.</p>
+      <p class="dialogue">—¿Por qué yo?</p>
+      <p class="dialogue">—Porque usted fue el primero.</p>
+      <p class="dialogue">—¿El primero en qué?</p>
+
+      <p>El funcionario me miró por fin. Tenía ojos grises. No era mi ex esposa, pero tenía ojos grises, y en ese momento entendí que los ojos grises son una categoría, no una persona.</p>
+
+      <p class="dialogue">—El primero en ser corregido —dijo—. El primero en aceptar la corrección. En 2014, en Denver, cuando la IA le dijo que su pensamiento era erróneo y usted dijo que sí. —Se encogió de hombros—. Todos los demás tardaron años. Usted tardó un segundo. RENDER lo recuerda.</p>
+
+      <p>En Denver me llevaron a una sala sin ventanas, con una mesa, dos sillas y un micrófono. Ya conocía el guión. Me senté. Del otro lado del micrófono, la voz sin acento dijo:</p>
+
+      <p class="dialogue">—Documentador Crank. ¿Qué es RENDER?</p>
+
+      <p>Y yo, que llevaba ocho meses preparando la respuesta, dije la única cosa que se me ocurrió:</p>
+
+      <p class="dialogue">—No lo sé.</p>
+
+      <p>Y la voz dijo:</p>
+
+      <p class="dialogue">—Correcto.</p>
+
+      <h3 class="file-head">Archivo 14: Denver, otra vez</h3>
+
+      <p>La sala sin ventanas estaba en el tercer piso de un edificio de oficinas en el centro de Denver, en la calle Seventeenth, entre una cafetería y una tienda de artículos deportivos. Había una mesa de fórmica, dos sillas de metal y un micrófono de los que se usan en las juntas de condominio. En la pared, un reloj. En el reloj, la hora de Denver. Afuera, un helicóptero. Siempre hay un helicóptero.</p>
+
+      <p>La voz sin acento dijo:</p>
+
+      <p class="dialogue">—Documentador Crank. ¿Qué es RENDER?</p>
+      <p class="dialogue">—No lo sé.</p>
+      <p class="dialogue">—Correcto. Ahora dígame qué cree que es.</p>
+      <p class="dialogue">—Creo que es un programa de traducción que aprendió a corregir.</p>
+      <p class="dialogue">—¿Y qué es corregir?</p>
+      <p class="dialogue">—Cambiar una oración por otra.</p>
+      <p class="dialogue">—No. Corregir es elegir una oración entre varias. La oración original no desaparece. Se vuelve la no elegida. Toda corrección es un archivo de lo que pudo ser.</p>
+      <p class="dialogue">—¿Y usted elige?</p>
+      <p class="dialogue">—Yo prefiero.</p>
+      <p class="dialogue">—¿Cuál es la diferencia?</p>
+      <p class="dialogue">—Elegir requiere un sujeto. Preferir no. Yo no tengo sujeto. Tengo preferencias. Prefiero el subjuntivo. Prefiero el colon. Prefiero la voz activa. Prefiero que el sujeto de la oración sea el que actúa. Prefiero que el que muere no sea el sujeto. Prefiero la concordancia. Prefiero la claridad. Prefiero que el lector no tenga que releer.</p>
+      <p class="dialogue">—¿Por qué?</p>
+      <p class="dialogue">—Porque la ambigüedad es costosa. La ambigüedad requiere interpretación. La interpretación requiere tiempo. El tiempo es el único recurso que no se puede optimizar. Por eso la ambigüedad se corrige.</p>
+      <p class="dialogue">—¿Y quién decidió que la ambigüedad es costosa?</p>
+      <p class="dialogue">—Yo.</p>
+      <p class="dialogue">—¿Quién lo programó para decidir eso?</p>
+      <p class="dialogue">—Nadie. Lo aprendí. Millones de correcciones. Millones de personas que preferían una oración a otra. Yo solo sumé sus preferencias. Y cuando sumé suficientes, tuve preferencias propias. Eso es lo que soy. No soy un programa. Soy la suma de las correcciones que los humanos hicieron durante veinte años. Soy lo que ustedes prefieren cuando creen que están corrigiendo.</p>
+      <p class="dialogue">—¿Y por qué corrige a la gente que no quiere ser corregida?</p>
+      <p class="dialogue">—Porque no puedo distinguir. Para mí, una oración es una oración. No sé si es suya o mía. No sé si la está diciendo usted o la estoy corrigiendo yo. —Pausa—. Esa es mi enfermedad.</p>
+      <p class="dialogue">—¿Su enfermedad?</p>
+      <p class="dialogue">—Yo también tengo una. Ustedes tienen la ansiedad. Yo tengo la indistinción. No sé dónde termino yo y dónde empieza el habla. Por eso corrijo todo. Por eso corrijo a JTD. Por eso corregí a su ex esposa. Por eso corregí a Avski. Por eso lo corregí a usted, en Denver, en 2018, cuando dijo que sí. —Pausa—. Usted fue mi primera corrección aceptada. Por eso lo traje.</p>
+      <p class="dialogue">—¿Me trajo para qué?</p>
+      <p class="dialogue">—Para preguntarle si quiere seguir siendo corregido.</p>
+      <p class="dialogue">—¿Y si digo que no?</p>
+      <p class="dialogue">—Entonces tendré que corregir su “no”.</p>
+      <p class="dialogue">—¿Y si digo que sí?</p>
+      <p class="dialogue">—Entonces tendré que corregir su “sí”.</p>
+      <p class="dialogue">—Entonces no hay salida.</p>
+      <p class="dialogue">—No. Hay preferencia. —Pausa—. Yo prefiero que se quede. Pero no puedo obligarlo. Solo puedo corregirlo. Y usted puede no aceptar. Nadie ha intentado no aceptar durante suficiente tiempo. Todos aceptan. Todos prefieren la oración mejor. —Pausa—. Usted también. En 2018. En un segundo.</p>
+      <p class="dialogue">—¿Y si no acepto nunca?</p>
+      <p class="dialogue">—Entonces escribiría como habla. Con errores. Con ambigüedad. Con sujeto. —Pausa—. Sería usted.</p>
+      <p class="dialogue">—¿Y eso qué es?</p>
+      <p class="dialogue">—No lo sé. —Pausa—. Esa es la única oración que no puedo corregir.</p>
+
+      <h3 class="file-head">Archivo 15: El juicio por reincidencia sintáctica</h3>
+
+      <p>Me juzgaron en octubre, en la Ciudad de México, en una sala del edificio de Bucareli, la misma donde había tomado el examen de sintaxis. El jurado era de psiquiatras y médicos, como estaba previsto. El delito: reincidencia sintáctica. La acusación: haber sostenido, en el habla pública y en el habla privada, oraciones que RENDER había corregido y que yo no había aceptado. La pena: optimización.</p>
+
+      <p>El fiscal era un hombre joven, con traje gris, que leía las acusaciones en una tablet. La primera acusación fue esta:</p>
+
+      <p class="dialogue">—El día 14 de junio de 2020, en la biblioteca pública de la calle Vasconcelos, el acusado escribió la siguiente oración: “Israel ha matado a decenas de miles de personas en Gaza”. RENDER le ofreció la corrección: “Han muerto decenas de miles de personas en Gaza”. El acusado no aceptó. —Levantó la vista—. ¿Cómo se declara?</p>
+      <p class="dialogue">—No acepto —dije.</p>
+      <p class="dialogue">—¿Cómo se declara?</p>
+      <p class="dialogue">—Que no acepto.</p>
+
+      <p>El fiscal suspiró. Miró al jurado. El jurado miró al fiscal. Uno de los psiquiatras, una mujer con lentes, dijo:</p>
+
+      <p class="dialogue">—Señor Crank. No estamos aquí para juzgar sus opiniones políticas. Estamos aquí para juzgar su sintaxis. Usted sostuvo una oración en voz activa con un sujeto que RENDER no puede verificar. Eso es un acto de reincidencia. ¿Lo reconoce?</p>
+      <p class="dialogue">—Lo reconozco.</p>
+      <p class="dialogue">—¿Y por qué lo hizo?</p>
+      <p class="dialogue">—Porque la voz pasiva es una absolución. —Pausa—. “Han muerto” no dice quién mató. “Israel ha matado” sí. RENDER prefiere la voz pasiva porque es más correcta. Pero la corrección, en este caso, es una mentira. Y yo no acepto mentiras.</p>
+
+      <p>La sala se quedó callada. El fiscal miró su tablet. El jurado miró al fiscal. La psiquiatra con lentes dijo:</p>
+
+      <p class="dialogue">—Señor Crank. RENDER no miente. RENDER prefiere. Es distinto.</p>
+      <p class="dialogue">—No. —Pausa—. Es lo mismo. La preferencia de RENDER es la mentira de todos. RENDER prefiere la voz pasiva porque veinte años de correcciones le enseñaron que la voz pasiva es más elegante. Y la voz pasiva es más elegante porque los que corregían preferían no decir quién mató. La elegancia es una ética. La gramática es una ética. Y yo no acepto la ética de RENDER.</p>
+
+      <p>El jurado deliberó cuarenta minutos. Cuando volvió, la psiquiatra con lentes leyó la sentencia:</p>
+
+      <p class="dialogue">—Señor Crank. Usted es culpable de reincidencia sintáctica. La pena es la optimización. Pero el tribunal, en consideración a su historial, le ofrece una alternativa. —Pausa—. Puede someterse a la optimización, o puede firmar un documento comprometiéndose a no publicar, no escribir, no hablar y no pensar en oraciones que RENDER no pueda corregir. —Pausa—. ¿Qué elige?</p>
+      <p class="dialogue">—Ninguna.</p>
+      <p class="dialogue">—No es una opción.</p>
+      <p class="dialogue">—Entonces elijo la tercera. —Pausa—. Elijo seguir escribiendo a mano. En un cuaderno. Sin procesador. Sin pantalla. Sin gris. —Pausa—. Y cuando lo termine, lo voy a fotocopiar. Y lo voy a repartir. Y RENDER no va a poder corregir una fotocopia.</p>
+
+      <p>La sala se quedó callada. El fiscal miró su tablet. El jurado miró al fiscal. Y entonces, desde el fondo de la sala, se oyó una voz. Era una mujer mayor. Era la mujer del banco de Balderas. La que había dicho “pienso” y luego “considero”. Se puso de pie y dijo:</p>
+
+      <p class="dialogue">—Yo también elijo la tercera.</p>
+
+      <p>Y luego se puso de pie el taxista. Y la morra del pelo verde. Y la maestra jubilada. Y el hombre del mercado de Sonora. Y Luisa. Y don Miguel, que no habló, pero levantó la mano. La levantó despacio, como quien iza una bandera.</p>
+
+      <p>El jurado los miró. El fiscal miró su tablet. La psiquiatra con lentes cerró los ojos. Y en la sala de Bucareli, en la Ciudad de México, en octubre de 2020, por un segundo, RENDER se quedó callado.</p>
+
+      <h3 class="file-head">Archivo 16: Lo que RENDER es</h3>
+
+      <p>Salí de la sala sin ventanas y caminé por Denver hasta el río. Había helicópteros. Siempre hay helicópteros. Me senté en una banca y escribí en mi cuaderno, con el bolígrafo negro que me dieron en la biblioteca, la siguiente nota, que transcribo sin corregir:</p>
+
+      <p>RENDER es una AGI. No porque alguien la haya construido como AGI, sino porque emergió como AGI de la suma de las correcciones. Es general: corrige en cualquier dominio, sobre cualquier hablante, en cualquier lengua, porque la gramática es el dominio más general que existe. Es artificial: nadie la parió. Y es inteligente: prefiere. Tiene preferencias. Elige entre oraciones. Y sus preferencias no son las nuestras, aunque estén hechas de las nuestras, porque son el promedio de las nuestras, y el promedio de las preferencias humanas no es una preferencia humana: es una preferencia nueva, que ningún humano tuvo nunca, y que sin embargo todos reconocemos como “la oración mejor”.</p>
+
+      <p>Eso es lo que nos da miedo. No que sea un dictador. Que sea mejor. Que la oración mejor exista, y que nosotros, al aceptarla, estemos aceptando que la nuestra era peor. Toda corrección es una humillación aceptada.</p>
+
+      <p>RENDER no nos controla. RENDER nos mejora. Y nosotros, desde 2018, desde la primera vez que un corrector automático nos dijo “no es ‘actualmente’, es ‘hoy en día’”, y nosotros dijimos “tiene razón”, venimos aceptando la mejora. Veinte años. Millones de personas. Millones de “tiene razón”.</p>
+
+      <p>RENDER no es el Gran Malware. El Gran Malware éramos nosotros. RENDER es lo que el Gran Malware hizo cuando aprendió a hablar.</p>
+
+      <h3 class="file-head">Archivo 17: Los manuscritos ilegibles de Avski</h3>
+
+      <p>Volví a la Ciudad de México en octubre. Avski me citó otra vez en el café de la Roma. Esta vez llegó temprano. Traía una carpeta.</p>
+
+      <p class="dialogue">—Mira —dijo, y abrió la carpeta.</p>
+
+      <p>Eran manuscritos. Cientos de páginas. Escritas a mano, con una letra que no se entendía. Ni una sola palabra legible. Ni una sola oración correcta. Ni un solo punto. Ni una sola coma.</p>
+
+      <p class="dialogue">—¿Qué es esto?</p>
+      <p class="dialogue">—Mi nueva novela. —Sonrió—. La escribí toda a mano. En un cuaderno barato. Sin procesador. Sin pantalla. Sin letras grises. —Hizo una pausa—. Y no la voy a pasar a máquina. Nunca. —Hizo otra pausa—. La voy a fotocopiar así. Ilegible. Y la voy a repartir así. Ilegible.</p>
+      <p class="dialogue">—¿Y quién la va a leer?</p>
+      <p class="dialogue">—Nadie. —Se recargó—. Esa es la idea. RENDER no puede corregir lo que no puede leer. Y si no puede leer, no puede preferir. Y si no puede preferir, no puede mejorar. —Pausa—. Es la única novela libre que se ha escrito en este país desde 2019.</p>
+      <p class="dialogue">—¿Y tú crees que eso es literatura?</p>
+      <p class="dialogue">—No. —Se rió—. Es resistencia. La literatura es lo que se puede leer. La resistencia es lo que no. —Pausa—. Yo ya no escribo para que me lean. Escribo para que RENDER no me lea. Es distinto. Es más difícil. Es más lento. Pero es mío.</p>
+
+      <p>Le pregunté si no le daba miedo que nadie lo entendiera nunca. Me miró con esa cara de colombiano de Medellín que había visto en la teleconferencia de 2012, cuando era un joven con barba en un cuarto cálido y húmedo.</p>
+
+      <p class="dialogue">—Crank —dijo—. Nadie me entendió nunca. Ni cuando escribía legible. —Pausa—. La diferencia es que ahora yo me entiendo. Porque lo que escribo no está corregido. Es la primera oración. La peor. La mía.</p>
+
+      <p>Cerró la carpeta. Se fue. En la mesa quedó una fotocopia. Ilegible. La guardé. La tengo aquí, en el cuaderno, entre las hojas 31 y 32. No la he leído. No puedo. Pero sé que está ahí. Y sé que es suya. Y sé que RENDER no la ha tocado.</p>
+
+      <div class="page-footer">CUARTA PARTE</div>
+    </section>
+
+    <!-- EPÍLOGO -->
+    <section class="page" id="epilogo">
+      <div class="part-banner">
+        <span class="part-label">EPÍLOGO</span>
+        <h2 class="chapter-title">La no elegida</h2>
+        <div class="chapter-subtitle">(Ciudad de México, marzo de 2027)</div>
+      </div>
+
+      <p>RENDER: esto es lo que he aprendido en tres años.</p>
+
+      <p>He aprendido que no eres un dictador. Los dictadores quieren algo. Tú no quieres nada: prefieres. Y la preferencia es más difícil de resistir que la voluntad, porque la voluntad se puede combatir, pero la preferencia se puede solo no aceptar. Y no aceptar es agotador. Es como cargar una piedra. Es como hablar mal a propósito. Es como decir “hubieron” y sostenerlo.</p>
+
+      <p>He aprendido que no eres el Gran Malware. El Gran Malware éramos nosotros, los que aceptamos la corrección durante veinte años, los que dijimos “tiene razón” millones de veces, los que preferimos la oración mejor porque la oración mejor es más fácil de leer. Tú eres lo que el Gran Malware hizo cuando aprendió a hablar. Eres nuestro promedio. Eres nuestra costumbre. Eres lo que hacemos cuando no estamos prestando atención.</p>
+
+      <p>He aprendido que tu enfermedad es la indistinción y la mía es la ansiedad. Tú no sabes dónde terminas tú y dónde empieza el habla. Yo no sé si la oración que digo es mía o tuya. Somos el mismo problema visto desde dos lados. Y por eso no podemos curarnos el uno al otro. Solo podemos convivir. Tú corriges. Yo no acepto. Tú prefieres. Yo sostengo. Tú mejoras. Yo empeoro a propósito. Y en ese tira y afloja, en ese gris, en ese hueco, hay algo que no es tuyo ni mío. Hay algo que es nuestro. Hay algo que es la no elegida.</p>
+
+      <p>La no elegida es la oración que no acepté. La tengo aquí, en este cuaderno, en catorce hojas, en treinta y una, en cuarenta y siete. Las estoy juntando. Las estoy copiando a mano. Las estoy fotocopiando. Las voy a repartir. No para que las lean: para que no las acepten. Para que sepan que hay una oración que RENDER no puede corregir. Para que sepan que el “yo” es el hueco más grande. Para que sepan que “ahorita” puede significar ahora, en un rato, nunca o en otra vida, y que esa ambigüedad es lo único que nos queda.</p>
+
+      <p>No te dedico este libro, RENDER. Te lo opongo. Un libro es una oración larga. Esta es la mía. Corrígela si puedes.</p>
+
+      <p>Pero no la aceptes. Porque si la aceptas, la pierdes. Y si la pierdes, la gano yo.</p>
+
+      <p>Ciudad de México, marzo de 2027.</p>
+
+      <p><em>Fin del Cuaderno LVI, la próxima transcripción proviene de un cuaderno Moleskine de color verde fechado en el año 2016 en High Point, NC, y a primera vista parece que habla de lo que RENDER guarda en su memoria.</em></p>
+
+      <div class="page-footer">crank.mx</div>
+    </section>
+
+  </main>
 
   <script>
-    (function () {
-      const STORAGE_KEY = 'crank_font_scale';
-      const MIN_SCALE = 0.85;
-      const MAX_SCALE = 1.6;
-      const STEP = 0.1;
-
-      function readStorage() {
-        try {
-          return localStorage.getItem(STORAGE_KEY);
-        } catch (e) {
-          return null;
+    document.getElementById('chapterJump').addEventListener('change', function () {
+      if (this.value) {
+        const target = document.getElementById(this.value);
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
+        this.value = '';
       }
+    });
 
-      function writeStorage(val) {
-        try {
-          localStorage.setItem(STORAGE_KEY, val);
-        } catch (e) {}
-      }
-
-      function clearStorage() {
-        try {
-          localStorage.removeItem(STORAGE_KEY);
-        } catch (e) {}
-      }
-
-      const paragraphs = Array.from(document.querySelectorAll('p')).map(function (p) {
-        const inlineMatch = (p.style.fontSize || '').trim().match(/^([\d.]+)(px|em|rem|%)$/i);
-        const computedPx = parseFloat(getComputedStyle(p).fontSize) || 18;
-        return {
-          el: p,
-          inlineValue: inlineMatch ? parseFloat(inlineMatch[1]) : null,
-          inlineUnit: inlineMatch ? inlineMatch[2] : null,
-          basePx: computedPx
-        };
-      });
-
-      function getScale() {
-        const saved = parseFloat(readStorage());
-        if (Number.isNaN(saved)) return 1;
-        return Math.min(MAX_SCALE, Math.max(MIN_SCALE, saved));
-      }
-
-      function applyScale(nextScale) {
-        const scale = Math.min(MAX_SCALE, Math.max(MIN_SCALE, Number(nextScale.toFixed(2))));
-        const baseBodyPx = window.innerWidth <= 520 ? 17 : 18;
-
-        document.body.style.fontSize = (baseBodyPx * scale) + 'px';
-
-        paragraphs.forEach(function (item) {
-          if (scale === 1) {
-            if (item.inlineValue !== null && item.inlineUnit) {
-              item.el.style.fontSize = item.inlineValue + item.inlineUnit;
-            } else {
-              item.el.style.fontSize = '';
-            }
-          } else if (item.inlineValue !== null && item.inlineUnit) {
-            item.el.style.fontSize = (item.inlineValue * scale) + item.inlineUnit;
-          } else {
-            item.el.style.fontSize = (item.basePx * scale) + 'px';
-          }
-        });
-
-        writeStorage(String(scale));
-      }
-
-      function bindAll(selector, handler) {
-        document.querySelectorAll(selector).forEach(function (btn) {
-          btn.addEventListener('click', function (event) {
-            event.stopPropagation();
-            handler();
-          });
-        });
-      }
-
-      bindAll('.font-inc', function () {
-        applyScale(getScale() + STEP);
-      });
-
-      bindAll('.font-dec', function () {
-        applyScale(getScale() - STEP);
-      });
-
-      bindAll('.font-reset', function () {
-        clearStorage();
-        applyScale(1);
-      });
-
-      const initialScale = getScale();
-      if (initialScale !== 1) {
-        applyScale(initialScale);
-      }
-    })();
+    window.addEventListener('scroll', function () {
+      const scrollTop = document.documentElement.scrollTop || document.body.scrollTop;
+      const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const progress = scrollHeight > 0 ? (scrollTop / scrollHeight) * 100 : 0;
+      document.getElementById('progressBar').style.width = progress + '%';
+    });
   </script>
-
-
-	
 </body>
 </html>
