@@ -1,398 +1,459 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     
     <title>Millennials Muertos | Franco Laguna Correa</title>
-
- <!-- Favicon -->
-  <link rel="icon" type="image/jpeg" href="https://crank.mx/Images/favicon.jpg">
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="https://crank.mx/Images/favicon.jpg">
     
-   <!-- SEO TAGS HERE -->
-<meta name="description" content="El lector, entonces, tiene que decidir. Porque esa es la última ironía, la que ningún posmodernismo puede disolver: los muertos, al final, siempre dependen de los vivos. Y los vivos, al final, siempre tienen que elegir entre leer la historia o escribirla.">
-<link rel="canonical" href="https://crank.mx/millennials-muertos.html">
-
-<!-- OpenGraph Tags for Social Media -->
-<meta property="og:title" content="Millennials Muertos | Franco Laguna Correa">
-<meta property="og:description" content="El lector, entonces, tiene que decidir. Porque esa es la última ironía, la que ningún posmodernismo puede disolver: los muertos, al final, siempre dependen de los vivos. Y los vivos, al final, siempre tienen que elegir entre leer la historia o escribirla">
-<meta property="og:type" content="book">
-<meta property="og:url" content="https://crank.mx/millennials-muertos.html">
-<meta property="og:image" content="https://crank.mx/Images/favicon.jpg">
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Book",
-  "bookFormat": "https://schema.org/EBook",
-  "name": "Millennials Muertos",
-  "author": {
-    "@type": "Person",
-    "name": "Franco Laguna Correa"
-  },
-  "inLanguage": "es",
-  "genre": "Novela latinoamericana",
-  "url": "https://crank.mx/millennials-muertos.html",
-  "image": "https://crank.mx/imagen.jpg",
-  "description": "Millennials Muertos es una novela latinoamericana sobre el siglo veintiuno mexicano, escrita por Franco Laguna Correa."
-}
-</script>
-<!-- END OF SEO TAGS -->
-
-<style>
-    /* Navigation Styles */
-    .nav-menu {
-      text-align: center;
-      margin-bottom: 40px;
-      font-family: sans-serif;
+    <!-- SEO TAGS HERE -->
+    <meta name="description" content="El lector, entonces, tiene que decidir. Porque esa es la última ironía, la que ningún posmodernismo puede disolver: los muertos, al final, siempre dependen de los vivos. Y los vivos, al final, siempre tienen que elegir entre leer la historia o escribirla.">
+    <link rel="canonical" href="https://crank.mx/millennials-muertos.html">
+    <!-- OpenGraph Tags for Social Media -->
+    <meta property="og:title" content="Millennials Muertos | Franco Laguna Correa">
+    <meta property="og:description" content="El lector, entonces, tiene que decidir. Porque esa es la última ironía, la que ningún posmodernismo puede disolver: los muertos, al final, siempre dependen de los vivos. Y los vivos, al final, siempre tienen que elegir entre leer la historia o escribirla">
+    <meta property="og:type" content="book">
+    <meta property="og:url" content="https://crank.mx/millennials-muertos.html">
+    <meta property="og:image" content="https://crank.mx/Images/favicon.jpg">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Book",
+      "bookFormat": "https://schema.org/EBook",
+      "name": "Millennials Muertos",
+      "author": {
+        "@type": "Person",
+        "name": "Franco Laguna Correa"
+      },
+      "inLanguage": "es",
+      "genre": "Novela latinoamericana",
+      "url": "https://crank.mx/millennials-muertos.html",
+      "image": "https://crank.mx/imagen.jpg",
+      "description": "Millennials Muertos es una novela latinoamericana sobre el siglo veintiuno mexicano, escrita por Franco Laguna Correa."
     }
-
-    .nav-menu-top {
-      margin-bottom: 10px;
-    }
-
-    .nav-menu-books {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 6px;
-    }
-
-    .nav-menu a {
-      display: inline-block;
-      padding: 9px 14px;
-      background-color: #ffffff;
-      color: #111111;
-      border: 1px solid #222222;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      text-decoration: none;
-      line-height: 1.2;
-      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
-    }
-
-    .nav-menu a:hover {
-      border-color: #ff3401;
-      color: #ff3401;
-    }
-
-    .nav-menu a.active {
-      background-color: #111111;
-      border-color: #111111;
-      color: #ffffff;
-    }
-
-    .nav-menu a.active:hover {
-      background-color: #ff3401;
-      border-color: #ff3401;
-      color: #ffffff;
-    }
-
-/* Unified Black Title Block with Inverted Monument + #ff3401 Title */
-    .monument-title-block {
-      background-color: #000000;
-      border-top: 2px solid #000000;
-      border-bottom: 2px solid #000000;
-      padding: 16px 14px 18px;
-      margin-top: 2em;
-      margin-bottom: 2em;
-      text-align: center;
-    }
-
-    .monument-thumb {
-      display: block;
-      width: auto;
-      max-width: min(140px, 34vw);
-      max-height: 115px;
-      height: auto;
-      margin: 0 auto 6px;
-      filter: invert(1) contrast(1.15);
-      mix-blend-mode: screen;
-    }
-
-    .monument-title-text {
-      display: inline-block;
-      background-color: #000000;
-      color: #ff3401 !important;
-      font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
-      font-weight: 700;
-      font-size: clamp(1.8rem, 5.5vw, 4rem) !important;
-      text-transform: uppercase;
-      line-height: 0.96;
-      padding: 0.08em 0.14em 0.12em 0.14em;
-    }
-
-    /* Main Body Styles */
-    body {
-      max-width: 720px;
-      margin: 40px auto;
-      padding: 0 20px;
-      color: #111111;
-      font-family: Georgia, serif;
-      font-size: 18px;
-      line-height: 1.65;
-      white-space: normal;
-      text-align: justify;
-      hyphens: auto;
-      -webkit-hyphens: auto;
-    }
-
-    p {
-      margin-top: 0;
-      margin-bottom: 1.5em;
-    }
-
-    footer {
-      text-align: center;
-      font-size: 14px;
-      margin-top: 3em;
-      margin-bottom: 2em;
-    }
-
-    /* Smooth Scrolling */
-    html {
-      scroll-behavior: smooth;
-      scrollbar-gutter: stable;
-    }
-
-    /* Internal Table of Contents Styles */
-    .toc {
-      background-color: #f9f9f9;
-      border: 1px solid #e0e0e0;
-      padding: 15px;
-      margin: 30px 0;
-      font-family: sans-serif;
-      font-size: 16px;
-      text-align: center;
-    }
-
-    .toc p {
-      margin-top: 0;
-      margin-bottom: 10px;
-      font-weight: bold;
-      color: #333;
-    }
-
-    .toc a {
-      display: inline-block;
-      margin: 5px 8px;
-      color: #ff3401;
-      text-decoration: none;
-      font-weight: bold;
-    }
-
-    .toc a:hover {
-      text-decoration: underline;
-    }
-
-    /* Adds a little breathing room when jumping to a section */
-    section {
-      scroll-margin-top: 20px; 
-    }
-
-    /* Floating TOC Menu */
-    .floating-toc {
-      position: fixed;
-      bottom: 80px; /* Sits above the back-to-top button */
-      right: 20px;
-      z-index: 1000;
-      font-family: sans-serif;
-    }
-
-    .floating-toc summary {
-      background-color: #333;
-      color: white;
-      padding: 15px;
-      border-radius: 50%;
-      cursor: pointer;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
-      list-style: none; 
-      text-align: center;
-      font-size: 20px;
-    }
-
-    .floating-toc summary::-webkit-details-marker {
-      display: none;
-    }
-
-    .floating-toc .menu-content {
-      position: absolute;
-      bottom: 64px;
-      right: 0;
-      background-color: white;
-      border: 1px solid #ccc;
-      padding: 15px;
-      border-radius: 8px;
-      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
-      width: 200px;
-      max-height: calc(100vh - 165px);
-      max-height: calc(100dvh - 165px);
-      overflow-y: auto;
-      -webkit-overflow-scrolling: touch;
-      overscroll-behavior: contain;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .floating-toc .menu-content a {
-      color: #ff3401;
-      text-decoration: none;
-      font-weight: bold;
-      flex-shrink: 0;
-    }
-
-    /* Floating Back to Top Button */
-    .floating-btn {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      background-color: #ff3401;
-      color: white;
-      padding: 15px 18px;
-      border-radius: 50%;
-      text-decoration: none;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
-      font-family: sans-serif;
-      font-size: 20px;
-      z-index: 1000;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    /* Next/Previous Chapter Navigation */
-    .chapter-nav {
-      display: flex;
-      justify-content: space-between;
-      margin-top: 3em;
-      padding-top: 1em;
-      border-top: 1px solid #ccc;
-      font-family: sans-serif;
-      font-size: 16px;
-    }
-    
-    .chapter-nav a {
-      color: #ff3401;
-      text-decoration: none;
-      font-weight: bold;
-    }
-
-    /* Floating Font Size Control */
-    .floating-font {
-      position: fixed;
-      bottom: 20px;
-      right: 84px; /* Sits to the left of the back-to-top button */
-      z-index: 1000;
-      font-family: sans-serif;
-    }
-
-    .floating-font summary {
-      background-color: #111111;
-      color: #ffffff;
-      width: 50px;
-      height: 50px;
-      border-radius: 50%;
-      cursor: pointer;
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
-      list-style: none;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 16px;
-      font-weight: 700;
-    }
-
-    .floating-font summary::-webkit-details-marker {
-      display: none;
-    }
-
-    .floating-font .font-popup {
-      position: absolute;
-      bottom: 60px;
-      right: 0;
-      background-color: #ffffff;
-      border: 1px solid #cccccc;
-      border-radius: 8px;
-      padding: 10px;
-      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      white-space: nowrap;
-    }
-
-    .floating-font .font-popup button {
-      padding: 7px 11px;
-      background-color: #ffffff;
-      color: #111111;
-      border: 1px solid #222222;
-      border-radius: 4px;
-      font-family: sans-serif;
-      font-size: 12px;
-      font-weight: 700;
-      cursor: pointer;
-      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
-    }
-
-    .floating-font .font-popup button:hover {
-      border-color: #ff3401;
-      color: #ff3401;
-    }
-
-    @media (max-width: 520px) {
-      body {
-        margin: 24px auto;
-        font-size: 17px;
-        text-align: left;
+    </script>
+    <!-- END OF SEO TAGS -->
+    <style>
+      :root {
+        --bg: #ffffff;
+        --surface: #f9f9f9;
+        --ink: #111111;
+        --muted: #444444;
+        --rule: #e0e0e0;
+        --border: #222222;
+        --accent: #ff3401;
+        --topbar-bg: rgba(255, 255, 255, 0.94);
+        --font-size: 18px;
       }
 
+      [data-theme="dark"] {
+        --bg: #111114;
+        --surface: #1a1a1f;
+        --ink: #e8e6e1;
+        --muted: #a6a39c;
+        --rule: #2c2c34;
+        --border: #44444e;
+        --accent: #ff572b;
+        --topbar-bg: rgba(17, 17, 20, 0.92);
+      }
+
+      *, *::before, *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 72px;
+        scrollbar-gutter: stable;
+      }
+
+      /* Sticky Topbar (Android-safe) */
+      .topbar {
+        position: sticky;
+        top: 0;
+        z-index: 900;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 10px 16px;
+        background: var(--topbar-bg);
+        -webkit-backdrop-filter: blur(10px);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--rule);
+        touch-action: manipulation;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+      }
+
+      .topbar-left,
+      .topbar-right {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        flex-wrap: wrap;
+      }
+
+      .topbar a,
+      .topbar button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 6px 10px;
+        background: var(--bg);
+        color: var(--ink);
+        border: 1px solid var(--border);
+        border-radius: 4px;
+        text-decoration: none;
+        font-family: inherit;
+        font-size: 12px;
+        font-weight: 700;
+        line-height: 1.2;
+        cursor: pointer;
+        touch-action: manipulation;
+        -webkit-tap-highlight-color: transparent;
+        position: relative;
+        z-index: 1;
+      }
+
+      .topbar a:hover,
+      .topbar button:hover {
+        border-color: var(--accent);
+        color: var(--accent);
+      }
+
+      .progress-bar {
+        position: fixed;
+        top: 52px;
+        left: 0;
+        height: 3px;
+        width: 0%;
+        background: var(--accent);
+        z-index: 1001;
+        pointer-events: none;
+        transition: width 0.1s linear;
+      }
+
+      /* Navigation Styles */
+      .nav-menu {
+        text-align: center;
+        margin-bottom: 40px;
+        font-family: sans-serif;
+      }
+      .nav-menu-top {
+        margin-bottom: 10px;
+      }
+      .nav-menu-books {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 6px;
+      }
       .nav-menu a {
-        padding: 8px 10px;
-        font-size: 11px;
+        display: inline-block;
+        padding: 9px 14px;
+        background-color: var(--bg);
+        color: var(--ink);
+        border: 1px solid var(--border);
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        text-decoration: none;
+        line-height: 1.2;
+        touch-action: manipulation;
+        -webkit-tap-highlight-color: transparent;
+        transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
       }
-    }
+      .nav-menu a:hover {
+        border-color: var(--accent);
+        color: var(--accent);
+      }
+      .nav-menu a.active {
+        background-color: var(--ink);
+        border-color: var(--ink);
+        color: var(--bg);
+      }
+      .nav-menu a.active:hover {
+        background-color: var(--accent);
+        border-color: var(--accent);
+        color: #ffffff;
+      }
 
-    .font-controls {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      margin: 20px 0;
-      font-family: sans-serif;
-      font-size: 13px;
-      color: #444444;
-    }
+      /* Unified Black Title Block with Inverted Monument + #ff3401 Title */
+      .monument-title-block {
+        background-color: #000000;
+        border-top: 2px solid #000000;
+        border-bottom: 2px solid #000000;
+        padding: 16px 14px 18px;
+        margin-top: 2em;
+        margin-bottom: 2em;
+        text-align: center;
+      }
+      .monument-thumb {
+        display: block;
+        width: auto;
+        max-width: min(140px, 34vw);
+        max-height: 115px;
+        height: auto;
+        margin: 0 auto 6px;
+        filter: invert(1) contrast(1.15);
+        mix-blend-mode: screen;
+      }
+      .monument-title-text {
+        display: inline-block;
+        background-color: #000000;
+        color: #ff3401 !important;
+        font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+        font-weight: 700;
+        font-size: clamp(1.8rem, 5.5vw, 4rem) !important;
+        text-transform: uppercase;
+        line-height: 0.96;
+        padding: 0.08em 0.14em 0.12em 0.14em;
+      }
 
-    .font-controls button {
-      padding: 6px 12px;
-      background-color: #ffffff;
-      color: #111111;
-      border: 1px solid #222222;
-      font-family: sans-serif;
-      font-size: 12px;
-      font-weight: 700;
-      cursor: pointer;
-      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
-    }
+      /* Main Body Styles */
+      body {
+        max-width: 720px;
+        margin: 0 auto 40px;
+        padding: 0 20px;
+        background-color: var(--bg);
+        color: var(--ink);
+        font-family: Georgia, serif;
+        font-size: var(--font-size);
+        line-height: 1.65;
+        white-space: normal;
+        text-align: justify;
+        hyphens: auto;
+        -webkit-hyphens: auto;
+        transition: background-color 0.2s ease, color 0.2s ease;
+      }
+      p {
+        margin-top: 0;
+        margin-bottom: 1.5em;
+      }
+      footer {
+        text-align: center;
+        font-size: 14px;
+        margin-top: 3em;
+        margin-bottom: 2em;
+      }
 
-    .font-controls button:hover {
-      border-color: #ff3401;
-      color: #ff3401;
-    }
-</style>
+      /* Internal Table of Contents Styles */
+      .toc {
+        background-color: var(--surface);
+        border: 1px solid var(--rule);
+        padding: 15px;
+        margin: 30px 0;
+        font-family: sans-serif;
+        font-size: 16px;
+        text-align: center;
+        scroll-margin-top: 72px;
+      }
+      .toc p {
+        margin-top: 0;
+        margin-bottom: 10px;
+        font-weight: bold;
+        color: var(--muted);
+      }
+      .toc a {
+        display: inline-block;
+        margin: 5px 8px;
+        color: var(--accent);
+        text-decoration: none;
+        font-weight: bold;
+        touch-action: manipulation;
+      }
+      .toc a:hover {
+        text-decoration: underline;
+      }
+
+      section {
+        scroll-margin-top: 72px;
+      }
+
+      /* Floating TOC Menu */
+      .floating-toc {
+        position: fixed;
+        bottom: 80px;
+        right: 20px;
+        z-index: 1000;
+        font-family: sans-serif;
+      }
+      .floating-toc summary {
+        background-color: #333333;
+        color: #ffffff;
+        padding: 15px;
+        border-radius: 50%;
+        cursor: pointer;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        list-style: none;
+        text-align: center;
+        font-size: 20px;
+        touch-action: manipulation;
+        -webkit-tap-highlight-color: transparent;
+      }
+      .floating-toc summary::-webkit-details-marker {
+        display: none;
+      }
+      .floating-toc .menu-content {
+        position: absolute;
+        bottom: 64px;
+        right: 0;
+        background-color: var(--bg);
+        color: var(--ink);
+        border: 1px solid var(--rule);
+        padding: 15px;
+        border-radius: 8px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        width: 200px;
+        max-height: calc(100vh - 165px);
+        max-height: calc(100dvh - 165px);
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
+        overscroll-behavior: contain;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .floating-toc .menu-content a {
+        color: var(--accent);
+        text-decoration: none;
+        font-weight: bold;
+        flex-shrink: 0;
+        touch-action: manipulation;
+      }
+
+      /* Floating Back to Top Button */
+      .floating-btn {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background-color: var(--accent);
+        color: #ffffff;
+        padding: 15px 18px;
+        border-radius: 50%;
+        text-decoration: none;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        font-family: sans-serif;
+        font-size: 20px;
+        z-index: 1000;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        touch-action: manipulation;
+        -webkit-tap-highlight-color: transparent;
+      }
+
+      /* Floating Font Size Control */
+      .floating-font {
+        position: fixed;
+        bottom: 20px;
+        right: 84px;
+        z-index: 1000;
+        font-family: sans-serif;
+      }
+      .floating-font summary {
+        background-color: #111111;
+        color: #ffffff;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        cursor: pointer;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        list-style: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 16px;
+        font-weight: 700;
+        touch-action: manipulation;
+        -webkit-tap-highlight-color: transparent;
+      }
+      .floating-font summary::-webkit-details-marker {
+        display: none;
+      }
+      .floating-font .font-popup {
+        position: absolute;
+        bottom: 60px;
+        right: 0;
+        background-color: var(--bg);
+        border: 1px solid var(--rule);
+        border-radius: 8px;
+        padding: 10px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        white-space: nowrap;
+      }
+      .floating-font .font-popup button {
+        padding: 7px 11px;
+        background-color: var(--bg);
+        color: var(--ink);
+        border: 1px solid var(--border);
+        border-radius: 4px;
+        font-family: sans-serif;
+        font-size: 12px;
+        font-weight: 700;
+        cursor: pointer;
+        touch-action: manipulation;
+        -webkit-tap-highlight-color: transparent;
+        transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+      }
+      .floating-font .font-popup button:hover {
+        border-color: var(--accent);
+        color: var(--accent);
+      }
+
+      @media (max-width: 520px) {
+        body {
+          padding: 0 16px 24px;
+          text-align: left;
+        }
+        .nav-menu a {
+          padding: 8px 10px;
+          font-size: 11px;
+        }
+      }
+
+      @media print {
+        body {
+          background: #ffffff;
+          color: #111111;
+        }
+        .topbar,
+        .progress-bar,
+        .floating-toc,
+        .floating-font,
+        .floating-btn {
+          display: none !important;
+        }
+      }
+    </style>
 </head>
 <body id="top">
+  <header class="topbar" role="navigation" aria-label="Barra superior de lectura">
+    <div class="topbar-left">
+      <a href="frontis.html">crank.mx</a>
+      <a href="#toc">Índice</a>
+    </div>
+    <div class="topbar-right">
+      <button type="button" id="top-font-dec" aria-label="Reducir letra">A−</button>
+      <button type="button" id="top-font-inc" aria-label="Aumentar letra">A+</button>
+      <button type="button" id="theme-toggle" aria-label="Cambiar tema">☾</button>
+    </div>
+  </header>
+  <div class="progress-bar" id="progressBar"></div>
 
   <nav class="nav-menu" aria-label="Navegación principal">
     <div class="nav-menu-top">
       <a href="frontis.html">Primera página</a>
     </div>
     <div class="nav-menu-books">
-        <a href="millennials-muertos.html">Millennials Muertos</a>
+      <a href="millennials-muertos.html" class="active">Millennials Muertos</a>
       <a href="reino-animal.html">Reino Animal</a>
       <a href="celda-diminuta.html">La celda diminuta</a>
       <a href="bienes-decomisados.html">Bienes Decomisados</a>
@@ -400,16 +461,15 @@
     </div>
   </nav>
 
-	<div class="monument-title-block">
-  <img src="https://crank.mx/Images/revolucion.jpg" alt="Monumento a la Revolución" class="monument-thumb">
-
-  <p style="margin: 0;">
-    <strong class="monument-title-text">Millennials Muertos</strong>
-  </p>
-</div>
+  <div class="monument-title-block">
+    <img src="https://crank.mx/Images/revolucion.jpg" alt="Monumento a la Revolución" class="monument-thumb">
+    <p style="margin: 0;">
+      <strong class="monument-title-text">Millennials Muertos</strong>
+    </p>
+  </div>
 	
   <!-- Internal Table of Contents -->
-  <div class="toc">
+  <div class="toc" id="toc">
     <p>Índice</p>
     <a href="#parte-1">Primera Parte</a> | 
     <a href="#sec-1">I</a> | 
@@ -422,9 +482,9 @@
     <a href="#sec-8">VIII</a> |
     <a href="#sec-9">IX</a> |
     <a href="#sec-10">X</a> |
-	  <br>
-	<a href="#parte-2">Segunda Parte</a> |
-	<a href="#sec-11">I</a> | 
+    <br>
+    <a href="#parte-2">Segunda Parte</a> |
+    <a href="#sec-11">I</a> | 
     <a href="#sec-12">II</a> | 
     <a href="#sec-13">III</a> | 
     <a href="#sec-14">IV</a> | 
@@ -434,9 +494,6 @@
     <a href="#sec-18">VIII</a> |
     <a href="#sec-19">IX</a> |
     <a href="#sec-20">X</a> |
-    <br><br>
-    <!-- Uncomment these when you add the next parts -->
-    <!-- <a href="#parte-2">Segunda Parte</a> | <a href="#sec-8">VIII</a> ... -->
   </div>
 	
   <br>
@@ -448,9 +505,7 @@
   <p style="text-align: right; font-size: 14px;"><em>Love this city, don’t ask me why</em></p>
   <p style="text-align: right; font-size: 14px;">“Metropolis”</p>
   <p style="text-align: right; font-size: 14px;">Final OutlaW</p>
-
   <br><br>
-
   <p id="parte-1" style="text-align: center; font-size: 24px;"><strong>PRIMERA PARTE</strong></p>
   <br>
   <p style="text-align: right; font-size: 14px;">"Why do they like every house better than their home?"</p>
@@ -460,7 +515,6 @@
   <p style="text-align: right; font-size: 14px;">“The Greatest”</p>
   <p style="text-align: right; font-size: 14px;">Cat Power</p>
   <br>	
-
   <!-- I -->
   <section id="sec-1">
     <p style="text-align: center; font-size: 22px;"><strong>I</strong></p>
@@ -474,14 +528,12 @@
     <p>Empieza con los que estaban a punto de nacer.<sup style="font-size: 12px;">1</sup></p>
     <br>
     <p><sup style="font-size: 12px;">1</sup> El narrador, que lleva meses hurgando en los archivos del 85, ha aprendido una cosa: los muertos no se cuentan con estadísticas. Se cuentan con los vivos que quedan. Por eso esta novela no empieza con los cadáveres bajo el Regis. Empieza con las vidas que flotaban en el líquido amniótico esa mañana, escuchando el temblor a través de la pared del vientre materno, registrando en algún lugar profundo de su memoria celular la frecuencia exacta de un mundo que se rompe. Esa frecuencia, décadas después, seguirá sonando en los huesos de los que nacieron del escombro. Y ellos, sin saberlo, pasarán la vida tratando de traducirla. Eso no es una metáfora. Es geología. La memoria del terremoto se incoa en el cuerpo como el mercurio en el pescado: no se ve, pero ahí está. Y los que estábamos por nacer ese día la llevamos dentro. El narrador no está exento. Por eso escribe con las manos temblando. Por eso a veces las mayúsculas se desalinean. Por eso esta nota al pie no es una digresión, sino un temblor, una pausa que dura ciento veinte segundos. El único testimonio fiable de lo que esta novela intenta decir: que el origen no es un lugar sino un temblor. Y que el narrador, aunque parezca invisible, aquí está.</p>
-    <!-- End of text for Section I -->
     <div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #ff3401; font-weight: bold; text-decoration: none;">↑ Volver al inicio</a>
+      <a href="#top" style="color: var(--accent); font-weight: bold; text-decoration: none;">↑ Volver al inicio</a>
     </div>
-  </section> <!-- CLOSE THE SECTION HERE -->
+  </section>
   <br>
   <br>
-
   <section id="sec-2">
     <p style="text-align: center; font-size: 22px;"><strong>II</strong></p>
     <p>En algún lugar de la Colonia Roma —en uno de esos edificios que sobrevivieron, que quedaron agrietados y humillados pero en pie, su fachada marcada con los jeroglíficos del colapso estructural— una mujer llamada Consuelo Domínguez Partida se aferró al marco de una puerta y pensó, con esa claridad prístina que otorga el terror: <em>tengo cuatro meses de embarazo y voy a morir en un marco de puerta.</em></p>
@@ -496,13 +548,11 @@
     <p>Era, por supuesto, una metáfora. Pero en la Ciudad de México, las metáforas tienen la molesta costumbre de ser literalmente ciertas.<sup style="font-size: 12px;">2</sup></p>
     <br>
     <p><sup style="font-size: 12px;">2</sup> El narrador, que ya ha visto a Sweet caminar por los pasillos de la Facultad de Filosofía y Letras con un ejemplar de Benjamin bajo el brazo, sabe que esa memoria sísmica no es una metáfora. Es un dato. Más de quince años después del temblor, cuando Sweet se pare frente al <em>Cuadrado negro</em> de Malévich en una pantalla de aula universitaria, su mano no temblará. Su pulso, sí. Porque el cuerpo no olvida. Porque el líquido amniótico de Consuelo registró la frecuencia de la tierra moviéndose, y esa frecuencia se alojó en algún lugar del sistema nervioso de la niña que aún no había abierto los ojos. Sweet no sabe esto. Cree que eligió estudiar grietas por razones intelectuales. Cree que su tesis sobre el deterioro material de las pinturas es un proyecto académico. El narrador, que ya ha visto los archivos personales de todos los personajes de esta novela, sabe que ninguna elección es accidental. Los cuerpos eligen por nosotros. La ciudad elige por nosotros. Los muertos, también lo hacen. Por eso esta nota al pie no es una nota al pie. Es un primer informe de laboratorio de la memoria. Resultado: positivo. La paciente ha estado marinando en sismología desde antes de nacer. Síntomas: una tendencia irresistible a pararse frente a las superficies y preguntarse qué hay debajo. Tratamiento: ninguna farmacopea ha sido diseñada para curar la conciencia de la falla geológica. Solo queda escribir. O leer. O sentarse en una mesa los sábados y comer mole mientras la conversación vibra en la misma frecuencia que la placa de Cocos. El narrador, que se ha sometido a este tratamiento durante años, puede certificar que no funciona. No cura nada. Pero hace que el temblor sea soportable. Y eso, en esta ciudad, es el único milagro que podemos permitirnos.</p>
-    <!-- End of text for Section II -->
     <div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #ff3401; font-weight: bold; text-decoration: none;">↑ Volver al inicio</a>
+      <a href="#top" style="color: var(--accent); font-weight: bold; text-decoration: none;">↑ Volver al inicio</a>
     </div>
   </section>
   <br>
-
   <section id="sec-3">
     <p style="text-align: center; font-size: 22px;"><strong>III</strong></p>
     <p>Tres cuadras al este y catorce meses después, en una vecindad de la Colonia Doctores —de esos patios interiores rodeados de departamentos angostos donde el sonido viaja con la indiscreción democrática del transporte público— nació un niño llamado Agosto en abril de 1987.</p>
@@ -514,13 +564,11 @@
     <p>Apenas tenía ocho años.<sup style="font-size: 12px;">3</sup></p>
     <br>
     <p><sup style="font-size: 12px;">3</sup> El narrador, que ha pasado agotadoras horas en ese gimnasio, sentado en una banca de madera mientras los guantes golpeaban el costal con la regularidad de un metrónomo defectuoso, puede confirmar una cosa: la gramática no se enseña. Se encarna. El Maestro Cisneros no explicaba la diferencia entre un jab y un cross. La demostraba. Y el cuerpo de Agosto, ese cuerpo pequeño y todavía descoordinado que cargaría con la ausencia de un padre, con la furia de un barrio y con la pregunta de un amigo desaparecido, fue absorbiendo la gramática golpe por golpe. No la gramática del boxeo. Pero sí la gramática de la resistencia. La que no se aprende en los libros. La que se aprende en el patio, en la vecindad, en la calle donde el sonido viaja con la indiscreción democrática de un lugar donde nadie tiene privacidad y, por lo tanto, todos tienen testimonio. Doña Carmen veía todo desde su puesto de periódicos. El Cóndor de Tacubaya veía todo desde su silla de plástico. La vecindad entera era un ojo colectivo, una retina de doce departamentos que registraba cada golpe, cada caída, cada vez que un niño se levantaba después de perder su canica. Esa retina es la que Agosto llevaría consigo a Princeton, a la Secretaría de Relaciones Exteriores, a Damasco. No la memoria muscular de la pelea, sino la memoria celular de ser visto. De que alguien, siempre, estaba mirando. Por eso, cuando años después Kimmy le mostrara su pared con la frase de Don Refugio, una frase que aún no se puede revelar, Agosto entendería. No porque lo hubiera leído, sino porque lo había vivido. Porque en la Doctores, la mirada de los vecinos era la única infraestructura que funcionaba. Y esa infraestructura, aunque ningún censo la registrara, seguía en pie. Como el edificio. Como el patio. Como la prensa de la tortillería que nunca dejaba de latir. El narrador, que ha estado en ese patio, puede oírlo todavía. No es una metáfora. Es un latido. Y los que crecieron escuchándolo, conocen muy bien la textura de esos sonidos.</p>
-    <!-- End of text for Section III -->
     <div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #ff3401; font-weight: bold; text-decoration: none;">↑ Volver al inicio</a>
+      <a href="#top" style="color: var(--accent); font-weight: bold; text-decoration: none;">↑ Volver al inicio</a>
     </div>
   </section>
   <br>
-
   <section id="sec-4">
     <p style="text-align: center; font-size: 22px;"><strong>IV</strong></p>
     <p>El mismo año en que Agosto comenzó a boxear, en una casa en Coyoacán con demasiados libros y pocos estantes, un niño llamado Aldous se puso un par de tenis de básquetbol por primera vez y entendió de inmediato que había nacido en el país equivocado.</p>
@@ -534,13 +582,11 @@
     <p>Siguió jugando de todas formas.<sup style="font-size: 12px;">4</sup></p>
     <br>
     <p><sup style="font-size: 12px;">4</sup> El narrador, que ha visto los archivos de la CONADE y las listas de reclutamiento universitario de los noventa, puede afirmar con certeza que Aldous no estaba solo. Había cientos como él. Cientos de cuerpos altos y rápidos que se movían por las canchas de la Liga Municipal como fantasmas de un sistema que no existía. La diferencia entre Aldous y los otros no era el talento. Era la capacidad de articular la pérdida. De convertir la frustración en lenguaje. Años después, cuando escribiera un libro sobre el tema de la pérdida y el cuerpo, Aldous estaría traduciendo para todos esos cuerpos anónimos lo que ellos sentían pero no podían decir: que el país no solo no los veía, sino que había diseñado su ceguera como una forma de hacer política. No se trataba de negligencia. Sino de simple arquitectura ideológica. El sistema de desarrollo deportivo mexicano no estaba roto porque nunca había sido construido. Y esa ausencia fundacional era la condición de posibilidad de todo lo demás. Aldous lo entendió antes de tener las palabras para decirlo. Lo entendió en la cancha, en el silencio después del partido, cuando los cuarenta espectadores se iban a sus casas y él se quedaba solo bajo el aro doblado, recogiendo las pelotas. Ese silencio no era una expresión de un vacío interno. Era el sonido de un país que no sabía qué hacer con los cuerpos que producía. El narrador, que ha estado en esa cancha cuando ya todos se fueron, puede oírlo todavía. No es un lamento. Es un diagnóstico. Y los diagnósticos, en México, siempre son también sentencias de muerte. O de vida. Depende de quién los lea.</p>
-    <!-- End of text for Section IV -->
     <div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #ff3401; font-weight: bold; text-decoration: none;">↑ Volver al inicio</a>
+      <a href="#top" style="color: var(--accent); font-weight: bold; text-decoration: none;">↑ Volver al inicio</a>
     </div>
   </section>
   <br>
-
   <section id="sec-5">
     <p style="text-align: center; font-size: 22px;"><strong>V</strong></p>
     <p>Y luego estaba Kimmy…</p>
@@ -553,14 +599,12 @@
     <p>Solo sabía que el mundo estaba roto y que no podía dejar de intentar arreglarlo.<sup style="font-size: 12px;">5</sup></p>
     <br>
     <p><sup style="font-size: 12px;">5</sup> El narrador, que ha leído las notas de terapia de Kimmy años después, puede confirmar que las hormigas nunca se fueron del todo. La medicación las redujo de un enjambre a un par de exploradoras solitarias. La terapia las reeducó, les enseñó que no todas las superficies necesitan ser limpiadas, que no todos los objetos requieren una categoría. Pero las hormigas siguen ahí, como un recordatorio de que el orden es un trabajo constante y nunca terminado.</p>
-    <!-- End of text for Section V -->
     <div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #ff3401; font-weight: bold; text-decoration: none;">↑ Volver al inicio</a>
+      <a href="#top" style="color: var(--accent); font-weight: bold; text-decoration: none;">↑ Volver al inicio</a>
     </div>
   </section>
-	<br>
-
-	<section id="sec-6">
+  <br>
+  <section id="sec-6">
     <p style="text-align: center; font-size: 22px;"><strong>VI</strong></p>
     <p>Y está David… que es el más difícil de comenzar a contar, porque David es el que desaparece.</p>
     <p>En cada generación hay personas que parecen existir en estado de partida inminente, cuya presencia en cualquier momento dado está socavada por la sospecha —de ellos y de todos los demás— de que ya están en camino a otro lugar. David Mendoza Arriaga era una de esas personas. Nacido en 1985, criado en la Colonia Narvarte en un departamento que olía de forma permanente a aceite de máquina de coser de su madre y a cigarros Delicados de su padre, David se movió por su infancia como un turista en su propia biografía.</p>
@@ -572,13 +616,11 @@
     <p>También casi lo destruiría, pero eso, también, ocurrirá después.<sup style="font-size: 12px;">6</sup></p>
     <br>
     <p><sup style="font-size: 12px;">6</sup> El narrador, que ha pasado semanas revisando los archivos de la UNAM y las cartas de la Señora Arriaga y los correos electrónicos sin terminar en la carpeta de borradores de David, se permite una confesión: el tomo faltante de la enciclopedia no era un accidente. Era una profecía. El vacío entre la G y la H, entre Francmasonería e Impresionismo, es el mismo vacío que David pasaría su vida tratando de llenar con lenguas, con filosofías, con migraciones y manuscritos y traducciones. No es casualidad que la enciclopedia perdiera ese volumen específico. Podría haber perdido la A. Podría haber perdido la Z. Pero perdió la G-H, el espacio entre dos mundos que no terminan de conectarse, entre el conocimiento secreto (la masonería) y el conocimiento sensible (el impresionismo). David creció en ese vacío. No lo sabía. Pensaba que era solo un libro incompleto. Pero los libros incompletos, en las casas mexicanas, no son defectos. Son herencias. Son el testimonio de que el conocimiento nunca está completo. De que siempre falta un volumen. De que la educación que recibimos, por muy enciclopédica que pretenda ser, tiene una página arrancada, un capítulo omitido, una entrada que alguien decidió no escribir. David dedicó su vida a escribir esa entrada. Tal vez no lo logró. O sí. Quizás nadie puede lograrlo. Pero el intento, ese intento obsesivo y hermoso y finalmente imposible, era la entrada. El narrador, que ha visto la estantería de la Señora Arriaga después de treinta años, puede confirmar que el tomo 7 nunca apareció. No importa. El vacío sigue ahí, entre los tomos 6 y 8, brillando como una pregunta que no necesita respuesta. Porque la respuesta, si existiera, ocuparía el vacío. Y el vacío, en esta novela, es el único espacio habitable. Como la cocina de la madre de David en la Narvarte. Como tantos espacios en esta ciudad donde siempre hay demasiadas personas y aún así el vacío, la ausencia y la soledad anidan en los lugares menos esperados. El vacío no es una ausencia. Es una presencia disfrazada. Y David, que aprendió a leer en ese vacío, fue el primero en reconocerlo. Por eso pudo desaparecer. Porque ya sabía, desde niño, que los lugares más importantes son los que no aparecen en el índice.</p>
-    <!-- End of text for Section VI -->
     <div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #ff3401; font-weight: bold; text-decoration: none;">↑ Volver al inicio</a>
+      <a href="#top" style="color: var(--accent); font-weight: bold; text-decoration: none;">↑ Volver al inicio</a>
     </div>
   </section>
   <br>
-
   <section id="sec-7">
     <p style="text-align: center; font-size: 22px;"><strong>VII</strong></p>
     <p>Cinco niños, entonces, nacidos en el lapso de cuatro años, en la misma ciudad imposible, bajo el mismo cielo marrón, respirando el mismo aire con plomo. Cinco niños que no se conocían —todavía no— pero que ya estaban, del modo en que todos los contemporáneos lo están, compartiendo una frecuencia.</p>
@@ -593,11 +635,10 @@
     <br>
     <p><sup style="font-size: 12px;">7</sup> El narrador, que ha estado escuchando esa membrana durante años, quiere aclarar un malentendido: los muertos no son espectros. No son almas en pena. No son apariciones que asustan a los vivos en las películas de terror mexicanas. Los muertos son más simples y más difíciles: son los que ya no están pero siguen hablando. Su voz no se escucha con los oídos. Se escucha con las costillas. Con ese lugar detrás del esternón donde Kimmy siente las hormigas, donde Agosto siente el peso de la ausencia paterna, donde Sweet siente el temblor, donde Aldous siente la cancha, donde David siente el vacío entre la G y la H. Esa es la frecuencia que usan para comunicarse. Pero no pertenece a los muertos, sino a los vivos que se niegan a olvidar que los muertos todavía comen con ellos. Por eso el Día de Muertos no es un día. Es un estado de agregación. Es la constatación de que la materia no desaparece. Se transforma. Se sienta en la mesa. Se come un pan de muerto. Se toma un mezcal. Se escucha. Y esta novela, lo entenderá el lector, está llena de muertos que nunca mueren del todo. El padre de David, que fuma Delicados en la memoria. El Cóndor de Tacubaya, que predice la lluvia con las rodillas desde el más allá. Don Refugio, cuya frase sigue pegada en la pared de Kimmy. El temblor de 1985, que sigue temblando en el líquido amniótico de Sweet. No son personajes. Son condiciones de lo que es posible. Son las fallas geológicas sobre las que se construyó esta historia. Y las fallas, aunque no las veas, siguen moviéndose. El narrador, que ha sentido ese movimiento mientras escribía, puede confirmar que no es un espacio cómodo. Pero es real. Y lo real, en una época de ficciones, es el único material que vale la pena narrar. Por eso esta nota al pie no es una nota al pie. Es un aviso: los muertos están a punto de hablar. Si prestas atención, oirás que su voz no es triste. Es insistente. Es la voz de los que se fueron sin permiso y siguen exigiendo aparecer en las historias que contamos. No por ellos sino por nosotros. Porque si no aparecen en nuestras historias, no aparecerán en las de nadie más. Y la historia, ese edificio del que tanto hablan los académicos, no es más que el registro de quienes se negaron a callar. Nosotros no callamos. Ni los muertos ni los vivos. Por eso esta novela, a pesar de todo, no es una elegía. Es una conversación. Y las conversaciones, como los sábados que vendrán en la Narvarte, no terminan. Solo hacen una pausa para que alguien sirva más mole, mientras alguien se prepara para comenzar a contar la historia de su vida y de sus ausencias.</p>
     <div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #ff3401; font-weight: bold; text-decoration: none;">↑ Volver al inicio</a>
+      <a href="#top" style="color: var(--accent); font-weight: bold; text-decoration: none;">↑ Volver al inicio</a>
     </div>
   </section>
   <br>
-
   <section id="sec-8">
     <p style="text-align: center; font-size: 22px;"><strong>VIII</strong></p>
     <p><strong>Ciudad de México, 2 de julio del 2000.</strong></p>
@@ -615,11 +656,10 @@
     <br>
     <p><sup style="font-size: 12px;">8</sup> Y aquí el narrador, que ha revisado los índices de popularidad de Fox y las actas de la transición, quiere hacer una pausa para presentar un dato que ninguna historiografía recoge: Consuelo no lloraba por el triunfo de Fox. Lloraba por el tiempo que había perdido esperando. Por las marchas que había caminado en 1988, cuando le robaron la elección a Cárdenas. Por las amigas que había visto desgastarse en la lucha, algunas hasta la muerte, otras hasta la indiferencia. Por los setenta y un años de mentiras y la certeza de que las mentiras no desaparecerían con un cambio de partido. Eso es el duelo de recibir lo que pediste: descubrir que la victoria no borra el daño. Lo revela. Sweet no lo entendió esa noche. Hasta años después, en Moscú, pero aún hace falta tiempo para llegar a ese lugar. Pero Sweet comprendió ese día que la democracia no es un destino. Es una práctica. Y las prácticas, como los duetos, requieren ensayo. Requieren equivocarse. Requieren volver a empezar. Y México llevaba setenta y un años desafinando. No iba a aprender a tocar la sinfonía en una noche. Consuelo lo sabía. Por eso lloraba. No por lo que perdía, sino por lo que le quedaba por hacer. Sweet, que era su hija, heredó esa conciencia. No la del llanto. Pero sí la del trabajo. La de saber que el cambio no aparece en las pantallas. Se revela a través de las grietas. También en las mesas, mientras se comparte la comida y se construye a través de las palabras la materia prima de las metamorfosis ideológicas. El narrador, que ha visto a Sweet en Moscú y en la Roma y también en la Narvarte, puede certificar que nunca dejó de preguntarse qué vendría después. No porque fuera ingenua. Sino porque era hija de Consuelo. Y las hijas de las que lloraron en el 2000 saben que la historia no termina. Solo cambia de canal. Y nosotros, los que seguimos viendo, tenemos la obligación de contar lo que vemos. Aunque nadie nos dé el control remoto ni nos pida elegir que aparecerá en las pantallas.</p>
     <div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #ff3401; font-weight: bold; text-decoration: none;">↑ Volver al inicio</a>
+      <a href="#top" style="color: var(--accent); font-weight: bold; text-decoration: none;">↑ Volver al inicio</a>
     </div>
   </section>
   <br>
-
   <section id="sec-9">
     <p style="text-align: center; font-size: 22px;"><strong>IX</strong></p>
     <p>Al otro lado de la ciudad, en la Colonia Doctores, Agosto no vio los resultados de la elección porque estaba en el gimnasio.</p>
@@ -645,11 +685,10 @@
     <br>
     <p><sup style="font-size: 12px;">9</sup> El narrador, que ha entrenado en ese gimnasio —no con su propio cuerpo, pero sí a través de las historias que Agosto le contó muchos años después— puede identificar el momento exacto en que la insoportabilidad de Agosto dejó de ser un defecto y se convirtió en un método. Fue cuando entendió que la pausa en el ring, esa pausa que el Maestro Cisneros le criticaba, no era un error táctico. Era una forma de resistencia. Mientras el oponente se lanzaba al ataque, Agosto observaba. No con los ojos, sino con la totalidad de su ser suspendido. Registraba la respiración del otro, el desplazamiento del peso, la microcontracción del hombro que precede al golpe. Y esa pausa, ese instante de inmovilidad analítica, era lo que le permitía anticipar. No reaccionar. Pero sí anticipar. La diferencia entre un boxeador reactivo y uno anticipatorio es la misma que entre un político que apaga incendios y uno que los previene. Agosto, sin saberlo, estaba entrenando la musculatura de la diplomacia. No la de la negociación. La de la observación. La de sentarse en una mesa, escuchar, y no responder hasta que el silencio se haya vuelto insoportable para el otro. Ese es el jab más efectivo en la política internacional: la pausa. El enemigo se desespera. Dice más de lo que debería. Se compromete. Y entonces, cuando ya no puede más, tú hablas. Agosto aprendió esto en el ring, a los trece años, mucho antes de que la palabra “diplomacia” apareciera en su vocabulario. Por eso, cuando el bigotón con jersey del Cruz Azul le gritó que México era libre, Agosto no celebró. No porque no creyera en la libertad. Sino porque sabía que la libertad, como el boxeo, no se decreta. Se entrena. Se practica. Se gasta en cada round hasta que el cuerpo ya no puede más. El narrador, que ha visto a Agosto en lugares muy alejados del lugar donde nació, puede confirmar que nunca perdió la costumbre de la pausa. Su insoportabilidad, con los años, se volvió legendaria. Sus colegas la llamaban arrogancia. Sus amigos la llamaban disciplina. Él no la llamaba de ninguna manera. Simplemente callaba. Y mientras callaba, el mundo se movía. Y él, como a los trece años en la Doctores, seguía caminando. Sin voltearse. Porque ya sabía que la pelea no termina cuando suena la campana. Termina hasta que el otro se rinde. Y el PRI no se rindió esa noche. Solo cambió de uniforme. Agosto lo sabía. Por eso respondió “ya veremos”. Su afirmación no era cinismo. Era geología. La misma que le enseñó la vecindad: que los cambios de fachada no significan cambio de cimientos. Y los cimientos, en México, llevan temblando desde antes de que todos estos personajes y el narrador mismo nacieran.</p>
     <div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #ff3401; font-weight: bold; text-decoration: none;">↑ Volver al inicio</a>
+      <a href="#top" style="color: var(--accent); font-weight: bold; text-decoration: none;">↑ Volver al inicio</a>
     </div>
   </section>
   <br>
-
   <section id="sec-10">
     <p style="text-align: center; font-size: 22px;"><strong>X</strong></p>
     <p>Este capítulo, si fuera una pintura —y Sweet habría insistido en esta analogía— sería un mural de Diego Rivera: una de esas composiciones enormes y bullentes donde cada figura es a la vez un individuo y un símbolo, donde el vendedor de tamales en la esquina inferior izquierda es también una persona y una representación de la tradición agrícola precolombina, donde cada centímetro cuadrado de superficie carga con el peso de un argumento sobre la historia.</p>
@@ -666,14 +705,11 @@
     <br>
     <p><sup style="font-size: 12px;">10</sup> Y aquí el narrador —que debería estar concluyendo el capítulo pero no puede porque el capítulo, como la ciudad misma, se resiste a cerrarse— ofrece una última imagen, robada de algún lugar entre el sueño y la vigilia: imagina al lector dentro de este mural, caminando entre los personajes. No como un espectador, sino como otro personaje. Un personaje sin nombre, sin historia, que lleva en la mano un teléfono cuya pantalla muestra exactamente esta página. Y mientras camina, las figuras del mural voltean a mirarlo. Sweet cierra su libro. Agosto baja los guantes. Aldous deja el balón en el suelo. Kimmy deja de contar. David, por una vez, levanta la vista del libro. Y todos ellos, al unísono, preguntan: <em>¿Y vas a quedarte ahí viendo, o vas a hacer algo?</em> El lector, entonces, tiene que decidir. Porque esa es la última ironía, la que ningún posmodernismo puede disolver: los muertos, al final, siempre dependen de los vivos. Y los vivos, al final, siempre tienen que elegir entre leer la historia o escribirla.</p>
     <br>
-
     <div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #ff3401; font-weight: bold; text-decoration: none;">↑ Volver al inicio</a>
+      <a href="#top" style="color: var(--accent); font-weight: bold; text-decoration: none;">↑ Volver al inicio</a>
     </div>
   </section>
-
-	 <br><br>
-
+  <br><br>
   <p id="parte-2" style="text-align: center; font-size: 24px;"><strong>SEGUNDA PARTE</strong></p>
   <br>
   <p style="text-align: right; font-size: 14px;"><em>Haremos historia</em></p>
@@ -683,66 +719,57 @@
   <p style="text-align: right; font-size: 14px;"><em>I think you’re crazy, maybe</em></p>
   <p style="text-align: right; font-size: 14px;">“Motion Picture Soundtrack”</p>
   <p style="text-align: right; font-size: 14px;">Radiohead</p>
-
-<br>
-
-	 <section id="sec-11">
+  <br>
+  <section id="sec-11">
     <p style="text-align: center; font-size: 22px;"><strong>I</strong></p>
-<p><strong>Ciudad Universitaria, UNAM, Ciudad de México, agosto de 2005.</strong></p>
-<br>
-	<p>El campus de la Universidad Nacional Autónoma de México, la UNAM, no es el campus de una universidad en el sentido ontológico de lo que una universidad hace por la gente joven que la habita. Es una obra de teatro sin un director y en el que los actores son, más bien, los espectadores; el escenario, abstracto y cambiante, está poblado de ideas grandilocuentes cuyo propósito es llegar un día al centro de la tierra.</p>
-<p>Construida a principios de los años cincuenta sobre un campo de roca volcánica llamado el Pedregal —una vasta extensión de lava enfriada al sur de la Ciudad de México donde nada crecía y nada se suponía que se construyera—, Ciudad Universitaria es la manifestación física de una cierta convicción mexicana posrevolucionaria: que la educación podía ser monumental, que el conocimiento merecía arquitectura, que un país de campesinos, obreros y pueblos originarios podía, por la pura fuerza de la voluntad institucional, construirse una mente y un modo de pensar infinitos.</p>
-<p>El campus es enorme. Más de setecientas hectáreas de concreto brutalista, jardines volcánicos y murales —siempre murales, siempre la insistencia de que el arte y el conocimiento no son categorías separadas sino un mismo impulso expresado en distintos registros. La Biblioteca Central, diseñada por Juan O’Gorman, es una torre rectangular cuyas cuatro fachadas están cubiertas por completo de mosaico: millones de piedras de colores que representan la cosmología prehispánica, la historia colonial, la estructura molecular del átomo, el universo copernicano. Es un edificio que contiene libros y es, a la vez, un libro: un texto escrito en piedra que pontifica, en cada superficie, que la identidad mexicana es una síntesis de lo antiguo y lo moderno, lo indígena y lo científico, lo mítico y lo material.</p>
-<p>Es, en otras palabras, exactamente el tipo de lugar donde un joven de la Colonia Doctores que ha pasado su adolescencia siendo llamado El Filósofo por un entrenador de boxeo sentiría, por primera vez en su vida, que su forma particular de inquietud tenía un hogar.</p>
-<p>Agosto llegó a la UNAM en agosto de 2005, a los dieciocho años, para estudiar ciencias políticas. Llegó un martes, en metro, cargando una mochila con dos mudas de ropa, un ejemplar de <em>Las venas abiertas de América Latina</em> de Eduardo Galeano que el Maestro Cisneros le había regalado como premio de graduación (una elección incongruente para un entrenador de boxeo, hasta que entendías que el Maestro Cisneros era él mismo un hombre incongruente), y un cuaderno espiral en cuya primera página había escrito, con las mayúsculas subrayadas de alguien que trata la escritura como una forma de declaración:</p>
-<p><strong>AQUÍ ES DONDE LA REALIDAD CAMBIA.</strong></p>
-<p>No especificó qué era “la realidad”. No hacía falta. Tenía dieciocho años, y a los dieciocho, el antecedente de todo pronombre es el yo.<sup style="font-size: 12px;">11</sup></p>
- <br>
-    <p><sup style="font-size: 12px;">11</sup> Y aquí el narrador, que ha caminado por el Pedregal en las tardes de lluvia y ha visto cómo el agua se filtra entre las grietas de la lava, puede afirmar que la UNAM no es una universidad: es un organismo geológico. Sus edificios no fueron construidos sobre el Pedregal. Crecieron de él, como los matorrales y las serpientes de cascabel y las leyendas sobre fantasmas que habitan los túneles de la Biblioteca Central. Agosto lo sintió al primer paso. No como el asombro del provinciano que llega a la ciudad grande. Sintió algo más viejo. Algo que ya conocía. La Doctores también era un pedregal, solo que con menos murales y más balazos. La diferencia no estaba en el material. Estaba en la pretensión. La Doctores no pretendía ser nada más que lo que era: un campo de lava urbanizado a través de los golpes y de la mala suerte. La UNAM, en cambio, pretendía ser la consciencia de la nación. Y la consciencia de la nación, Agosto lo descubriría pronto, no es una facultad. Es un concurso de resistencia. Y quienes ganan son los que aguantan más años en las aulas, quienes toleran más horas de seminario con el catedrático que dicta los mismos cursos desde los ochenta, quienes no se desmoronan cuando la biblioteca les exige leer cuatrocientos libros y la vida les exige pagar el recibo de la luz. No ganan un premio, sino una certificación. Un papel que dice: este cuerpo sobrevivió a la institución que prometía salvarlo. Agosto no vino a la UNAM a salvarse. Vino a buscar herramientas. A seguir aprendiendo métodos de lectura. Porque las herramientas por sí mismas no salvan a nadie. Porque se usan, se gastan y se rompen. Y después, con las herramientas rotas, construyes lo que sigue en la historia de tu vida. El narrador, que tiene una de esas herramientas en la mano mientras escribe —un bolígrafo cuya tinta ya no corre igual que al principio— puede certificar que no importa. Lo que importa es lo que escribiste con ella antes de que se gastara. Agosto, en esa libreta espiral, todavía no había escrito nada. Pero iba a escribir. Y lo que escribiera, aunque pareciera una declaración adolescente sobre el cambio de la realidad, era la primera línea de un mapa que todavía no sabía que estaba dibujando. Se trataba del mapa de la resistencia. Una forma de gramática. Del lugar donde el cuerpo y la política al fin se encuentran. Y eso no se enseña en ninguna facultad. Se aprende en los pasillos, cuando dejas de ser espectador y te conviertes en el escenario.
-
- <br>
-
+    <p><strong>Ciudad Universitaria, UNAM, Ciudad de México, agosto de 2005.</strong></p>
+    <br>
+    <p>El campus de la Universidad Nacional Autónoma de México, la UNAM, no es el campus de una universidad en el sentido ontológico de lo que una universidad hace por la gente joven que la habita. Es una obra de teatro sin un director y en el que los actores son, más bien, los espectadores; el escenario, abstracto y cambiante, está poblado de ideas grandilocuentes cuyo propósito es llegar un día al centro de la tierra.</p>
+    <p>Construida a principios de los años cincuenta sobre un campo de roca volcánica llamado el Pedregal —una vasta extensión de lava enfriada al sur de la Ciudad de México donde nada crecía y nada se suponía que se construyera—, Ciudad Universitaria es la manifestación física de una cierta convicción mexicana posrevolucionaria: que la educación podía ser monumental, que el conocimiento merecía arquitectura, que un país de campesinos, obreros y pueblos originarios podía, por la pura fuerza de la voluntad institucional, construirse una mente y un modo de pensar infinitos.</p>
+    <p>El campus es enorme. Más de setecientas hectáreas de concreto brutalista, jardines volcánicos y murales —siempre murales, siempre la insistencia de que el arte y el conocimiento no son categorías separadas sino un mismo impulso expresado en distintos registros. La Biblioteca Central, diseñada por Juan O’Gorman, es una torre rectangular cuyas cuatro fachadas están cubiertas por completo de mosaico: millones de piedras de colores que representan la cosmología prehispánica, la historia colonial, la estructura molecular del átomo, el universo copernicano. Es un edificio que contiene libros y es, a la vez, un libro: un texto escrito en piedra que pontifica, en cada superficie, que la identidad mexicana es una síntesis de lo antiguo y lo moderno, lo indígena y lo científico, lo mítico y lo material.</p>
+    <p>Es, en otras palabras, exactamente el tipo de lugar donde un joven de la Colonia Doctores que ha pasado su adolescencia siendo llamado El Filósofo por un entrenador de boxeo sentiría, por primera vez en su vida, que su forma particular de inquietud tenía un hogar.</p>
+    <p>Agosto llegó a la UNAM en agosto de 2005, a los dieciocho años, para estudiar ciencias políticas. Llegó un martes, en metro, cargando una mochila con dos mudas de ropa, un ejemplar de <em>Las venas abiertas de América Latina</em> de Eduardo Galeano que el Maestro Cisneros le había regalado como premio de graduación (una elección incongruente para un entrenador de boxeo, hasta que entendías que el Maestro Cisneros era él mismo un hombre incongruente), y un cuaderno espiral en cuya primera página había escrito, con las mayúsculas subrayadas de alguien que trata la escritura como una forma de declaración:</p>
+    <p><strong>AQUÍ ES DONDE LA REALIDAD CAMBIA.</strong></p>
+    <p>No especificó qué era “la realidad”. No hacía falta. Tenía dieciocho años, y a los dieciocho, el antecedente de todo pronombre es el yo.<sup style="font-size: 12px;">11</sup></p>
+    <br>
+    <p><sup style="font-size: 12px;">11</sup> Y aquí el narrador, que ha caminado por el Pedregal en las tardes de lluvia y ha visto cómo el agua se filtra entre las grietas de la lava, puede afirmar que la UNAM no es una universidad: es un organismo geológico. Sus edificios no fueron construidos sobre el Pedregal. Crecieron de él, como los matorrales y las serpientes de cascabel y las leyendas sobre fantasmas que habitan los túneles de la Biblioteca Central. Agosto lo sintió al primer paso. No como el asombro del provinciano que llega a la ciudad grande. Sintió algo más viejo. Algo que ya conocía. La Doctores también era un pedregal, solo que con menos murales y más balazos. La diferencia no estaba en el material. Estaba en la pretensión. La Doctores no pretendía ser nada más que lo que era: un campo de lava urbanizado a través de los golpes y de la mala suerte. La UNAM, en cambio, pretendía ser la consciencia de la nación. Y la consciencia de la nación, Agosto lo descubriría pronto, no es una facultad. Es un concurso de resistencia. Y quienes ganan son los que aguantan más años en las aulas, quienes toleran más horas de seminario con el catedrático que dicta los mismos cursos desde los ochenta, quienes no se desmoronan cuando la biblioteca les exige leer cuatrocientos libros y la vida les exige pagar el recibo de la luz. No ganan un premio, sino una certificación. Un papel que dice: este cuerpo sobrevivió a la institución que prometía salvarlo. Agosto no vino a la UNAM a salvarse. Vino a buscar herramientas. A seguir aprendiendo métodos de lectura. Porque las herramientas por sí mismas no salvan a nadie. Porque se usan, se gastan y se rompen. Y después, con las herramientas rotas, construyes lo que sigue en la historia de tu vida. El narrador, que tiene una de esas herramientas en la mano mientras escribe —un bolígrafo cuya tinta ya no corre igual que al principio— puede certificar que no importa. Lo que importa es lo que escribiste con ella antes de que se gastara. Agosto, en esa libreta espiral, todavía no había escrito nada. Pero iba a escribir. Y lo que escribiera, aunque pareciera una declaración adolescente sobre el cambio de la realidad, era la primera línea de un mapa que todavía no sabía que estaba dibujando. Se trataba del mapa de la resistencia. Una forma de gramática. Del lugar donde el cuerpo y la política al fin se encuentran. Y eso no se enseña en ninguna facultad. Se aprende en los pasillos, cuando dejas de ser espectador y te conviertes en el escenario.</p>
+    <br>
     <div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #ff3401; font-weight: bold; text-decoration: none;">↑ Volver al inicio</a>
+      <a href="#top" style="color: var(--accent); font-weight: bold; text-decoration: none;">↑ Volver al inicio</a>
     </div>
   </section>
-
-<section id="sec-12">
+  <section id="sec-12">
     <p style="text-align: center; font-size: 22px;"><strong>II</strong></p>
-<p>Había dejado de boxear. O mejor dicho: el boxeo lo había dejado a él. El techo que el Maestro Cisneros siempre había intuido —esa demora fraccional entre el pensamiento y la acción, la maldición de un peleador que no podía dejar de analizar— se había materializado en un torneo en Puebla seis meses atrás, cuando Agosto, peleando por un lugar en el campeonato nacional juvenil, fue noqueado en el segundo round por un muchacho de Sinaloa cuyo único talento discernible era un derechazo que llegaba sin preámbulo intelectual.</p>
-<p>El nocaut en sí no fue traumático. A Agosto lo habían golpeado antes —fuerte, a menudo, por hombres mayores y más grandes que él— y la extinción temporal de la conciencia no le resultaba aterradora sino clarificadora: un silencio breve y percusivo en el que la mente narradora por fin callaba. Lo traumático fue lo que vino después. Tirado en la lona, mirando el techo del gimnasio en Puebla —manchado de agua, iluminado con plafones fluorescentes, indiferente— había entendido, con una certeza que se sentía menos como un descubrimiento que como un diagnóstico, que nunca sería campeón. Que su cuerpo, por bien entrenado que estuviera, por disciplinado, por dispuesto, siempre estaría subordinado a su mente, y que su mente, en el ring, no era un activo sino un impedimento.</p>
-<p>Se lo dijo al Maestro Cisneros la semana siguiente.</p>
-<p>El viejo entrenador escuchó, sentado en su oficina detrás del gimnasio —un clóset, en realidad, con un escritorio, una fotografía de Julio César Chávez y un calendario de 1998 que nunca había reemplazado porque le gustaba la imagen (una cascada en Chiapas, de un verde improbable). Escuchó con la quietud particular de un hombre que ha sabido algo durante años y ha estado esperando que alguien más lo supiera también.</p>
-<br>
-<p>—¿Entonces? —dijo el Maestro Cisneros cuando Agosto terminó.</p>
-<p>—Entonces…</p>
-<p>—¿Qué vas a hacer?</p>
-<p>—Voy a estudiar.</p>
-<p>—¿Estudiar qué?</p>
-<p>—Todavía no sé. Todo lo que pueda.</p>
-<br>
-<p>El Maestro Cisneros abrió un cajón, sacó el libro de Galeano y lo deslizó sobre el escritorio.</p>
-<br>
-<p>—Empieza con esto —dijo—. Te va a dar coraje. El coraje es útil, si sabes hacia dónde apuntarlo.</p>
-<br>
-<p>Agosto tomó el libro. Lo leyó en dos días. Le dio coraje. Pero el coraje no era un instrumento romo —era arquitectónico, estructural, un coraje que no exigía destrucción sino entendimiento. Quería saber por qué. Por qué la Colonia Doctores se veía como se veía. Por qué su madre trabajaba dos empleos y aún así no podía arreglar la gotera del baño. Por qué México tenía petróleo, plata, maíz y treinta siglos de civilización y aún así, de algún modo, no podía construir un país donde un muchacho de una vecindad pudiera ser boxeador profesional sin tener que ser un genio o un santo.</p>
-<p>Hizo el examen de admisión a la UNAM. La colegiatura era prácticamente gratuita: unos centavos por semestre, un legado de los orígenes revolucionarios de la universidad y de la huelga estudiantil de 1999 que había defendido este principio contra el embate neoliberal. Pasó el examen de admisión. Había elegido ciencias políticas porque le pareció la disciplina con más probabilidades de responder la pregunta que el libro de Galeano le había sembrado: <em>¿Quién decidió que las cosas fueran así y cómo hacemos para que decidan diferente?</em></p>
-<p>Y así llegó en agosto de 2005. El campus se extendía ante él como un país dentro de otro país —autónomo, autogobernado, sin rendir cuentas a nadie, una república de ideas construida sobre roca volcánica.</p>
-<p>No tenía la menor idea de lo que estaba haciendo.</p>
-<p>Ese, resultó, era el requisito previo.<sup style="font-size: 12px;">12</sup></p>
-	<br>
-<p><sup style="font-size: 12px;">12</sup> Y aquí el narrador quiere hacer una pausa, de la misma manera que un leitmotiv se emplea en la construcción de un edificio para sopesar las posibilidades que se pueden erigir sobre los cimientos. Porque el narrador ha entrevistado a varios boxeadores retirados y puede ofrecer una observación que ninguna ciencia del deporte registra: la mayoría de los que dejan el boxeo no recuerdan el golpe que los noqueó. Recuerdan el techo del gimnasio, manchado de humedad, con las lámparas fluorescentes parpadeando; recuerdan la lona con esa mancha de café que alguien derramó hace años y nadie limpió. Porque el techo y la lona es lo que ves cuando tu cuerpo ya no puede levantarse y tu mente, por primera vez, está en silencio. No hay narración en el suelo. Solo hay conciencia pura, suspendida, esperando a que la campana marque el final del round o el final de todo. Agosto tuvo suerte: la campana sonó. Pudo levantarse. Pudo caminar fuera del ring. Pudo sentarse en la oficina del Maestro Cisneros, en ese armario con el calendario de 1998, y escuchar la sentencia: “Vas a estudiar”. No fue una sugerencia. Fue un diagnóstico. El boxeo le había enseñado a pelear. Pero pelear no era suficiente. Tenía que aprender a comprender por qué peleaba. Eso no se enseña en el gimnasio. Se enseña en los libros, en los seminarios, en las aulas donde los profesores no te dan golpes pero te desarman con preguntas. El Maestro Cisneros lo sabía. Por eso le dio el libro de Galeano. No para que se indignara, sino para que la indignación tuviera un mapa. Un lenguaje. Una gramática. Y el narrador, que ha hojeado ese ejemplar de Las venas abiertas… años después, puede ver las anotaciones de Agosto en los márgenes y el mismo texto: subrayados, signos de exclamación, una anotación en la página 134 que apenas dice “esto”. No especifica qué cosa. No hace falta. El lector de esa anotación, que es el mismo narrador, sabe que “esto” se refiere al momento en que Galeano describe la extracción de la plata potosina y el lector original, un boxeador de dieciocho años sentado en una vecindad de la Doctores, entendió que su cuerpo no era solo suyo, sino que era parte de una historia. Una historia de cuerpos explotados, de riquezas saqueadas, de promesas incumplidas. Esa historia no se arregla con un gancho de izquierda. Se arregla con otras herramientas y Agosto fue a buscarlas. La UNAM se las dio. No todas. Pero sí las suficientes para comenzar a comprender. Y el narrador, que ha visto a Agosto años después en otros lugares donde nadie esperaba encontrarlo, puede confirmar que todavía no sabe qué está haciendo con esas herramientas. Pero eso ya no le asusta. La incertidumbre, como la pausa en el ring, como la pausa durante la escritura, es una forma de prestar atención a la realidad. Y la atención, en un país de más de cien millones de habitantes y más de mil años de historia, es la única militancia que no se puede negociar ni abandonar.</p>
- <br>
-
+    <p>Había dejado de boxear. O mejor dicho: el boxeo lo había dejado a él. El techo que el Maestro Cisneros siempre había intuido —esa demora fraccional entre el pensamiento y la acción, la maldición de un peleador que no podía dejar de analizar— se había materializado en un torneo en Puebla seis meses atrás, cuando Agosto, peleando por un lugar en el campeonato nacional juvenil, fue noqueado en el segundo round por un muchacho de Sinaloa cuyo único talento discernible era un derechazo que llegaba sin preámbulo intelectual.</p>
+    <p>El nocaut en sí no fue traumático. A Agosto lo habían golpeado antes —fuerte, a menudo, por hombres mayores y más grandes que él— y la extinción temporal de la conciencia no le resultaba aterradora sino clarificadora: un silencio breve y percusivo en el que la mente narradora por fin callaba. Lo traumático fue lo que vino después. Tirado en la lona, mirando el techo del gimnasio en Puebla —manchado de agua, iluminado con plafones fluorescentes, indiferente— había entendido, con una certeza que se sentía menos como un descubrimiento que como un diagnóstico, que nunca sería campeón. Que su cuerpo, por bien entrenado que estuviera, por disciplinado, por dispuesto, siempre estaría subordinado a su mente, y que su mente, en el ring, no era un activo sino un impedimento.</p>
+    <p>Se lo dijo al Maestro Cisneros la semana siguiente.</p>
+    <p>El viejo entrenador escuchó, sentado en su oficina detrás del gimnasio —un clóset, en realidad, con un escritorio, una fotografía de Julio César Chávez y un calendario de 1998 que nunca había reemplazado porque le gustaba la imagen (una cascada en Chiapas, de un verde improbable). Escuchó con la quietud particular de un hombre que ha sabido algo durante años y ha estado esperando que alguien más lo supiera también.</p>
+    <br>
+    <p>—¿Entonces? —dijo el Maestro Cisneros cuando Agosto terminó.</p>
+    <p>—Entonces…</p>
+    <p>—¿Qué vas a hacer?</p>
+    <p>—Voy a estudiar.</p>
+    <p>—¿Estudiar qué?</p>
+    <p>—Todavía no sé. Todo lo que pueda.</p>
+    <br>
+    <p>El Maestro Cisneros abrió un cajón, sacó el libro de Galeano y lo deslizó sobre el escritorio.</p>
+    <br>
+    <p>—Empieza con esto —dijo—. Te va a dar coraje. El coraje es útil, si sabes hacia dónde apuntarlo.</p>
+    <br>
+    <p>Agosto tomó el libro. Lo leyó en dos días. Le dio coraje. Pero el coraje no era un instrumento romo —era arquitectónico, estructural, un coraje que no exigía destrucción sino entendimiento. Quería saber por qué. Por qué la Colonia Doctores se veía como se veía. Por qué su madre trabajaba dos empleos y aún así no podía arreglar la gotera del baño. Por qué México tenía petróleo, plata, maíz y treinta siglos de civilización y aún así, de algún modo, no podía construir un país donde un muchacho de una vecindad pudiera ser boxeador profesional sin tener que ser un genio o un santo.</p>
+    <p>Hizo el examen de admisión a la UNAM. La colegiatura era prácticamente gratuita: unos centavos por semestre, un legado de los orígenes revolucionarios de la universidad y de la huelga estudiantil de 1999 que había defendido este principio contra el embate neoliberal. Pasó el examen de admisión. Había elegido ciencias políticas porque le pareció la disciplina con más probabilidades de responder la pregunta que el libro de Galeano le había sembrado: <em>¿Quién decidió que las cosas fueran así y cómo hacemos para que decidan diferente?</em></p>
+    <p>Y así llegó en agosto de 2005. El campus se extendía ante él como un país dentro de otro país —autónomo, autogobernado, sin rendir cuentas a nadie, una república de ideas construida sobre roca volcánica.</p>
+    <p>No tenía la menor idea de lo que estaba haciendo.</p>
+    <p>Ese, resultó, era el requisito previo.<sup style="font-size: 12px;">12</sup></p>
+    <br>
+    <p><sup style="font-size: 12px;">12</sup> Y aquí el narrador quiere hacer una pausa, de la misma manera que un leitmotiv se emplea en la construcción de un edificio para sopesar las posibilidades que se pueden erigir sobre los cimientos. Porque el narrador ha entrevistado a varios boxeadores retirados y puede ofrecer una observación que ninguna ciencia del deporte registra: la mayoría de los que dejan el boxeo no recuerdan el golpe que los noqueó. Recuerdan el techo del gimnasio, manchado de humedad, con las lámparas fluorescentes parpadeando; recuerdan la lona con esa mancha de café que alguien derramó hace años y nadie limpió. Porque el techo y la lona es lo que ves cuando tu cuerpo ya no puede levantarse y tu mente, por primera vez, está en silencio. No hay narración en el suelo. Solo hay conciencia pura, suspendida, esperando a que la campana marque el final del round o el final de todo. Agosto tuvo suerte: la campana sonó. Pudo levantarse. Pudo caminar fuera del ring. Pudo sentarse en la oficina del Maestro Cisneros, en ese armario con el calendario de 1998, y escuchar la sentencia: “Vas a estudiar”. No fue una sugerencia. Fue un diagnóstico. El boxeo le había enseñado a pelear. Pero pelear no era suficiente. Tenía que aprender a comprender por qué peleaba. Eso no se enseña en el gimnasio. Se enseña en los libros, en los seminarios, en las aulas donde los profesores no te dan golpes pero te desarman con preguntas. El Maestro Cisneros lo sabía. Por eso le dio el libro de Galeano. No para que se indignara, sino para que la indignación tuviera un mapa. Un lenguaje. Una gramática. Y el narrador, que ha hojeado ese ejemplar de Las venas abiertas… años después, puede ver las anotaciones de Agosto en los márgenes y el mismo texto: subrayados, signos de exclamación, una anotación en la página 134 que apenas dice “esto”. No especifica qué cosa. No hace falta. El lector de esa anotación, que es el mismo narrador, sabe que “esto” se refiere al momento en que Galeano describe la extracción de la plata potosina y el lector original, un boxeador de dieciocho años sentado en una vecindad de la Doctores, entendió que su cuerpo no era solo suyo, sino que era parte de una historia. Una historia de cuerpos explotados, de riquezas saqueadas, de promesas incumplidas. Esa historia no se arregla con un gancho de izquierda. Se arregla con otras herramientas y Agosto fue a buscarlas. La UNAM se las dio. No todas. Pero sí las suficientes para comenzar a comprender. Y el narrador, que ha visto a Agosto años después en otros lugares donde nadie esperaba encontrarlo, puede confirmar que todavía no sabe qué está haciendo con esas herramientas. Pero eso ya no le asusta. La incertidumbre, como la pausa en el ring, como la pausa durante la escritura, es una forma de prestar atención a la realidad. Y la atención, en un país de más de cien millones de habitantes y más de mil años de historia, es la única militancia que no se puede negociar ni abandonar.</p>
+    <br>
     <div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #ff3401; font-weight: bold; text-decoration: none;">Continuará... ↑ Volver al inicio</a>
+      <a href="#top" style="color: var(--accent); font-weight: bold; text-decoration: none;">Continuará... ↑ Volver al inicio</a>
     </div>
   </section>
-
-
 	
-	
- <hr style="border: none; border-top: 2px solid #000; margin-bottom: 2em;">
+  <hr style="border: none; border-top: 2px solid var(--border); margin-bottom: 2em;">
   <footer>
     <p>Disfruta la lectura</p>
     <p>Todos los derechos reservados: &copy;crank.mx &copy;flc</p>
@@ -753,30 +780,30 @@
   <details class="floating-toc">
     <summary aria-label="Índice flotante">☰</summary>
     <div class="menu-content">
-    <a href="#parte-1">Primera Parte</a> | 
-    <a href="#sec-1">I</a> | 
-    <a href="#sec-2">II</a> | 
-    <a href="#sec-3">III</a> | 
-    <a href="#sec-4">IV</a> | 
-    <a href="#sec-5">V</a> | 
-    <a href="#sec-6">VI</a> | 
-    <a href="#sec-7">VII</a> |
-    <a href="#sec-8">VIII</a> |
-    <a href="#sec-9">IX</a> |
-    <a href="#sec-10">X</a> |
-	  <br>
-	<a href="#parte-2">Segunda Parte</a> |
-	<a href="#sec-11">I</a> | 
-    <a href="#sec-12">II</a> | 
-    <a href="#sec-13">III</a> | 
-    <a href="#sec-14">IV</a> | 
-    <a href="#sec-15">V</a> | 
-    <a href="#sec-16">VI</a> | 
-    <a href="#sec-17">VII</a> |
-    <a href="#sec-18">VIII</a> |
-    <a href="#sec-19">IX</a> |
-    <a href="#sec-20">X</a> |
-      <a href="#top" style="border-top: 1px solid #ddd; padding-top: 10px; margin-top: 5px;">↑ Volver al inicio</a>
+      <a href="#parte-1">Primera Parte</a> | 
+      <a href="#sec-1">I</a> | 
+      <a href="#sec-2">II</a> | 
+      <a href="#sec-3">III</a> | 
+      <a href="#sec-4">IV</a> | 
+      <a href="#sec-5">V</a> | 
+      <a href="#sec-6">VI</a> | 
+      <a href="#sec-7">VII</a> |
+      <a href="#sec-8">VIII</a> |
+      <a href="#sec-9">IX</a> |
+      <a href="#sec-10">X</a> |
+      <br>
+      <a href="#parte-2">Segunda Parte</a> |
+      <a href="#sec-11">I</a> | 
+      <a href="#sec-12">II</a> | 
+      <a href="#sec-13">III</a> | 
+      <a href="#sec-14">IV</a> | 
+      <a href="#sec-15">V</a> | 
+      <a href="#sec-16">VI</a> | 
+      <a href="#sec-17">VII</a> |
+      <a href="#sec-18">VIII</a> |
+      <a href="#sec-19">IX</a> |
+      <a href="#sec-20">X</a> |
+      <a href="#top" style="border-top: 1px solid var(--rule); padding-top: 10px; margin-top: 5px;">↑ Volver al inicio</a>
     </div>
   </details>
 
@@ -796,29 +823,48 @@
   <script>
     (function () {
       const STORAGE_KEY = 'crank_font_scale';
+      const THEME_KEY = 'crank_theme';
       const MIN_SCALE = 0.85;
       const MAX_SCALE = 1.6;
       const STEP = 0.1;
+      const root = document.documentElement;
+      const themeBtn = document.getElementById('theme-toggle');
+      const progressBar = document.getElementById('progressBar');
 
-      function readStorage() {
+      function readStorage(key) {
         try {
-          return localStorage.getItem(STORAGE_KEY);
+          return localStorage.getItem(key);
         } catch (e) {
           return null;
         }
       }
-
-      function writeStorage(val) {
+      function writeStorage(key, val) {
         try {
-          localStorage.setItem(STORAGE_KEY, val);
+          localStorage.setItem(key, val);
+        } catch (e) {}
+      }
+      function clearStorage(key) {
+        try {
+          localStorage.removeItem(key);
         } catch (e) {}
       }
 
-      function clearStorage() {
-        try {
-          localStorage.removeItem(STORAGE_KEY);
-        } catch (e) {}
+      const savedTheme = readStorage(THEME_KEY);
+      if (savedTheme === 'dark' || savedTheme === 'light') {
+        root.setAttribute('data-theme', savedTheme);
       }
+      function syncThemeIcon() {
+        if (themeBtn) {
+          themeBtn.textContent = root.getAttribute('data-theme') === 'dark' ? '☀' : '☾';
+        }
+      }
+      syncThemeIcon();
+      themeBtn?.addEventListener('click', function () {
+        const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        writeStorage(THEME_KEY, next);
+        syncThemeIcon();
+      });
 
       const paragraphs = Array.from(document.querySelectorAll('p')).map(function (p) {
         const inlineMatch = (p.style.fontSize || '').trim().match(/^([\d.]+)(px|em|rem|%)$/i);
@@ -830,19 +876,15 @@
           basePx: computedPx
         };
       });
-
       function getScale() {
-        const saved = parseFloat(readStorage());
+        const saved = parseFloat(readStorage(STORAGE_KEY));
         if (Number.isNaN(saved)) return 1;
         return Math.min(MAX_SCALE, Math.max(MIN_SCALE, saved));
       }
-
       function applyScale(nextScale) {
         const scale = Math.min(MAX_SCALE, Math.max(MIN_SCALE, Number(nextScale.toFixed(2))));
         const baseBodyPx = window.innerWidth <= 520 ? 17 : 18;
-
         document.body.style.fontSize = (baseBodyPx * scale) + 'px';
-
         paragraphs.forEach(function (item) {
           if (scale === 1) {
             if (item.inlineValue !== null && item.inlineUnit) {
@@ -856,10 +898,8 @@
             item.el.style.fontSize = (item.basePx * scale) + 'px';
           }
         });
-
-        writeStorage(String(scale));
+        writeStorage(STORAGE_KEY, String(scale));
       }
-
       function bindAll(selector, handler) {
         document.querySelectorAll(selector).forEach(function (btn) {
           btn.addEventListener('click', function (event) {
@@ -868,26 +908,32 @@
           });
         });
       }
-
-      bindAll('.font-inc', function () {
+      bindAll('.font-inc, #top-font-inc', function () {
         applyScale(getScale() + STEP);
       });
-
-      bindAll('.font-dec', function () {
+      bindAll('.font-dec, #top-font-dec', function () {
         applyScale(getScale() - STEP);
       });
-
       bindAll('.font-reset', function () {
-        clearStorage();
+        clearStorage(STORAGE_KEY);
         applyScale(1);
       });
-
       const initialScale = getScale();
       if (initialScale !== 1) {
         applyScale(initialScale);
       }
+
+      if (progressBar) {
+        const updateProgress = function () {
+          const scrollTop = window.scrollY || document.documentElement.scrollTop || document.body.scrollTop || 0;
+          const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+          const progress = scrollHeight > 0 ? (scrollTop / scrollHeight) * 100 : 0;
+          progressBar.style.width = progress + '%';
+        };
+        window.addEventListener('scroll', updateProgress, { passive: true });
+        updateProgress();
+      }
     })();
   </script>
-
 </body>
 </html>
