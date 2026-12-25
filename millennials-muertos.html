@@ -1,472 +1,441 @@
 <!DOCTYPE html>
 <html lang="es" data-theme="light">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    
-    <title>Millennials Muertos | Franco Laguna Correa</title>
-    <!-- Favicon -->
-    <link rel="icon" type="image/jpeg" href="https://crank.mx/Images/favicon.jpg">
-    
-    <!-- SEO TAGS HERE -->
-    <meta name="description" content="El lector, entonces, tiene que decidir. Porque esa es la última ironía, la que ningún posmodernismo puede disolver: los muertos, al final, siempre dependen de los vivos. Y los vivos, al final, siempre tienen que elegir entre leer la historia o escribirla.">
-    <link rel="canonical" href="https://crank.mx/millennials-muertos.html">
-    <!-- OpenGraph Tags for Social Media -->
-    <meta property="og:title" content="Millennials Muertos | Franco Laguna Correa">
-    <meta property="og:description" content="El lector, entonces, tiene que decidir. Porque esa es la última ironía, la que ningún posmodernismo puede disolver: los muertos, al final, siempre dependen de los vivos. Y los vivos, al final, siempre tienen que elegir entre leer la historia o escribirla">
-    <meta property="og:type" content="book">
-    <meta property="og:url" content="https://crank.mx/millennials-muertos.html">
-    <meta property="og:image" content="https://crank.mx/Images/favicon.jpg">
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Book",
-      "bookFormat": "https://schema.org/EBook",
-      "name": "Millennials Muertos",
-      "author": {
-        "@type": "Person",
-        "name": "Franco Laguna Correa"
-      },
-      "inLanguage": "es",
-      "genre": "Novela latinoamericana",
-      "url": "https://crank.mx/millennials-muertos.html",
-      "image": "https://crank.mx/imagen.jpg",
-      "description": "Millennials Muertos es una novela latinoamericana sobre el siglo veintiuno mexicano, escrita por Franco Laguna Correa."
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Millennials Muertos — Dr. Crank | crank.mx</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0e0e10;
+      --surface: #16161a;
+      --surface-hover: #1e1e24;
+      --text: #e6e4df;
+      --text-muted: #9a9890;
+      --accent: #c8c4b8;
+      --border: #2a2a30;
+      --font-body: 'Lora', Georgia, serif;
+      --font-display: 'Playfair Display', Georgia, serif;
+      --font-ui: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'IBM Plex Mono', monospace;
+      --font-size: 18px;
+      --max-w: 720px;
     }
-    </script>
-    <!-- END OF SEO TAGS -->
-    <style>
-      :root {
-        --bg: #ffffff;
-        --surface: #f9f9f9;
-        --ink: #111111;
-        --muted: #444444;
-        --rule: #e0e0e0;
-        --border: #222222;
-        --accent: #ff3401;
-        --topbar-bg: rgba(255, 255, 255, 0.94);
-        --font-size: 18px;
-      }
+    [data-theme="light"] {
+      --bg: #faf8f4;
+      --surface: #f0ede6;
+      --surface-hover: #e6e1d6;
+      --text: #1c1b18;
+      --text-muted: #5c5950;
+      --accent: #2c2b27;
+      --border: #dad4c8;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-body);
+      font-size: var(--font-size);
+      line-height: 1.78;
+      -webkit-font-smoothing: antialiased;
+      -webkit-text-size-adjust: 100%;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
 
-      [data-theme="dark"] {
-        --bg: #111114;
-        --surface: #1a1a1f;
-        --ink: #e8e6e1;
-        --muted: #a6a39c;
-        --rule: #2c2c34;
-        --border: #44444e;
-        --accent: #ff572b;
-        --topbar-bg: rgba(17, 17, 20, 0.92);
-      }
+    /* Progress Bar */
+    #progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      background: var(--accent);
+      width: 0%;
+      z-index: 1000;
+      transition: width 0.08s linear;
+    }
 
-      *, *::before, *::after {
-        box-sizing: border-box;
-      }
+    /* Sticky Top Navbar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      background: rgba(14, 14, 16, 0.88);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 0.75rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      font-family: var(--font-ui);
+    }
+    [data-theme="light"] .topbar {
+      background: rgba(250, 248, 244, 0.9);
+    }
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 0.75rem;
+      min-width: 0;
+    }
+    .brand a {
+      color: var(--text);
+      text-decoration: none;
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-weight: 500;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .brand span {
+      color: var(--text-muted);
+      font-size: 0.82rem;
+      white-space: nowrap;
+    }
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      flex-shrink: 0;
+    }
+    .btn {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 0.35rem 0.65rem;
+      min-height: 36px;
+      border-radius: 6px;
+      font-family: var(--font-ui);
+      font-size: 0.78rem;
+      cursor: pointer;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover,
+    .btn:active {
+      background: var(--surface-hover);
+      border-color: var(--text-muted);
+    }
 
-      html {
-        scroll-behavior: smooth;
-        scroll-padding-top: 72px;
-        scrollbar-gutter: stable;
-      }
+    /* Cover Section */
+    .cover {
+      min-height: calc(100vh - 54px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 4rem 1.5rem 3rem;
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    .cover-img-wrap {
+      width: 100%;
+      max-width: 340px;
+      margin-bottom: 2.25rem;
+      border-radius: 6px;
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+      border: 1px solid var(--border);
+    }
+    .cover-img-wrap img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .book-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.4rem, 6vw, 3.8rem);
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      line-height: 1.1;
+      margin-bottom: 0.75rem;
+    }
+    .book-author {
+      font-family: var(--font-ui);
+      font-size: 1.05rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.2rem;
+    }
+    .book-pseudonym {
+      font-family: var(--font-body);
+      font-style: italic;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-bottom: 1.5rem;
+    }
+    .cover-actions {
+      display: flex;
+      gap: 0.85rem;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 1rem;
+    }
+    .cta-btn {
+      display: inline-block;
+      padding: 0.7rem 1.5rem;
+      border-radius: 6px;
+      font-family: var(--font-ui);
+      font-size: 0.88rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+      touch-action: manipulation;
+      transition: all 0.2s ease;
+    }
+    .cta-primary {
+      background: var(--text);
+      color: var(--bg);
+    }
+    .cta-primary:hover {
+      opacity: 0.9;
+      transform: translateY(-1px);
+    }
+    .cta-secondary {
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--surface);
+    }
+    .cta-secondary:hover {
+      background: var(--surface-hover);
+    }
 
-      /* Sticky Topbar (Android-safe) */
-      .topbar {
-        position: sticky;
-        top: 0;
-        z-index: 900;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 10px;
-        padding: 10px 16px;
-        background: var(--topbar-bg);
-        -webkit-backdrop-filter: blur(10px);
-        backdrop-filter: blur(10px);
-        border-bottom: 1px solid var(--rule);
-        touch-action: manipulation;
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-        font-size: 13px;
-      }
+    /* Epigraphs */
+    .epigraphs {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 3.5rem 1.5rem;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .epigraphs blockquote {
+      margin-bottom: 2rem;
+      padding-left: 1.25rem;
+      border-left: 2px solid var(--border);
+    }
+    .epigraphs blockquote:last-child {
+      margin-bottom: 0;
+    }
+    .epi-quote {
+      font-style: italic;
+      color: var(--text);
+      margin-bottom: 0.35rem;
+    }
+    .epi-author {
+      font-family: var(--font-ui);
+      font-size: 0.82rem;
+      font-style: normal;
+      color: var(--text-muted);
+      letter-spacing: 0.02em;
+    }
 
-      .topbar-left,
-      .topbar-right {
-        display: flex;
-        align-items: center;
-        gap: 6px;
-        flex-wrap: wrap;
-      }
+    /* Table of Contents / Índice */
+    .toc-section {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 4rem 1.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .toc-heading {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      letter-spacing: 0.05em;
+      text-align: center;
+      margin-bottom: 0.5rem;
+    }
+    .toc-sub {
+      text-align: center;
+      font-family: var(--font-ui);
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 2.5rem;
+    }
+    .toc-chapter {
+      margin-bottom: 2rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px dashed var(--border);
+    }
+    .toc-chapter:last-child {
+      border-bottom: none;
+    }
+    .toc-chapter-link {
+      display: inline-block;
+      font-family: var(--font-ui);
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text);
+      text-decoration: none;
+      margin-bottom: 0.75rem;
+    }
+    .toc-chapter-link:hover {
+      text-decoration: underline;
+    }
+    .toc-sub-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      padding-left: 0.25rem;
+    }
+    .toc-sub-link {
+      display: flex;
+      gap: 0.75rem;
+      align-items: baseline;
+      text-decoration: none;
+      color: var(--text-muted);
+      padding: 0.3rem 0.5rem;
+      border-radius: 5px;
+      font-size: 0.92rem;
+      line-height: 1.45;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .toc-sub-link:hover {
+      background: var(--surface);
+      color: var(--text);
+    }
+    .toc-first-sentence {
+      font-family: var(--font-body);
+    }
 
-      .topbar a,
-      .topbar button {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        padding: 6px 10px;
-        background: var(--bg);
-        color: var(--ink);
-        border: 1px solid var(--border);
-        border-radius: 4px;
-        text-decoration: none;
-        font-family: inherit;
-        font-size: 12px;
-        font-weight: 700;
-        line-height: 1.2;
-        cursor: pointer;
-        touch-action: manipulation;
-        -webkit-tap-highlight-color: transparent;
-        position: relative;
-        z-index: 1;
-      }
+    /* Main Content */
+    main {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 2rem 1.5rem 5rem;
+    }
+    .chapter {
+      padding-top: 4.5rem;
+      margin-bottom: 3.5rem;
+      scroll-margin-top: 72px;
+    }
+    .chapter-header {
+      text-align: center;
+      margin-bottom: 2.75rem;
+    }
+    .chapter-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 4vw, 2.3rem);
+      letter-spacing: 0.08em;
+      font-weight: 700;
+    }
+    .chapter-rule {
+      width: 56px;
+      height: 1px;
+      background: var(--border);
+      margin: 1rem auto 0;
+    }
+    .author-note {
+      font-style: italic;
+      color: var(--text-muted);
+      text-align: center;
+      max-width: 600px;
+      margin: 0 auto 1.25rem;
+    }
+    main p {
+      margin-bottom: 1.15rem;
+      text-align: justify;
+      hyphens: auto;
+    }
 
-      .topbar a:hover,
-      .topbar button:hover {
-        border-color: var(--accent);
-        color: var(--accent);
-      }
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 3rem 1.5rem;
+      text-align: center;
+      font-family: var(--font-ui);
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+    footer a {
+      color: var(--text);
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
 
-      .progress-bar {
-        position: fixed;
-        top: 52px;
-        left: 0;
-        height: 3px;
-        width: 0%;
-        background: var(--accent);
-        z-index: 1001;
-        pointer-events: none;
-        transition: width 0.1s linear;
-      }
+    /* Back to top */
+    #top-btn {
+      position: fixed;
+      bottom: 1.5rem;
+      right: 1.5rem;
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+      z-index: 800;
+      touch-action: manipulation;
+    }
+    #top-btn.visible {
+      display: flex;
+    }
 
-      /* Navigation Styles */
-      .nav-menu {
-        text-align: center;
-        margin-bottom: 40px;
-        font-family: sans-serif;
-      }
-      .nav-menu-top {
-        margin-bottom: 10px;
-      }
-      .nav-menu-books {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 6px;
-      }
-      .nav-menu a {
-        display: inline-block;
-        padding: 9px 14px;
-        background-color: var(--bg);
-        color: var(--ink);
-        border: 1px solid var(--border);
-        font-size: 12px;
-        font-weight: 700;
-        letter-spacing: 0.06em;
-        text-transform: uppercase;
-        text-decoration: none;
-        line-height: 1.2;
-        touch-action: manipulation;
-        -webkit-tap-highlight-color: transparent;
-        transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
-      }
-      .nav-menu a:hover {
-        border-color: var(--accent);
-        color: var(--accent);
-      }
-      .nav-menu a.active {
-        background-color: var(--ink);
-        border-color: var(--ink);
-        color: var(--bg);
-      }
-      .nav-menu a.active:hover {
-        background-color: var(--accent);
-        border-color: var(--accent);
-        color: #ffffff;
-      }
-
-      /* Unified Black Title Block with Inverted Monument + #ff3401 Title */
-      .monument-title-block {
-        background-color: #000000;
-        border-top: 2px solid #000000;
-        border-bottom: 2px solid #000000;
-        padding: 16px 14px 18px;
-        margin-top: 2em;
-        margin-bottom: 2em;
-        text-align: center;
-      }
-      .monument-thumb {
-        display: block;
-        width: auto;
-        max-width: min(140px, 34vw);
-        max-height: 115px;
-        height: auto;
-        margin: 0 auto 6px;
-        filter: invert(1) contrast(1.15);
-        mix-blend-mode: screen;
-      }
-      .monument-title-text {
-        display: inline-block;
-        background-color: #000000;
-        color: #ff3401 !important;
-        font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
-        font-weight: 700;
-        font-size: clamp(1.8rem, 5.5vw, 4rem) !important;
-        text-transform: uppercase;
-        line-height: 0.96;
-        padding: 0.08em 0.14em 0.12em 0.14em;
-      }
-
-      /* Main Body Styles */
-      body {
-        max-width: 720px;
-        margin: 0 auto 40px;
-        padding: 0 20px;
-        background-color: var(--bg);
-        color: var(--ink);
-        font-family: Georgia, serif;
-        font-size: var(--font-size);
-        line-height: 1.65;
-        white-space: normal;
-        text-align: justify;
-        hyphens: auto;
-        -webkit-hyphens: auto;
-        transition: background-color 0.2s ease, color 0.2s ease;
-      }
-      p {
-        margin-top: 0;
-        margin-bottom: 1.5em;
-      }
-      footer {
-        text-align: center;
-        font-size: 14px;
-        margin-top: 3em;
-        margin-bottom: 2em;
-      }
-
-      /* Internal Table of Contents Styles */
-      .toc {
-        background-color: var(--surface);
-        border: 1px solid var(--rule);
-        padding: 15px;
-        margin: 30px 0;
-        font-family: sans-serif;
-        font-size: 16px;
-        text-align: center;
-        scroll-margin-top: 72px;
-      }
-      .toc p {
-        margin-top: 0;
-        margin-bottom: 10px;
-        font-weight: bold;
-        color: var(--muted);
-      }
-      .toc a {
-        display: inline-block;
-        margin: 5px 8px;
-        color: var(--accent);
-        text-decoration: none;
-        font-weight: bold;
-        touch-action: manipulation;
-      }
-      .toc a:hover {
-        text-decoration: underline;
-      }
-
-      section {
-        scroll-margin-top: 72px;
-      }
-
-      /* Floating TOC Menu */
-      .floating-toc {
-        position: fixed;
-        bottom: 80px;
-        right: 20px;
-        z-index: 1000;
-        font-family: sans-serif;
-      }
-      .floating-toc summary {
-        background-color: #333333;
-        color: #ffffff;
-        padding: 15px;
-        border-radius: 50%;
-        cursor: pointer;
-        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
-        list-style: none;
-        text-align: center;
-        font-size: 20px;
-        touch-action: manipulation;
-        -webkit-tap-highlight-color: transparent;
-      }
-      .floating-toc summary::-webkit-details-marker {
-        display: none;
-      }
-      .floating-toc .menu-content {
-        position: absolute;
-        bottom: 64px;
-        right: 0;
-        background-color: var(--bg);
-        color: var(--ink);
-        border: 1px solid var(--rule);
-        padding: 15px;
-        border-radius: 8px;
-        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
-        width: 200px;
-        max-height: calc(100vh - 165px);
-        max-height: calc(100dvh - 165px);
-        overflow-y: auto;
-        -webkit-overflow-scrolling: touch;
-        overscroll-behavior: contain;
-        display: flex;
-        flex-direction: column;
-        gap: 10px;
-      }
-      .floating-toc .menu-content a {
-        color: var(--accent);
-        text-decoration: none;
-        font-weight: bold;
-        flex-shrink: 0;
-        touch-action: manipulation;
-      }
-
-      /* Floating Back to Top Button */
-      .floating-btn {
-        position: fixed;
-        bottom: 20px;
-        right: 20px;
-        background-color: var(--accent);
-        color: #ffffff;
-        padding: 15px 18px;
-        border-radius: 50%;
-        text-decoration: none;
-        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
-        font-family: sans-serif;
-        font-size: 20px;
-        z-index: 1000;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        touch-action: manipulation;
-        -webkit-tap-highlight-color: transparent;
-      }
-
-      /* Floating Font Size Control */
-      .floating-font {
-        position: fixed;
-        bottom: 20px;
-        right: 84px;
-        z-index: 1000;
-        font-family: sans-serif;
-      }
-      .floating-font summary {
-        background-color: #111111;
-        color: #ffffff;
-        width: 50px;
-        height: 50px;
-        border-radius: 50%;
-        cursor: pointer;
-        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
-        list-style: none;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        font-size: 16px;
-        font-weight: 700;
-        touch-action: manipulation;
-        -webkit-tap-highlight-color: transparent;
-      }
-      .floating-font summary::-webkit-details-marker {
-        display: none;
-      }
-      .floating-font .font-popup {
-        position: absolute;
-        bottom: 60px;
-        right: 0;
-        background-color: var(--bg);
-        border: 1px solid var(--rule);
-        border-radius: 8px;
-        padding: 10px;
-        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
-        display: flex;
-        align-items: center;
-        gap: 6px;
-        white-space: nowrap;
-      }
-      .floating-font .font-popup button {
-        padding: 7px 11px;
-        background-color: var(--bg);
-        color: var(--ink);
-        border: 1px solid var(--border);
-        border-radius: 4px;
-        font-family: sans-serif;
-        font-size: 12px;
-        font-weight: 700;
-        cursor: pointer;
-        touch-action: manipulation;
-        -webkit-tap-highlight-color: transparent;
-        transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
-      }
-      .floating-font .font-popup button:hover {
-        border-color: var(--accent);
-        color: var(--accent);
-      }
-
-      @media (max-width: 520px) {
-        body {
-          padding: 0 16px 24px;
-          text-align: left;
-        }
-        .nav-menu a {
-          padding: 8px 10px;
-          font-size: 11px;
-        }
-      }
-
-      @media print {
-        body {
-          background: #ffffff;
-          color: #111111;
-        }
-        .topbar,
-        .progress-bar,
-        .floating-toc,
-        .floating-font,
-        .floating-btn {
-          display: none !important;
-        }
-      }
-    </style>
+    @media (max-width: 600px) {
+      :root { --font-size: 16.5px; }
+      .topbar { padding: 0.65rem 0.9rem; }
+      .brand span { display: none; }
+      .controls { gap: 0.35rem; }
+      .btn { padding: 0.35rem 0.55rem; min-height: 38px; }
+      main p { text-align: left; }
+    }
+  </style>
 </head>
-<body id="top">
-  <header class="topbar" role="navigation" aria-label="Barra superior de lectura">
-    <div class="topbar-left">
-      <a href="frontis.html">crank.mx</a>
-      <a href="#toc">Índice</a>
-    </div>
-    <div class="topbar-right">
-      <button type="button" id="top-font-dec" aria-label="Reducir letra">A−</button>
-      <button type="button" id="top-font-inc" aria-label="Aumentar letra">A+</button>
-      <button type="button" id="theme-toggle" aria-label="Cambiar tema">☾</button>
-    </div>
-  </header>
-  <div class="progress-bar" id="progressBar"></div>
+<body>
+  <div id="progress-bar"></div>
 
-  <nav class="nav-menu" aria-label="Navegación principal">
-    <div class="nav-menu-top">
-      <a href="frontis.html">Primera página</a>
+  <nav class="topbar">
+    <div class="brand">
+      <a href="frontis.html" target="_blank" rel="noopener">CRANK.MX-otros libros</a>
+      <span>Millennials Muertos</span>
     </div>
-    <div class="nav-menu-books">
-      <a href="millennials-muertos.html" class="active">Millennials Muertos</a>
-      <a href="reino-animal.html">Reino Animal</a>
-      <a href="celda-diminuta.html">La celda diminuta</a>
-      <a href="bienes-decomisados.html">Bienes Decomisados</a>
-      <a href="seductor.html">El seductor asexual</a>
+    <div class="controls">
+      <a href="#indice" class="btn" style="text-decoration:none;">Índice</a>
+      <button type="button" class="btn" id="font-dec" aria-label="Reducir texto">A−</button>
+      <button type="button" class="btn" id="font-inc" aria-label="Aumentar texto">A+</button>
+      <button type="button" class="btn" id="theme-toggle" aria-label="Cambiar tema">☾</button>
     </div>
   </nav>
 
-  <div class="monument-title-block">
-    <img src="https://crank.mx/Images/revolucion.jpg" alt="Monumento a la Revolución" class="monument-thumb">
-    <p style="margin: 0;">
-      <strong class="monument-title-text">Millennials Muertos</strong>
-    </p>
-  </div>
+  <section class="cover" id="inicio">
+    <div class="cover-img-wrap">
+      <img src="https://crank.mx/Images/millennials.jpg" alt="Portada de Millennials Muertos — Dr. Crank">
+    </div>
+    <h1 class="book-title">MILLENNIALS MUERTOS</h1>
+    <p class="book-author">por Dr. Crank</p>
+    <div class="cover-actions">
+      <a href="#nota-preliminar-del-autor" class="cta-btn cta-primary">Comenzar lectura</a>
+      <a href="#indice" class="cta-btn cta-secondary">Ver índice</a>
+    </div>
+  </section>
+
+  <section class="epigraphs">
+    <blockquote><p class="epi-quote">“"La ciudad te seguirá"”</p><cite class="epi-author">Cavafis</cite></blockquote>
+<blockquote><p class="epi-quote">“<em>Love this city, it’s where I try</em>”</p><cite class="epi-author">Final OutlaW in "Metropolis"</cite></blockquote>
+<blockquote><p class="epi-quote">“«En la era de la conexión infinita, nunca hemos estado más solos. En la era del contenido infinito, nunca hemos estado más vacíos. En la era de los seguidores infinitos, nunca hemos estado más perdidos»”</p><cite class="epi-author">— Dr. Crank, cuaderno de notas, aeropuerto de la Ciudad de México, 2019 (camino a Bogotá)</cite></blockquote>
+  </section>	
 	
   <!-- Internal Table of Contents -->
   <div class="toc" id="toc">
@@ -496,16 +465,6 @@
     <a href="#sec-20">X</a> |
   </div>
 	
-  <br>
-  <p style="text-align: right; font-size: 14px;">"La ciudad te seguirá"</p>
-  <p style="text-align: right; font-size: 14px;">Cavafis</p>
-  <br>
-  <p style="text-align: right; font-size: 14px;"><em>Love this city, it’s where I try</em></p>
-  <p style="text-align: right; font-size: 14px;"><em>Love this city, I live my life here</em></p>
-  <p style="text-align: right; font-size: 14px;"><em>Love this city, don’t ask me why</em></p>
-  <p style="text-align: right; font-size: 14px;">“Metropolis”</p>
-  <p style="text-align: right; font-size: 14px;">Final OutlaW</p>
-  <br><br>
   <p id="parte-1" style="text-align: center; font-size: 24px;"><strong>PRIMERA PARTE</strong></p>
   <br>
   <p style="text-align: right; font-size: 14px;">"Why do they like every house better than their home?"</p>
@@ -769,171 +728,66 @@
     </div>
   </section>
 	
-  <hr style="border: none; border-top: 2px solid var(--border); margin-bottom: 2em;">
-  <footer>
-    <p>Disfruta la lectura</p>
-    <p>Todos los derechos reservados: &copy;crank.mx &copy;flc</p>
-    <p style="text-align: center; font-size: 20px;"><strong>2026</strong></p>
+   <footer>
+    <p><strong>Millennials Muertos · Dr. Crank</strong></p>
+    <p style="margin-top:0.5rem;">Publicado digitalmente para <a href="index.html" target="_blank" rel="noopener">crank.mx</a></p>
   </footer>
 
-  <!-- Floating Table of Contents -->
-  <details class="floating-toc">
-    <summary aria-label="Índice flotante">☰</summary>
-    <div class="menu-content">
-      <a href="#parte-1">Primera Parte</a> | 
-      <a href="#sec-1">I</a> | 
-      <a href="#sec-2">II</a> | 
-      <a href="#sec-3">III</a> | 
-      <a href="#sec-4">IV</a> | 
-      <a href="#sec-5">V</a> | 
-      <a href="#sec-6">VI</a> | 
-      <a href="#sec-7">VII</a> |
-      <a href="#sec-8">VIII</a> |
-      <a href="#sec-9">IX</a> |
-      <a href="#sec-10">X</a> |
-      <br>
-      <a href="#parte-2">Segunda Parte</a> |
-      <a href="#sec-11">I</a> | 
-      <a href="#sec-12">II</a> | 
-      <a href="#sec-13">III</a> | 
-      <a href="#sec-14">IV</a> | 
-      <a href="#sec-15">V</a> | 
-      <a href="#sec-16">VI</a> | 
-      <a href="#sec-17">VII</a> |
-      <a href="#sec-18">VIII</a> |
-      <a href="#sec-19">IX</a> |
-      <a href="#sec-20">X</a> |
-      <a href="#top" style="border-top: 1px solid var(--rule); padding-top: 10px; margin-top: 5px;">↑ Volver al inicio</a>
-    </div>
-  </details>
-
-  <!-- Floating Font Size Control -->
-  <details class="floating-font">
-    <summary aria-label="Ajustar tamaño de letra">Aa</summary>
-    <div class="font-popup" role="group" aria-label="Tamaño de letra">
-      <button type="button" class="font-dec" aria-label="Reducir letra">A−</button>
-      <button type="button" class="font-reset" aria-label="Tamaño normal">A</button>
-      <button type="button" class="font-inc" aria-label="Aumentar letra">A+</button>
-    </div>
-  </details>
-
-  <!-- Floating Back to Top Button -->
-  <a href="#top" class="floating-btn" aria-label="Volver arriba">↑</a>
+  <button type="button" id="top-btn" aria-label="Volver arriba" title="Volver arriba">↑</button>
 
   <script>
-    (function () {
-      const STORAGE_KEY = 'crank_font_scale';
-      const THEME_KEY = 'crank_theme';
-      const MIN_SCALE = 0.85;
-      const MAX_SCALE = 1.6;
-      const STEP = 0.1;
-      const root = document.documentElement;
-      const themeBtn = document.getElementById('theme-toggle');
-      const progressBar = document.getElementById('progressBar');
+    const progressBar = document.getElementById('progress-bar');
+    const topBtn = document.getElementById('top-btn');
+    window.addEventListener('scroll', () => {
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? (window.scrollY / docHeight) * 100 : 0;
+      progressBar.style.width = pct + '%';
+      topBtn.classList.toggle('visible', window.scrollY > 600);
+    }, { passive: true });
+    topBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 
-      function readStorage(key) {
-        try {
-          return localStorage.getItem(key);
-        } catch (e) {
-          return null;
-        }
-      }
-      function writeStorage(key, val) {
-        try {
-          localStorage.setItem(key, val);
-        } catch (e) {}
-      }
-      function clearStorage(key) {
-        try {
-          localStorage.removeItem(key);
-        } catch (e) {}
-      }
+    const themeBtn = document.getElementById('theme-toggle');
+    const root = document.documentElement;
+    const THEME_KEY = 'crank_theme';
+    const SIZE_KEY = 'crank_font_size';
 
-      const savedTheme = readStorage(THEME_KEY);
-      if (savedTheme === 'dark' || savedTheme === 'light') {
-        root.setAttribute('data-theme', savedTheme);
-      }
-      function syncThemeIcon() {
-        if (themeBtn) {
-          themeBtn.textContent = root.getAttribute('data-theme') === 'dark' ? '☀' : '☾';
-        }
-      }
-      syncThemeIcon();
-      themeBtn?.addEventListener('click', function () {
-        const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-        root.setAttribute('data-theme', next);
-        writeStorage(THEME_KEY, next);
-        syncThemeIcon();
-      });
+    function setTheme(theme) {
+      const next = theme === 'dark' ? 'dark' : 'light';
+      root.setAttribute('data-theme', next);
+      themeBtn.textContent = next === 'dark' ? '☀' : '☾';
+      try { localStorage.setItem(THEME_KEY, next); } catch (_) {}
+    }
 
-      const paragraphs = Array.from(document.querySelectorAll('p')).map(function (p) {
-        const inlineMatch = (p.style.fontSize || '').trim().match(/^([\d.]+)(px|em|rem|%)$/i);
-        const computedPx = parseFloat(getComputedStyle(p).fontSize) || 18;
-        return {
-          el: p,
-          inlineValue: inlineMatch ? parseFloat(inlineMatch[1]) : null,
-          inlineUnit: inlineMatch ? inlineMatch[2] : null,
-          basePx: computedPx
-        };
-      });
-      function getScale() {
-        const saved = parseFloat(readStorage(STORAGE_KEY));
-        if (Number.isNaN(saved)) return 1;
-        return Math.min(MAX_SCALE, Math.max(MIN_SCALE, saved));
+    let savedTheme = 'light';
+    let currentSize = window.matchMedia('(max-width: 600px)').matches ? 16.5 : 18;
+    try {
+      savedTheme = localStorage.getItem(THEME_KEY) || 'light';
+      const storedSize = parseFloat(localStorage.getItem(SIZE_KEY));
+      if (!Number.isNaN(storedSize) && storedSize >= 14 && storedSize <= 24) {
+        currentSize = storedSize;
       }
-      function applyScale(nextScale) {
-        const scale = Math.min(MAX_SCALE, Math.max(MIN_SCALE, Number(nextScale.toFixed(2))));
-        const baseBodyPx = window.innerWidth <= 520 ? 17 : 18;
-        document.body.style.fontSize = (baseBodyPx * scale) + 'px';
-        paragraphs.forEach(function (item) {
-          if (scale === 1) {
-            if (item.inlineValue !== null && item.inlineUnit) {
-              item.el.style.fontSize = item.inlineValue + item.inlineUnit;
-            } else {
-              item.el.style.fontSize = '';
-            }
-          } else if (item.inlineValue !== null && item.inlineUnit) {
-            item.el.style.fontSize = (item.inlineValue * scale) + item.inlineUnit;
-          } else {
-            item.el.style.fontSize = (item.basePx * scale) + 'px';
-          }
-        });
-        writeStorage(STORAGE_KEY, String(scale));
-      }
-      function bindAll(selector, handler) {
-        document.querySelectorAll(selector).forEach(function (btn) {
-          btn.addEventListener('click', function (event) {
-            event.stopPropagation();
-            handler();
-          });
-        });
-      }
-      bindAll('.font-inc, #top-font-inc', function () {
-        applyScale(getScale() + STEP);
-      });
-      bindAll('.font-dec, #top-font-dec', function () {
-        applyScale(getScale() - STEP);
-      });
-      bindAll('.font-reset', function () {
-        clearStorage(STORAGE_KEY);
-        applyScale(1);
-      });
-      const initialScale = getScale();
-      if (initialScale !== 1) {
-        applyScale(initialScale);
-      }
+    } catch (_) {}
 
-      if (progressBar) {
-        const updateProgress = function () {
-          const scrollTop = window.scrollY || document.documentElement.scrollTop || document.body.scrollTop || 0;
-          const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-          const progress = scrollHeight > 0 ? (scrollTop / scrollHeight) * 100 : 0;
-          progressBar.style.width = progress + '%';
-        };
-        window.addEventListener('scroll', updateProgress, { passive: true });
-        updateProgress();
-      }
-    })();
+    function setFontSize(size) {
+      currentSize = Math.min(24, Math.max(14, Number(size.toFixed(1))));
+      root.style.setProperty('--font-size', currentSize + 'px');
+      try { localStorage.setItem(SIZE_KEY, String(currentSize)); } catch (_) {}
+    }
+
+    setTheme(savedTheme);
+    setFontSize(currentSize);
+
+    themeBtn.addEventListener('click', () => {
+      const current = root.getAttribute('data-theme');
+      setTheme(current === 'dark' ? 'light' : 'dark');
+    });
+
+    document.getElementById('font-inc').addEventListener('click', () => {
+      setFontSize(currentSize + 1);
+    });
+    document.getElementById('font-dec').addEventListener('click', () => {
+      setFontSize(currentSize - 1);
+    });
   </script>
 </body>
 </html>
