@@ -2,7 +2,7 @@
 <html lang="es" data-theme="light">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Reino Animal — Lara Colson | crank.mx</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,7 +32,7 @@
       --accent: #2c2b27;
       --border: #dad4c8;
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
       background: var(--bg);
@@ -41,6 +41,7 @@
       font-size: var(--font-size);
       line-height: 1.78;
       -webkit-font-smoothing: antialiased;
+      -webkit-text-size-adjust: 100%;
       transition: background 0.25s ease, color 0.25s ease;
     }
 
@@ -63,11 +64,13 @@
       z-index: 900;
       background: rgba(14, 14, 16, 0.88);
       backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
       padding: 0.75rem 1.25rem;
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 0.5rem;
       font-family: var(--font-ui);
     }
     [data-theme="light"] .topbar {
@@ -77,6 +80,7 @@
       display: flex;
       align-items: baseline;
       gap: 0.75rem;
+      min-width: 0;
     }
     .brand a {
       color: var(--text);
@@ -86,28 +90,40 @@
       letter-spacing: 0.08em;
       text-transform: uppercase;
       font-weight: 500;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .brand span {
       color: var(--text-muted);
       font-size: 0.82rem;
+      white-space: nowrap;
     }
     .controls {
       display: flex;
       align-items: center;
       gap: 0.45rem;
+      flex-shrink: 0;
     }
     .btn {
       background: var(--surface);
       color: var(--text);
       border: 1px solid var(--border);
       padding: 0.35rem 0.65rem;
+      min-height: 36px;
       border-radius: 6px;
       font-family: var(--font-ui);
       font-size: 0.78rem;
       cursor: pointer;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
       transition: background 0.15s ease, border-color 0.15s ease;
     }
-    .btn:hover {
+    .btn:hover,
+    .btn:active {
       background: var(--surface-hover);
       border-color: var(--text-muted);
     }
@@ -176,6 +192,7 @@
       font-weight: 500;
       letter-spacing: 0.04em;
       text-decoration: none;
+      touch-action: manipulation;
       transition: all 0.2s ease;
     }
     .cta-primary {
@@ -311,6 +328,7 @@
     .chapter {
       padding-top: 4.5rem;
       margin-bottom: 3.5rem;
+      scroll-margin-top: 72px;
     }
     .chapter-header {
       text-align: center;
@@ -338,6 +356,7 @@
     .subchapter {
       padding-top: 2.5rem;
       margin-bottom: 2.5rem;
+      scroll-margin-top: 72px;
     }
     .subchapter-title {
       font-family: var(--font-mono);
@@ -361,6 +380,8 @@
       margin: 0.35rem 0;
       text-align: left;
       border-radius: 0 4px 4px 0;
+      overflow-wrap: anywhere;
+      word-break: break-word;
     }
     .system-line {
       font-family: var(--font-mono);
@@ -372,6 +393,8 @@
       text-align: left;
       border-radius: 5px;
       color: var(--accent);
+      overflow-wrap: anywhere;
+      word-break: break-word;
     }
 
     /* Footer */
@@ -409,14 +432,18 @@
       font-size: 1rem;
       box-shadow: 0 4px 16px rgba(0,0,0,0.4);
       z-index: 800;
+      touch-action: manipulation;
     }
     #top-btn.visible {
       display: flex;
     }
 
     @media (max-width: 600px) {
-      body { font-size: 16.5px; }
+      :root { --font-size: 16.5px; }
+      .topbar { padding: 0.65rem 0.9rem; }
       .brand span { display: none; }
+      .controls { gap: 0.35rem; }
+      .btn { padding: 0.35rem 0.55rem; min-height: 38px; }
       main p { text-align: left; }
     }
   </style>
@@ -431,9 +458,9 @@
     </div>
     <div class="controls">
       <a href="#indice" class="btn" style="text-decoration:none;">Índice</a>
-      <button class="btn" id="font-dec" aria-label="Reducir texto">A−</button>
-      <button class="btn" id="font-inc" aria-label="Aumentar texto">A+</button>
-      <button class="btn" id="theme-toggle" aria-label="Cambiar tema">☀</button>
+      <button type="button" class="btn" id="font-dec" aria-label="Reducir texto">A−</button>
+      <button type="button" class="btn" id="font-inc" aria-label="Aumentar texto">A+</button>
+      <button type="button" class="btn" id="theme-toggle" aria-label="Cambiar tema">☾</button>
     </div>
   </nav>
 
@@ -2169,12 +2196,12 @@
 </section>
   </main>
 
-  <footer>
+ <footer>
     <p><strong>Reino Animal</strong> · Lara Colson (un pseudónimo de Crank)</p>
     <p style="margin-top:0.5rem;">Publicado digitalmente para <a href="index.html" target="_blank" rel="noopener">crank.mx</a></p>
   </footer>
 
-  <button id="top-btn" aria-label="Volver arriba" title="Volver arriba">↑</button>
+  <button type="button" id="top-btn" aria-label="Volver arriba" title="Volver arriba">↑</button>
 
   <script>
     const progressBar = document.getElementById('progress-bar');
@@ -2184,30 +2211,50 @@
       const pct = docHeight > 0 ? (window.scrollY / docHeight) * 100 : 0;
       progressBar.style.width = pct + '%';
       topBtn.classList.toggle('visible', window.scrollY > 600);
-    });
+    }, { passive: true });
     topBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 
     const themeBtn = document.getElementById('theme-toggle');
     const root = document.documentElement;
-    themeBtn.addEventListener('click', () => {
-      const current = root.getAttribute('data-theme');
-      const next = current === 'dark' ? 'light' : 'dark';
+    const THEME_KEY = 'crank_theme';
+    const SIZE_KEY = 'crank_font_size';
+
+    function setTheme(theme) {
+      const next = theme === 'dark' ? 'dark' : 'light';
       root.setAttribute('data-theme', next);
       themeBtn.textContent = next === 'dark' ? '☀' : '☾';
+      try { localStorage.setItem(THEME_KEY, next); } catch (_) {}
+    }
+
+    let savedTheme = 'light';
+    let currentSize = window.matchMedia('(max-width: 600px)').matches ? 16.5 : 18;
+    try {
+      savedTheme = localStorage.getItem(THEME_KEY) || 'light';
+      const storedSize = parseFloat(localStorage.getItem(SIZE_KEY));
+      if (!Number.isNaN(storedSize) && storedSize >= 14 && storedSize <= 24) {
+        currentSize = storedSize;
+      }
+    } catch (_) {}
+
+    function setFontSize(size) {
+      currentSize = Math.min(24, Math.max(14, Number(size.toFixed(1))));
+      root.style.setProperty('--font-size', currentSize + 'px');
+      try { localStorage.setItem(SIZE_KEY, String(currentSize)); } catch (_) {}
+    }
+
+    setTheme(savedTheme);
+    setFontSize(currentSize);
+
+    themeBtn.addEventListener('click', () => {
+      const current = root.getAttribute('data-theme');
+      setTheme(current === 'dark' ? 'light' : 'dark');
     });
 
-    let currentSize = 18;
     document.getElementById('font-inc').addEventListener('click', () => {
-      if (currentSize < 24) {
-        currentSize += 1;
-        root.style.setProperty('--font-size', currentSize + 'px');
-      }
+      setFontSize(currentSize + 1);
     });
     document.getElementById('font-dec').addEventListener('click', () => {
-      if (currentSize > 14) {
-        currentSize -= 1;
-        root.style.setProperty('--font-size', currentSize + 'px');
-      }
+      setFontSize(currentSize - 1);
     });
   </script>
 </body>
