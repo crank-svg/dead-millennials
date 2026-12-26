@@ -1,727 +1,1338 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-theme="light">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    
-    <title>Bienes Decomisados | Franco Laguna Correa</title>
-
- <!-- Favicon -->
-  <link rel="icon" type="image/jpeg" href="https://crank.mx/Images/favicon.jpg">
-    
-    <!-- SEO TAGS HERE -->
-    <meta name="description" content="Hacia el norte, el Estado confisca lo que alimenta, cura o consuela: frutas, medicinas, libros, imanes. Hacia el sur casi nunca revisa, y cuando lo hace confisca lo que mata.">
-    <link rel="canonical" href="https://crank.mx/bienes-decomisados.html">
-
-    <!-- OpenGraph Tags for Social Media -->
-    <meta property="og:title" content="Bienes Decomisados | Franco Laguna Correa">
-    <meta property="og:description" content="Hacia el norte, el Estado confisca lo que alimenta, cura o consuela: frutas, medicinas, libros, imanes. Hacia el sur casi nunca revisa, y cuando lo hace confisca lo que mata.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://crank.mx/bienes-decomisados.html">
-    <meta property="og:image" content="https://crank.mx/Images/favicon.jpg">
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Book",
-  "bookFormat": "https://schema.org/EBook",
-  "name": "Bienes decomisados",
-  "author": {
-    "@type": "Person",
-    "name": "Franco Laguna Correa"
-  },
-  "inLanguage": "es",
-  "genre": "Ficción fronteriza y migratoria",
-   "url":"https://crank.mx/bienes-decomisados.html",
-  "image": "https://crank.mx/imagen.jpg",
-  "description": "Bienes decomisados explora historias de vidas que se intersectan en el contexto fronterizo mexicano."
-}
-</script>
-<!-- END OF SEO TAGS -->
-
-
-<style>
-    /* Navigation Styles */
-    .nav-menu {
-      text-align: center;
-      margin-bottom: 40px;
-      font-family: sans-serif;
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Bienes decomisados / Seized Property — F. Laguna Correa | crank.mx</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0e0e10;
+      --surface: #16161a;
+      --surface-hover: #1e1e24;
+      --text: #e6e4df;
+      --text-muted: #9a9890;
+      --accent: #c8c4b8;
+      --border: #2a2a30;
+      --blue-ink: #6ba3e8;
+      --font-body: 'Lora', Georgia, serif;
+      --font-display: 'Playfair Display', Georgia, serif;
+      --font-ui: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'IBM Plex Mono', monospace;
+      --font-size: 18px;
+      --max-w: 720px;
     }
-
-    .nav-menu-top {
-      margin-bottom: 10px;
+    [data-theme="light"] {
+      --bg: #faf8f4;
+      --surface: #f0ede6;
+      --surface-hover: #e6e1d6;
+      --text: #1c1b18;
+      --text-muted: #5c5950;
+      --accent: #2c2b27;
+      --border: #dad4c8;
+      --blue-ink: #1d4e89;
     }
-
-    .nav-menu-books {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 6px;
-    }
-
-    .nav-menu a {
-      display: inline-block;
-      padding: 9px 14px;
-      background-color: #ffffff;
-      color: #111111;
-      border: 1px solid #222222;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      text-decoration: none;
-      line-height: 1.2;
-      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
-    }
-
-    .nav-menu a:hover {
-      border-color: #149443;
-      color: #149443;
-    }
-
-    .nav-menu a.active {
-      background-color: #111111;
-      border-color: #111111;
-      color: #ffffff;
-    }
-
-    .nav-menu a.active:hover {
-      background-color: #149443;
-      border-color: #149443;
-      color: #ffffff;
-    }
-
-    /* Border Title Styles for Exact <p><strong style="font-size: 2em;"> Markup */
-    p:has(> strong[style*="font-size: 2em"])::before {
-      content: "\25B2\00A0 Norte del R\00EDo Grande";
-      display: block;
-      font-family: sans-serif;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: #111111;
-      margin-bottom: 12px;
-    }
-
-    p > strong[style*="font-size: 2em"] {
-      display: inline-block;
-      background-color: #000000;
-      color: #149443 !important;
-      font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
-      font-weight: 700;
-      font-size: clamp(2rem, 6vw, 4.5rem) !important;
-      text-transform: uppercase;
-      line-height: 0.96;
-      padding: 0.14em 0.12em 0.12em 0.12em;
-      margin: 0;
-    }
-
-    p:has(> strong[style*="font-size: 2em"])::after {
-      content: "Sur de la frontera \00A0\25BC";
-      display: block;
-      font-family: sans-serif;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: #149443;
-      margin-top: 12px;
-    }
-
-    /* Main Body Styles */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
-      max-width: 720px;
-      margin: 40px auto;
-      padding: 0 20px;
-      color: #111111;
-      font-family: Georgia, serif;
-      font-size: 18px;
-      line-height: 1.65;
-      white-space: normal;
-      text-align: justify;
-      hyphens: auto;
-      -webkit-hyphens: auto;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-body);
+      font-size: var(--font-size);
+      line-height: 1.78;
+      -webkit-font-smoothing: antialiased;
+      -webkit-text-size-adjust: 100%;
+      transition: background 0.25s ease, color 0.25s ease;
     }
 
-    p {
-      margin-top: 0;
-      margin-bottom: 1.5em;
-    }
-
-    footer {
-      text-align: center;
-      font-size: 14px;
-      margin-top: 3em;
-      margin-bottom: 2em;
-    }
-
-    /* Smooth Scrolling */
-    html {
-      scroll-behavior: smooth;
-      scrollbar-gutter: stable;
-    }
-
-    /* Internal Table of Contents Styles */
-    .toc {
-      background-color: #f9f9f9;
-      border: 1px solid #e0e0e0;
-      padding: 15px;
-      margin: 30px 0;
-      font-family: sans-serif;
-      font-size: 16px;
-      text-align: center;
-    }
-
-    .toc p {
-      margin-top: 0;
-      margin-bottom: 10px;
-      font-weight: bold;
-      color: #333;
-    }
-
-    .toc a {
-      display: inline-block;
-      margin: 5px 8px;
-      color: #149443;
-      text-decoration: none;
-      font-weight: bold;
-    }
-
-    .toc a:hover {
-      text-decoration: underline;
-    }
-
-    /* Adds a little breathing room when jumping to a section */
-    section {
-      scroll-margin-top: 20px; 
-    }
-
-    /* Floating TOC Menu */
-    .floating-toc {
+    /* Progress Bar */
+    #progress-bar {
       position: fixed;
-      bottom: 80px; /* Sits above the back-to-top button */
-      right: 20px;
+      top: 0;
+      left: 0;
+      height: 3px;
+      background: var(--accent);
+      width: 0%;
       z-index: 1000;
-      font-family: sans-serif;
+      transition: width 0.08s linear;
     }
 
-    .floating-toc summary {
-      background-color: #333;
-      color: white;
-      padding: 15px;
-      border-radius: 50%;
-      cursor: pointer;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
-      list-style: none; 
-      text-align: center;
-      font-size: 20px;
-    }
-
-    .floating-toc summary::-webkit-details-marker {
-      display: none;
-    }
-
-    .floating-toc .menu-content {
-      position: absolute;
-      bottom: 64px;
-      right: 0;
-      background-color: white;
-      border: 1px solid #ccc;
-      padding: 15px;
-      border-radius: 8px;
-      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
-      width: 200px;
-      max-height: calc(100vh - 165px);
-      max-height: calc(100dvh - 165px);
-      overflow-y: auto;
-      -webkit-overflow-scrolling: touch;
-      overscroll-behavior: contain;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .floating-toc .menu-content a {
-      color: #149443;
-      text-decoration: none;
-      font-weight: bold;
-      flex-shrink: 0;
-    }
-
-    /* Floating Back to Top Button */
-    .floating-btn {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      background-color: #149443;
-      color: white;
-      padding: 15px 18px;
-      border-radius: 50%;
-      text-decoration: none;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
-      font-family: sans-serif;
-      font-size: 20px;
-      z-index: 1000;
+    /* Sticky Top Navbar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      background: rgba(14, 14, 16, 0.88);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 0.75rem 1.25rem;
       display: flex;
       align-items: center;
-      justify-content: center;
-    }
-
-    /* Next/Previous Chapter Navigation */
-    .chapter-nav {
-      display: flex;
       justify-content: space-between;
-      margin-top: 3em;
-      padding-top: 1em;
-      border-top: 1px solid #ccc;
-      font-family: sans-serif;
-      font-size: 16px;
+      gap: 0.5rem;
+      font-family: var(--font-ui);
     }
-    
-    .chapter-nav a {
-      color: #149443;
+    [data-theme="light"] .topbar {
+      background: rgba(250, 248, 244, 0.9);
+    }
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 0.75rem;
+      min-width: 0;
+    }
+    .brand a {
+      color: var(--text);
       text-decoration: none;
-      font-weight: bold;
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-weight: 500;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
-
-    /* Floating Font Size Control */
-    .floating-font {
-      position: fixed;
-      bottom: 20px;
-      right: 84px; /* Sits to the left of the back-to-top button */
-      z-index: 1000;
-      font-family: sans-serif;
-    }
-
-    .floating-font summary {
-      background-color: #111111;
-      color: #ffffff;
-      width: 50px;
-      height: 50px;
-      border-radius: 50%;
-      cursor: pointer;
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
-      list-style: none;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 16px;
-      font-weight: 700;
-    }
-
-    .floating-font summary::-webkit-details-marker {
-      display: none;
-    }
-
-    .floating-font .font-popup {
-      position: absolute;
-      bottom: 60px;
-      right: 0;
-      background-color: #ffffff;
-      border: 1px solid #cccccc;
-      border-radius: 8px;
-      padding: 10px;
-      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
-      display: flex;
-      align-items: center;
-      gap: 6px;
+    .brand span {
+      color: var(--text-muted);
+      font-size: 0.82rem;
       white-space: nowrap;
     }
-
-    .floating-font .font-popup button {
-      padding: 7px 11px;
-      background-color: #ffffff;
-      color: #111111;
-      border: 1px solid #222222;
-      border-radius: 4px;
-      font-family: sans-serif;
-      font-size: 12px;
-      font-weight: 700;
-      cursor: pointer;
-      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
-    }
-
-    .floating-font .font-popup button:hover {
-      border-color: #149443;
-      color: #149443;
-    }
-
-    @media (max-width: 520px) {
-      p > strong[style*="font-size: 2em"] {
-        font-size: clamp(1.6rem, 7.5vw, 2.6rem) !important;
-      }
-
-      body {
-        margin: 24px auto;
-        font-size: 17px;
-        text-align: left;
-      }
-
-      .nav-menu a {
-        padding: 8px 10px;
-        font-size: 11px;
-      }
-    }
-
-    .font-controls {
+    .controls {
       display: flex;
-      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+      flex-shrink: 0;
+    }
+    .btn {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 0.35rem 0.65rem;
+      min-height: 36px;
+      border-radius: 6px;
+      font-family: var(--font-ui);
+      font-size: 0.78rem;
+      cursor: pointer;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+      display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 8px;
-      margin: 20px 0;
-      font-family: sans-serif;
-      font-size: 13px;
-      color: #444444;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover, .btn:active {
+      background: var(--surface-hover);
+      border-color: var(--text-muted);
     }
 
-    .font-controls button {
-      padding: 6px 12px;
-      background-color: #ffffff;
-      color: #111111;
-      border: 1px solid #222222;
-      font-family: sans-serif;
-      font-size: 12px;
+    /* Cover Section */
+    .cover {
+      min-height: calc(100vh - 54px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 4rem 1.5rem 3rem;
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    .cover-img-wrap {
+      width: 100%;
+      max-width: 340px;
+      margin-bottom: 2.25rem;
+      border-radius: 6px;
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+      border: 1px solid var(--border);
+    }
+    .cover-img-wrap img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .book-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.2rem, 6vw, 3.6rem);
       font-weight: 700;
+      letter-spacing: 0.06em;
+      line-height: 1.1;
+      margin-bottom: 0.45rem;
+    }
+    .book-subtitle {
+      font-family: var(--font-body);
+      font-style: italic;
+      font-size: 1.15rem;
+      color: var(--text-muted);
+      margin-bottom: 0.9rem;
+    }
+    .book-author {
+      font-family: var(--font-ui);
+      font-size: 1.05rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.25rem;
+    }
+    .book-meta {
+      font-family: var(--font-ui);
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 1.5rem;
+    }
+    .cover-actions {
+      display: flex;
+      gap: 0.85rem;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 1rem;
+    }
+    .cta-btn {
+      display: inline-block;
+      padding: 0.7rem 1.5rem;
+      border-radius: 6px;
+      font-family: var(--font-ui);
+      font-size: 0.88rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+      touch-action: manipulation;
+      transition: all 0.2s ease;
+    }
+    .cta-primary { background: var(--text); color: var(--bg); }
+    .cta-primary:hover { opacity: 0.9; transform: translateY(-1px); }
+    .cta-secondary { border: 1px solid var(--border); color: var(--text); background: var(--surface); }
+    .cta-secondary:hover { background: var(--surface-hover); }
+
+    /* Epigraphs */
+    .epigraphs {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 3.5rem 1.5rem;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .epigraphs blockquote {
+      margin-bottom: 1.75rem;
+      padding-left: 1.25rem;
+      border-left: 2px solid var(--border);
+    }
+    .epigraphs blockquote:last-child { margin-bottom: 0; }
+    .epi-quote { font-style: italic; color: var(--text); margin-bottom: 0.35rem; }
+    .epi-author { font-family: var(--font-ui); font-size: 0.82rem; font-style: normal; color: var(--text-muted); }
+
+    /* Table of Contents / Índice */
+    .toc-section {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 4rem 1.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .toc-heading {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      letter-spacing: 0.05em;
+      text-align: center;
+      margin-bottom: 0.5rem;
+    }
+    .toc-sub {
+      text-align: center;
+      font-family: var(--font-ui);
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 2.5rem;
+    }
+    .toc-chapter {
+      margin-bottom: 2rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px dashed var(--border);
+    }
+    .toc-chapter:last-child { border-bottom: none; }
+    .toc-chapter-link {
+      display: inline-block;
+      font-family: var(--font-ui);
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text);
+      text-decoration: none;
+      margin-bottom: 0.75rem;
+    }
+    .toc-chapter-link:hover { text-decoration: underline; }
+    .toc-sub-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      padding-left: 0.25rem;
+    }
+    .toc-sub-link {
+      display: flex;
+      gap: 0.75rem;
+      align-items: baseline;
+      text-decoration: none;
+      color: var(--text-muted);
+      padding: 0.3rem 0.5rem;
+      border-radius: 5px;
+      font-size: 0.92rem;
+      line-height: 1.45;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .toc-sub-link:hover { background: var(--surface); color: var(--text); }
+    .toc-first-sentence { font-family: var(--font-body); }
+
+    /* Main Content */
+    main {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 2rem 1.5rem 5rem;
+    }
+    .part-divider {
+      text-align: center;
+      padding: 4.5rem 1rem 1.5rem;
+      margin: 2rem 0 1rem;
+      border-top: 1px solid var(--border);
+      scroll-margin-top: 72px;
+    }
+    .part-label {
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      display: block;
+      margin-bottom: 0.35rem;
+    }
+    .part-subtitle {
+      font-family: var(--font-display);
+      font-size: clamp(1.4rem, 3.5vw, 1.9rem);
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-align: center;
+    }
+    .chapter {
+      padding-top: 3.5rem;
+      margin-bottom: 3rem;
+      scroll-margin-top: 72px;
+    }
+    .chapter-header { text-align: center; margin-bottom: 2.25rem; }
+    .chapter-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.5rem, 3.8vw, 2rem);
+      letter-spacing: 0.05em;
+      font-weight: 700;
+    }
+    .chapter-rule { width: 56px; height: 1px; background: var(--border); margin: 0.9rem auto 0; }
+    main p { margin-bottom: 1.15rem; text-align: justify; hyphens: auto; }
+    main p.blue-ink { color: var(--blue-ink); font-style: italic; padding-left: 1rem; border-left: 2px solid var(--blue-ink); }
+    main p.interlude { text-align: center; color: var(--text-muted); font-style: italic; margin: 1.5rem 0; }
+    main p.fin-mark { text-align: center; font-family: var(--font-display); letter-spacing: 0.25em; font-weight: 700; margin: 3rem 0; }
+
+    /* Tables */
+    .doc-table-wrap { overflow-x: auto; margin: 1.75rem 0; }
+    .doc-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: var(--font-ui);
+      font-size: 0.86rem;
+      line-height: 1.5;
+    }
+    .doc-table th, .doc-table td {
+      border: 1px solid var(--border);
+      padding: 0.6rem 0.75rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    .doc-table th { background: var(--surface); font-weight: 600; }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 3rem 1.5rem;
+      text-align: center;
+      font-family: var(--font-ui);
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+    footer a { color: var(--text); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+
+    /* Back to top */
+    #top-btn {
+      position: fixed;
+      bottom: 1.5rem;
+      right: 1.5rem;
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
       cursor: pointer;
-      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+      z-index: 800;
+      touch-action: manipulation;
     }
+    #top-btn.visible { display: flex; }
 
-    .font-controls button:hover {
-      border-color: #149443;
-      color: #149443;
+    @media (max-width: 600px) {
+      :root { --font-size: 16.5px; }
+      .topbar { padding: 0.65rem 0.9rem; }
+      .brand span { display: none; }
+      .controls { gap: 0.35rem; }
+      .btn { padding: 0.35rem 0.55rem; min-height: 38px; }
+      main p { text-align: left; }
     }
-</style>
+  </style>
 </head>
-<body id="top">
+<body>
+  <div id="progress-bar"></div>
 
-  <nav class="nav-menu" aria-label="Navegación principal">
-    <div class="nav-menu-top">
-      <a href="frontis.html">Primera página</a>
+  <nav class="topbar">
+    <div class="brand">
+      <a href="frontis.html" target="_blank" rel="noopener">CRANK.MX-OTROS LIBROS</a>
+      <span>Bienes decomisados</span>
     </div>
-    <div class="nav-menu-books">
-        <a href="millennials-muertos.html">Millennials Muertos</a>
-      <a href="reino-animal.html">Reino Animal</a>
-      <a href="celda-diminuta.html">La celda diminuta</a>
-      <a href="bienes-decomisados.html">Bienes Decomisados</a>
-      <a href="seductor.html">El seductor asexual</a>
+    <div class="controls">
+      <a href="#indice" class="btn" style="text-decoration:none;">Índice</a>
+      <button type="button" class="btn" id="font-dec" aria-label="Reducir texto">A−</button>
+      <button type="button" class="btn" id="font-inc" aria-label="Aumentar texto">A+</button>
+      <button type="button" class="btn" id="theme-toggle" aria-label="Cambiar tema">☾</button>
     </div>
   </nav>
-    
-  <p style="text-align: center; border-top: 2px solid #000; border-bottom: 2px solid #000; padding: 15px 0; margin-top: 2em; margin-bottom: 2em;">
-    <strong style="font-size: 2em;">Bienes Decomisados</strong>
-  </p>
-  <br>
 
-	  <p style="text-align: center; font-size: 18px;"><em>Para quienes cruzan,</em></p>
-  <p style="text-align: center; font-size: 18px;"><em>y para quienes miran.</em></p>
-  <br>
+  <section class="cover" id="inicio">
+    <div class="cover-img-wrap">
+      <img src="https://crank.mx/Images/bienes.jpg" alt="Portada de Bienes decomisados — F. Laguna Correa">
+    </div>
+    <h1 class="book-title">BIENES DECOMISADOS</h1>
+    <p class="book-subtitle">Seized Property · novela corta</p>
+    <p class="book-author">F. Laguna Correa</p>
+    <p class="book-meta">Rayo Press para crank.mx · octubre de 2026</p>
+    <div class="cover-actions">
+      <a href="#1-el-iman" class="cta-btn cta-primary">Comenzar lectura</a>
+      <a href="#indice" class="cta-btn cta-secondary">Ver índice</a>
+    </div>
+  </section>
 
+  <section class="epigraphs">
+    <blockquote>
+      <p class="epi-quote">“Para quienes cruzan, y para quienes miran.”</p>
+    </blockquote>
+    <blockquote>
+      <p class="epi-quote">“Form CBP-RA-14 · Disposition of Retained Property<br>☐ Retain &nbsp;&nbsp;&nbsp; ☐ Destroy &nbsp;&nbsp;&nbsp; ☐ Return”</p>
+      <cite class="epi-author">— Formulario del Almacén de Propiedad Retenida</cite>
+    </blockquote>
+  </section>
 
- <!-- Internal Table of Contents -->
-  <div class="toc">
-    <a href="#parte-1">PRIMERA PARTE: CÉDULAS</a> 
-	<p><a href="#sec-1">1. El imán</a></p>
-	 <p><a href="#sec-2">2. Catorce guayabas</a></p>
-	 <p><a href="#sec-3">3. Una nota en tinta azul</a></p>
-	 <p><a href="#sec-4">4. El libro al revés</a></p>
-	<p><a href="#sec-5"> 5. Return</a></p>
-        <a href="#parte-2">SEGUNDA PARTE:  FUEGO DE SIMULACRO</a>
-	<p><a href="#sec-6">6. El reverso de los formularios</a></p>
-	 <p><a href="#sec-7">7. Primer relato: La señora del canasto</a></p>
-	 <p><a href="#sec-8">8. Segundo relato: El que lee los nombres</a></p>
-	 <p><a href="#sec-9">9. Tercer relato: El cubo de agua</a></p>
-	<p><a href="#sec-10">10. Cuatro días</a></p>
-     <a href="#parte-3">TERCERA PARTE: SIN FECHA</a>
-	<p><a href="#sec-11">11. Un cuaderno nuevo</a></p>
-	 <p><a href="#sec-12">12. La Casa del Migrante</a></p>
-	 <p><a href="#sec-13">13. Tomás</a></p>
-	 <p><a href="#sec-14">14. Instrucciones</a></p>
-	<p><a href="#sec-15">15. La tinta azul</a></p>
-        <a href="#parte-4">CUARTA PARTE: CUESTIONARIO</a>
-	<p><a href="#sec-16">16. La tercera casilla</a></p>
-	 <p><a href="#sec-17">17. Lo que se devuelve</a></p>
-	 <p><a href="#sec-18">18. El inspector</a></p>
-	 <p><a href="#sec-19">19. Mexicana</a></p> 
-    <br><br>
-    <!-- Uncomment these when you add the next parts -->
-    <!-- <a href="#parte-2">Segunda Parte</a> | <a href="#sec-8">VIII</a> ... -->
+  <section class="toc-section" id="indice">
+    <h2 class="toc-heading">Índice</h2>
+    <p class="toc-sub">Partes, capítulos y estaciones de la obra</p>
+    <div class="toc-chapter">
+  <a href="#primera-parte-cedulas" class="toc-chapter-link">PRIMERA PARTE: CÉDULAS</a>
+  <div class="toc-sub-list">
+    <a href="#1-el-iman" class="toc-sub-link"><span class="toc-first-sentence"><strong>1. El imán</strong> — Cédula 001</span></a>
+    <a href="#2-catorce-guayabas" class="toc-sub-link"><span class="toc-first-sentence"><strong>2. Catorce guayabas</strong> — Cédula 002</span></a>
+    <a href="#3-una-nota-en-tinta-azul" class="toc-sub-link"><span class="toc-first-sentence"><strong>3. Una nota en tinta azul</strong> — Cédula 003</span></a>
+    <a href="#4-el-libro-al-reves" class="toc-sub-link"><span class="toc-first-sentence"><strong>4. El libro al revés</strong> — Cédula 004</span></a>
+    <a href="#5-return" class="toc-sub-link"><span class="toc-first-sentence"><strong>5. Return</strong> — Cédula 005 (sin objeto)</span></a>
   </div>
-    
-  <p style="text-align: center; font-size: 24px;"><strong>Form CBP-RA-14 · Disposition of Retained Property</strong></p>
-  <p style="text-align: center; font-size: 24px;">☐  Retain        ☐  Destroy        ☐  Return</p>
-  <p style="text-align: center; font-size: 24px;"><em>—Formulario del Almacén de Propiedad Retenida</em></p>
-  <br>
-
- <p id="parte-1" style="text-align: center; font-size: 23px;"><strong>PRIMERA PARTE</strong></p>
-     <p id="parte-1" style="text-align: center; font-size: 26px;"><strong>CÉDULAS</strong></p>
-
-	<section id="sec-1">
- <p style="text-align: left; font-size: 22px;"><strong>1. El imán</strong></p>
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><strong>Cédula 001</strong></p>
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><strong>Objeto: Imán de cerámica con forma de guayaba.</strong></p>
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><strong>Procedencia: Mochila de lona, propietario varón, nombre ilegible.</strong></p>
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><strong>Disposición: <em>Retain.</em></strong></p>
-<br>
-    <p>Llevaba tres años en el Almacén sin tocar nada que no me correspondiera. Tres años de guantes de látex, formularios en triplicado y la regla de oro de Dale Hollis, mi supervisor, que repetía cada lunes con su acento de Ohio: <em>We don’t own it, we don’t keep it, we don’t read it.</em> Nada es nuestro, nada se guarda, nada se lee. Yo era buena en eso. Por eso me contrataron.</p>
-<p>El Almacén de Propiedad Retenida es un hangar sin ventanas a las afueras de Eagle Pass, Texas, pintado de un blanco sucio que al mediodía parece flotar sobre el asfalto. Todo lo que los agentes de la aduana quitan en el puente termina aquí: comida, medicinas, libros, herramientas, cosas sin nombre. Mi trabajo consiste en describir cada objeto en una cédula, como las que usan los museos, y decidir su destino marcando una de tres casillas: <em>Retain,</em> conservar como evidencia; <em>Destroy,</em> destruir; <em>Return,</em> devolver. Esa tercera casilla, en tres años, no la había marcado nunca. Nadie recuperaba nada. Los dueños ya estaban lejos, o presos, o de regreso al otro lado.</p>
-<p>Yo vivía en el otro lado. Cada mañana cruzaba a pie el Puente Internacional Número Uno de Piedras Negras a Eagle Pass, y cada tarde volvía. Era un viaje de veinte minutos, a veces de dos horas si la fila se atascaba. Al oficial de la caseta, que cambiaba cada semana pero me hacía siempre la misma pregunta, le contestaba en español para ver si alzaba la vista: <em>Citizenship?</em> Mexicana. No la alzaba nunca.</p>
-<p>La mañana en que todo empezó, una tarima de mochilas llegó a mi mesa de trabajo. Las abrí una por una. En la cuarta, entre un cepillo de dientes y un calcetín sin pareja, encontré un imán de refrigerador con forma de guayaba: verde, esmaltado, pintado a mano, con el rabito despostillado.</p>
-<p>Lo sostuve en la palma un buen rato. Un imán es el objeto más pequeño de una casa: lo que sujeta una nota contra una puerta. Quien lo había metido en esa mochila no pensaba en su utilidad. Pensaba en una cocina que había dejado atrás, con una puerta de refrigerador que de pronto se había quedado muda.</p>
-<p>Escribí <em>Retain.</em> No tenía justificación, pero tampoco la necesitaba: nadie revisaba mis casillas.</p>
-<div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #149443; font-weight: bold; text-decoration: none;">↑ Inicio</a>
-    </div>
+</div><div class="toc-chapter">
+  <a href="#segunda-parte-fuego-de-simulacro" class="toc-chapter-link">SEGUNDA PARTE: FUEGO DE SIMULACRO</a>
+  <div class="toc-sub-list">
+    <a href="#6-el-reverso-de-los-formularios" class="toc-sub-link"><span class="toc-first-sentence"><strong>6. El reverso de los formularios</strong> — Faltaban doce días para la quema.</span></a>
+    <a href="#7-primer-relato-la-senora-del-canasto" class="toc-sub-link"><span class="toc-first-sentence"><strong>7. Primer relato: La señora del canasto</strong> — Escrito en el reverso de la Cédula 002. Dirección: hacia el norte.</span></a>
+    <a href="#8-segundo-relato-el-que-lee-los-nombres" class="toc-sub-link"><span class="toc-first-sentence"><strong>8. Segundo relato: El que lee los nombres</strong> — Escrito en el reverso de la Cédula 005. Dirección: hacia el sur.</span></a>
+    <a href="#9-tercer-relato-el-cubo-de-agua" class="toc-sub-link"><span class="toc-first-sentence"><strong>9. Tercer relato: El cubo de agua</strong> — Escrito en el reverso de la Cédula 003. Dirección: hacia el norte, y de regreso.</span></a>
+    <a href="#10-cuatro-dias" class="toc-sub-link"><span class="toc-first-sentence"><strong>10. Cuatro días</strong> — Faltaban cuatro días para la quema.</span></a>
+  </div>
+</div><div class="toc-chapter">
+  <a href="#tercera-parte-sin-fecha" class="toc-chapter-link">TERCERA PARTE: SIN FECHA</a>
+  <div class="toc-sub-list">
+    <a href="#11-un-cuaderno-nuevo" class="toc-sub-link"><span class="toc-first-sentence"><strong>11. Un cuaderno nuevo</strong> — Faltan 4 días. Noche.</span></a>
+    <a href="#12-la-casa-del-migrante" class="toc-sub-link"><span class="toc-first-sentence"><strong>12. La Casa del Migrante</strong> — Faltan 3 días.</span></a>
+    <a href="#13-tomas" class="toc-sub-link"><span class="toc-first-sentence"><strong>13. Tomás</strong> — Faltan 2 días.</span></a>
+    <a href="#14-instrucciones" class="toc-sub-link"><span class="toc-first-sentence"><strong>14. Instrucciones</strong> — Falta un día. Madrugada.</span></a>
+    <a href="#15-la-tinta-azul" class="toc-sub-link"><span class="toc-first-sentence"><strong>15. La tinta azul</strong> — Falta menos de un día. Tarde.</span></a>
+  </div>
+</div><div class="toc-chapter">
+  <a href="#cuarta-parte-cuestionario" class="toc-chapter-link">CUARTA PARTE: CUESTIONARIO</a>
+  <div class="toc-sub-list">
+    <a href="#16-la-tercera-casilla" class="toc-sub-link"><span class="toc-first-sentence"><strong>16. La tercera casilla</strong> — Me quedé sola en el hangar hasta las siete de la noche. Chuy se despidió con un apretón en el hombro, sin decir nada, y Hollis…</span></a>
+    <a href="#17-lo-que-se-devuelve" class="toc-sub-link"><span class="toc-first-sentence"><strong>17. Lo que se devuelve</strong> — Isaías estaba sentado en el banco del patio de la Casa del Migrante, bajo un foco desnudo que atraía a las polillas. A su lado,…</span></a>
+    <a href="#18-el-inspector" class="toc-sub-link"><span class="toc-first-sentence"><strong>18. El inspector</strong> — CBP Inspector General, Office of Audit</span></a>
+    <a href="#19-mexicana" class="toc-sub-link"><span class="toc-first-sentence"><strong>19. Mexicana</strong> — Hollis fue suspendido esa misma tarde, con goce de sueldo, mientras se investigaba el caso. Salió del hangar con una caja de…</span></a>
+  </div>
+</div><div class="toc-chapter">
+  <a href="#zona-de-transito-transit-zone" class="toc-chapter-link">ZONA DE TRÁNSITO · Transit Zone</a>
+  <div class="toc-sub-list">
+    <a href="#nota-del-compilador" class="toc-sub-link"><span class="toc-first-sentence"><strong>NOTA DEL COMPILADOR</strong> — Este dossier reúne diez documentos que no se escribieron para estar juntos. Los ordena un criterio mínimo: cada uno termina con…</span></a>
+  </div>
+</div><div class="toc-chapter">
+  <a href="#parte-i-tierra" class="toc-chapter-link">PARTE I: TIERRA</a>
+  <div class="toc-sub-list">
+    <a href="#estacion-1-eagle-pass-texas" class="toc-sub-link"><span class="toc-first-sentence"><strong>ESTACIÓN 1 · Eagle Pass, Texas</strong> — Realismo en tercera persona</span></a>
+    <a href="#estacion-2-madrid-tanger" class="toc-sub-link"><span class="toc-first-sentence"><strong>ESTACIÓN 2 · Madrid, Tánger</strong> — Transcripción de notas de voz de WhatsApp. Traducción del compilador (darija y francés al español)</span></a>
+    <a href="#estacion-3-fnideq-y-ceuta" class="toc-sub-link"><span class="toc-first-sentence"><strong>ESTACIÓN 3 · Fnideq y Ceuta</strong> — Atestado de la Guardia Civil, con “observaciones del instructor”</span></a>
+    <a href="#estacion-4-melilla" class="toc-sub-link"><span class="toc-first-sentence"><strong>ESTACIÓN 4 · Melilla</strong> — Monólogo interior en presente</span></a>
+  </div>
+</div><div class="toc-chapter">
+  <a href="#parte-ii-calle" class="toc-chapter-link">PARTE II: CALLE</a>
+  <div class="toc-sub-list">
+    <a href="#estacion-5-marsella" class="toc-sub-link"><span class="toc-first-sentence"><strong>ESTACIÓN 5 · Marsella</strong> — Chat de Telegram. Traducción del compilador (francés al español)</span></a>
+    <a href="#estacion-6-clichy-sous-bois-paris" class="toc-sub-link"><span class="toc-first-sentence"><strong>ESTACIÓN 6 · Clichy-sous-Bois, París</strong> — Cuaderno de una joven que escribe versos. Traducción del compilador</span></a>
+    <a href="#estacion-7-leicester-reino-unido" class="toc-sub-link"><span class="toc-first-sentence"><strong>ESTACIÓN 7 · Leicester, Reino Unido</strong> — Bitácora de un repartidor. Los pedidos hacen de capítulos</span></a>
+  </div>
+</div><div class="toc-chapter">
+  <a href="#parte-iii-puerta" class="toc-chapter-link">PARTE III: PUERTA</a>
+  <div class="toc-sub-list">
+    <a href="#estacion-8-rabat" class="toc-sub-link"><span class="toc-first-sentence"><strong>ESTACIÓN 8 · Rabat</strong> — Cuaderno de prácticas de un estudiante, con notas al pie</span></a>
+    <a href="#estacion-9-el-deposito-de-peticiones" class="toc-sub-link"><span class="toc-first-sentence"><strong>ESTACIÓN 9 · El depósito de peticiones</strong> — Acta de registro, con tres casillas de disposición</span></a>
+    <a href="#estacion-10-eagle-pass" class="toc-sub-link"><span class="toc-first-sentence"><strong>ESTACIÓN 10 · Eagle Pass</strong> — Coda en tercera persona. El dossier</span></a>
+    <a href="#apendice" class="toc-sub-link"><span class="toc-first-sentence"><strong>APÉNDICE</strong> — CRONOLOGÍA DEL COMPILADOR</span></a>
+  </div>
+</div>
   </section>
-  <br>
-	  <section id="sec-2">
-		 <p style="text-align: left; font-size: 22px;"><strong>2. Catorce guayabas</strong></p>
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><strong>Cédula 002</strong></p>
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><strong>Objeto: Guayabas frescas, catorce piezas, en bolsa de papel.</strong></p>
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><strong>Procedencia: Vehículo particular, carril 3, conductora de unos sesenta años.</strong></p>
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><strong>Disposición: <em>Destroy (Agricultural hold).</em></strong></p>  
-<br>
-		<p>Esa misma tarde pasó por la mesa otra guayaba, o más bien catorce. La coincidencia me hizo sonreír, pero la sonrisa no duró mucho.</p>
-<p>Una guayaba puede traer una larva, y una larva puede arruinar una cosecha, y por eso el Estado prefiere quemar la fruta antes que arriesgarse. El incinerador está detrás del hangar y huele, los días de mucha carga, a mermelada quemada.</p>
-<p>—Ay, mija, no te claves —dijo Chuy Treviño, mi compañero de turno, que había nacido en Eagle Pass y hablaba los dos idiomas como los pájaros, sin darse cuenta de que tienen dos alas—. <em>That goes straight to the incinerator,</em> no pasa por el refri.</p>
-<p>Esperé a que se alejara. Luego salí al estacionamiento, me senté en la defensa de mi coche y me comí una guayaba entera, con todo y semillas, mirando la pared blanca del hangar. La señora, según el reporte, las llevaba para su hermana enferma, del lado de acá. Creo que no hay nada más antiguo que llevarle fruta a una enferma. La guayaba estaba tibia por el sol y sabía a ácido y a miel al mismo tiempo, y por primera vez desde mi llegada a Texas me supo a casa.</p>
-<p>En el formulario, junto a la casilla <em>Destroy,</em> escribí a lápiz una sola palabra: Parcial.</p>
-<p>Cuando volví a entrar, Hollis estaba parado en medio del pasillo con una hoja en la mano.</p>
-<p><em>—Listen up, everybody. End-of-quarter purge is in two weeks.</em> Todo lo marcado <em>Destroy</em> se quema el veintiuno de octubre, y todo lo marcado Retain se va en camión a San Antonio. Lo que no esté clasificado para entonces, se clasifica solo. Entiendo que algunos de ustedes se encariñan con las cosas. <em>Don’t.</em></p>
-<p>Me miró un segundo de más al decir eso. Fingí que revisaba mi lista.</p>
-<div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #149443; font-weight: bold; text-decoration: none;">↑ Inicio</a>
-    </div>
-  </section>
-  <br>
-	  <section id="sec-3">
 
-		 <p style="text-align: left; font-size: 22px;"><strong>3. Una nota en tinta azul</strong></p>
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><strong>Cédula 003</strong></p>
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><strong>Objeto:  Cartuchos calibre .223, cuatrocientas piezas, ocultos dentro de dos bocinas de estéreo.</strong></p>
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><strong>Procedencia:  Camioneta Silverado, carril de salida <em>(southbound).</em></strong></p>
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><strong>Disposición: <em>Retain</em> (evidencia federal).</strong></p>    
-<br>
-<p>Con los días entendí algo que ninguna capacitación mencionaba. La frontera es asimétrica. Hacia el norte, el Estado confisca lo que alimenta, cura o consuela: frutas, medicinas, libros, imanes. Hacia el sur casi nunca revisa, y cuando lo hace confisca lo que mata. En mis años en el Almacén me había formado una convicción incómoda: pasaban más balas al sur de las que se retenían, y pasaban con tanta naturalidad que a veces pensaba que la verdadera aduana no estaba en el puente sino en la costumbre de mirar hacia otro lado.</p>
-<p>Aquella camioneta llegó un jueves. Cuando abrimos las bocinas, Chuy silbó bajito.</p>
-<p><em>—Those aren’t speakers, those are</em> un discurso.</p>
-<p>Contamos los cartuchos de uno en uno sobre una mesa de acero, bajo un foco fluorescente que zumbaba como una abeja atrapada en un vaso. Yo anotaba. Recordé sin querer un cuento que mi madre había escrito hacía años, sobre un niño que apuntaba una pistola heredada hacia un edificio de cristales y el edificio ni se enteraba. Mi madre escribía cuentos mientras mi padre, dueño de una cervecería de pueblo, miraba la calle desde la ventana. Ella decía que alguien tenía que hacer algo con tanto silencio.</p>
-<p>Terminé el reporte a las seis. Al archivar la hoja noté que, en el margen inferior, alguien había escrito a mano con tinta azul:</p>
-		  <br>
-<p><em>No hagas todavía la comparación. No sabes quién carga las balas ni quién las recibe.</em></p>
-		  <br>
-<p>La leí tres veces. Era una letra pequeña, inclinada, de persona que escribe mucho. Yo uso siempre bolígrafo negro. En el Almacén todos usamos negro: es la regla.</p>
-<p>Fui con Hollis y le pregunté quién más tenía acceso a la mesa tres.</p>
-<p><em>Just you,</em>— Eulalia. —Ni siquiera levantó la vista de su computadora—. <em>And God, if He’s got clearance.</em></p>
-<div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #149443; font-weight: bold; text-decoration: none;">↑ Inicio</a>
-    </div>
-  </section>
-  <br>
-	  <section id="sec-4">
+  <main>
+    <div id="primera-parte-cedulas" class="part-divider">
+  <span class="part-label">PRIMERA PARTE</span>
+  <p class="part-subtitle">CÉDULAS</p>
+</div>
+<section id="1-el-iman" class="chapter">
+  <header class="chapter-header">
+    <h2 class="chapter-title">1. El imán</h2>
+    <div class="chapter-rule"></div>
+  </header>
+  <p><strong>Cédula 001</strong></p>
+  <p><strong>Objeto:</strong> Imán de cerámica con forma de guayaba.</p>
+  <p><strong>Procedencia:</strong> Mochila de lona, propietario varón, nombre ilegible.</p>
+  <p><strong>Disposición:</strong> <em>Retain.</em></p>
+  <p>Llevaba tres años en el Almacén sin tocar nada que no me correspondiera. Tres años de guantes de látex, formularios en triplicado y la regla de oro de Dale Hollis, mi supervisor, que repetía cada lunes con su acento de Ohio: <em>We don’t own it, we don’t keep it, we don’t read it.</em> Nada es nuestro, nada se guarda, nada se lee. Yo era buena en eso. Por eso me contrataron.</p>
+  <p>El Almacén de Propiedad Retenida es un hangar sin ventanas a las afueras de Eagle Pass, Texas, pintado de un blanco sucio que al mediodía parece flotar sobre el asfalto. Todo lo que los agentes de la aduana quitan en el puente termina aquí: comida, medicinas, libros, herramientas, cosas sin nombre. Mi trabajo consiste en describir cada objeto en una cédula, como las que usan los museos, y decidir su destino marcando una de tres casillas: <em>Retain</em>, conservar como evidencia; <em>Destroy</em>, destruir; <em>Return</em>, devolver. Esa tercera casilla, en tres años, no la había marcado nunca. Nadie recuperaba nada. Los dueños ya estaban lejos, o presos, o de regreso al otro lado.</p>
+  <p>Yo vivía en el otro lado. Cada mañana cruzaba a pie el Puente Internacional Número Uno de Piedras Negras a Eagle Pass, y cada tarde volvía. Era un viaje de veinte minutos, a veces de dos horas si la fila se atascaba. Al oficial de la caseta, que cambiaba cada semana pero me hacía siempre la misma pregunta, le contestaba en español para ver si alzaba la vista: <em>Citizenship?</em> <em>Mexicana.</em> No la alzaba nunca.</p>
+  <p>La mañana en que todo empezó, una tarima de mochilas llegó a mi mesa de trabajo. Las abrí una por una. En la cuarta, entre un cepillo de dientes y un calcetín sin pareja, encontré un imán de refrigerador con forma de guayaba: verde, esmaltado, pintado a mano, con el rabito despostillado.</p>
+  <p>Lo sostuve en la palma un buen rato. Un imán es el objeto más pequeño de una casa: lo que sujeta una nota contra una puerta. Quien lo había metido en esa mochila no pensaba en su utilidad. Pensaba en una cocina que había dejado atrás, con una puerta de refrigerador que de pronto se había quedado muda.</p>
+  <p>Escribí <em>Retain</em>. No tenía justificación, pero tampoco la necesitaba: nadie revisaba mis casillas.</p>
+</section>
+<section id="2-catorce-guayabas" class="chapter">
+  <header class="chapter-header">
+    <h2 class="chapter-title">2. Catorce guayabas</h2>
+    <div class="chapter-rule"></div>
+  </header>
+  <p><strong>Cédula 002</strong></p>
+  <p><strong>Objeto:</strong> Guayabas frescas, catorce piezas, en bolsa de papel.</p>
+  <p><strong>Procedencia:</strong> Vehículo particular, carril 3, conductora de unos sesenta años.</p>
+  <p><strong>Disposición:</strong> <em>Destroy</em> (Agricultural hold).</p>
+  <p>Esa misma tarde pasó por la mesa otra guayaba, o más bien catorce. La coincidencia me hizo sonreír, pero la sonrisa no duró mucho.</p>
+  <p>Una guayaba puede traer una larva, y una larva puede arruinar una cosecha, y por eso el Estado prefiere quemar la fruta antes que arriesgarse. El incinerador está detrás del hangar y huele, los días de mucha carga, a mermelada quemada.</p>
+  <p>—Ay, mija, no te claves —dijo Chuy Treviño, mi compañero de turno, que había nacido en Eagle Pass y hablaba los dos idiomas como los pájaros, sin darse cuenta de que tienen dos alas—. <em>That goes straight to the incinerator</em>, no pasa por el refri.</p>
+  <p>Esperé a que se alejara. Luego salí al estacionamiento, me senté en la defensa de mi coche y me comí una guayaba entera, con todo y semillas, mirando la pared blanca del hangar. La señora, según el reporte, las llevaba para su hermana enferma, del lado de acá. Creo que no hay nada más antiguo que llevarle fruta a una enferma. La guayaba estaba tibia por el sol y sabía a ácido y a miel al mismo tiempo, y por primera vez desde mi llegada a Texas me supo a casa.</p>
+  <p>En el formulario, junto a la casilla <em>Destroy</em>, escribí a lápiz una sola palabra: <em>Parcial.</em></p>
+  <p>Cuando volví a entrar, Hollis estaba parado en medio del pasillo con una hoja en la mano.</p>
+  <p>—<em>Listen up, everybody</em>. <em>End-of-quarter purge is in two weeks</em>. Todo lo marcado <em>Destroy</em> se quema el veintiuno de octubre, y todo lo marcado <em>Retain</em> se va en camión a San Antonio. Lo que no esté clasificado para entonces, se clasifica solo. Entiendo que algunos de ustedes se encariñan con las cosas.<em> Don’t.</em></p>
+  <p>Me miró un segundo de más al decir eso. Fingí que revisaba mi lista.</p>
+</section>
+<section id="3-una-nota-en-tinta-azul" class="chapter">
+  <header class="chapter-header">
+    <h2 class="chapter-title">3. Una nota en tinta azul</h2>
+    <div class="chapter-rule"></div>
+  </header>
+  <p><strong>Cédula 003</strong></p>
+  <p><strong>Objeto:</strong> Cartuchos calibre .223, cuatrocientas piezas, ocultos dentro de dos bocinas de estéreo.</p>
+  <p><strong>Procedencia:</strong> Camioneta Silverado, carril de salida (southbound).</p>
+  <p><strong>Disposición:</strong> <em>Retain</em> (evidencia federal).</p>
+  <p>Con los días entendí algo que ninguna capacitación mencionaba. La frontera es asimétrica. Hacia el norte, el Estado confisca lo que alimenta, cura o consuela: frutas, medicinas, libros, imanes. Hacia el sur casi nunca revisa, y cuando lo hace confisca lo que mata. En mis años en el Almacén me había formado una convicción incómoda: pasaban más balas al sur de las que se retenían, y pasaban con tanta naturalidad que a veces pensaba que la verdadera aduana no estaba en el puente sino en la costumbre de mirar hacia otro lado.</p>
+  <p>Aquella camioneta llegó un jueves. Cuando abrimos las bocinas, Chuy silbó bajito.</p>
+  <p>—<em>Those aren’t speakers, those are </em>un discurso<em>.</em></p>
+  <p>Contamos los cartuchos de uno en uno sobre una mesa de acero, bajo un foco fluorescente que zumbaba como una abeja atrapada en un vaso. Yo anotaba. Recordé sin querer un cuento que mi madre había escrito hacía años, sobre un niño que apuntaba una pistola heredada hacia un edificio de cristales y el edificio ni se enteraba. Mi madre escribía cuentos mientras mi padre, dueño de una cervecería de pueblo, miraba la calle desde la ventana. Ella decía que alguien tenía que hacer algo con tanto silencio.</p>
+  <p>Terminé el reporte a las seis. Al archivar la hoja noté que, en el margen inferior, alguien había escrito a mano con tinta azul:</p>
+  <p>No hagas todavía la comparación. No sabes quién carga las balas ni quién las recibe.</p>
+  <p>La leí tres veces. Era una letra pequeña, inclinada, de persona que escribe mucho. Yo uso siempre bolígrafo negro. En el Almacén todos usamos negro: es la regla.</p>
+  <p>Fui con Hollis y le pregunté quién más tenía acceso a la mesa tres.</p>
+  <p>—<em>Just you,</em> Eulalia. —Ni siquiera levantó la vista de su computadora—. <em>And God, if He’s got clearance</em>.</p>
+</section>
+<section id="4-el-libro-al-reves" class="chapter">
+  <header class="chapter-header">
+    <h2 class="chapter-title">4. El libro al revés</h2>
+    <div class="chapter-rule"></div>
+  </header>
+  <p><strong>Cédula 004</strong></p>
+  <p><strong>Objeto:</strong> Libro de bolsillo, <em>Cambio de piel</em>, de Carlos Fuentes, con anotaciones.</p>
+  <p><strong>Procedencia:</strong> La misma mochila de la Cédula 001.</p>
+  <p><strong>Disposición:</strong> <em>Retain</em> (Flagged: possible route map).</p>
+  <p>El agente que retuvo la mochila había visto en los márgenes del libro flechas, números y trazos, y concluyó que eran coordenadas de contrabando. En su reporte puso: <em>Handwritten annotations consistent with smuggling routes.</em> Me tomó casi un día entero descifrar los números. No eran rutas. Eran conteos de páginas: el dueño había leído el libro de atrás hacia adelante y, al terminar cada fragmento, anotaba cuántas hojas le faltaban para llegar al principio.</p>
+  <p>Yo conocía esa costumbre. La heredé de mi madre, que decía que el final de un libro es lo único que no te puede traicionar, porque ya sabes lo peor. Yo leo todos los libros así, desde la última página.</p>
+  <p>La última página del libro tenía una línea subrayada dos veces: <em>Adiós, dragona. Y no olvides a tu cuate.</em></p>
+  <p>Entre las hojas había un cuaderno de espiral, delgado, de hojas rayadas. Ningún inventario lo mencionaba. Lo abrí por la última página, como siempre hago, y ahí, en la contraportada, escrita en tinta azul y con la misma letra inclinada de la nota de la mesa tres, había una frase:</p>
+  <p>Esta vez empieza por el principio. Sé que no es tu costumbre.</p>
+  <p>Me quedé inmóvil, con los guantes puestos. El fluorescente zumbaba. Chuy, a lo lejos, cantaba una canción de Selena en voz baja. Por un instante pensé en llamar a Hollis y entregarle el cuaderno, que era lo que correspondía: <em>we don’t read it</em>. Pero alguien sabía algo sobre mí. Alguien conocía mi costumbre de leer desde el final.</p>
+  <p>Anoté el número de la cédula en una bolsa de evidencia vacía y me guardé el cuaderno bajo la blusa.</p>
+</section>
+<section id="5-return" class="chapter">
+  <header class="chapter-header">
+    <h2 class="chapter-title">5. Return</h2>
+    <div class="chapter-rule"></div>
+  </header>
+  <p><strong>Cédula 005 (sin objeto)</strong></p>
+  <p>Esa tarde regresé a pie. Me gusta cruzar el puente al caer la luz, cuando el río es un animal ancho, color café con leche, que ni siquiera se molesta en parecer frontera. A la mitad hay una raya pintada en el piso. Uno la pisa y ya está en otro país, con otro idioma en la boca.</p>
+  <p>Del lado mexicano, a unos metros de la salida, vi una fila de hombres y mujeres recién entregados por la patrulla fronteriza. Eran los deportados del día. Una empleada del módulo de repatriación, con un chaleco azul, entregaba a cada uno sus pertenencias en una bolsa de plástico transparente. Cada bolsa era un museo mínimo: un cinturón sin hebilla, una <em>Biblia</em> con las tapas dobladas, un cargador de teléfono sin teléfono, una medalla de la Virgen.</p>
+  <p>Entonces entendí algo que tres años de trabajo no me habían enseñado. La tercera casilla, <em>Return</em>, no estaba vacía en el mundo: estaba en la otra orilla del río. En Eagle Pass se retenía y se destruía. En Piedras Negras se devolvía, y lo que se devolvía casi nunca era lo que la persona había perdido.</p>
+  <p>Al final de la fila, un hombre de unos treinta años recibió su bolsa y la apretó contra el pecho. No alcancé a ver qué contenía. Solo distinguí, entre el plástico arrugado, un destello de color verde.</p>
+  <p>Me quedé mirándolo hasta que se perdió entre la gente. Luego caminé a mi casa, una planta baja de dos cuartos junto a las vías, me serví un vaso de agua, puse el cuaderno sobre la mesa de la cocina, bajo el foco amarillo, y por primera vez en mi vida abrí un libro por la primera página.</p>
+  <p>La primera línea decía, sin ceremonia:</p>
+  <p>19 de junio. Las clases son las mismas, más metodologías, más teorías.</p>
+  <p>Respiré hondo. Afuera, del otro lado de la ventana, el tren de carga pasaba despacio rumbo al norte, con su pitido largo, interminable, de animal que no sabe adónde va.</p>
+  <p>Leí hasta que amaneció.</p>
+</section>
+<div id="segunda-parte-fuego-de-simulacro" class="part-divider">
+  <span class="part-label">SEGUNDA PARTE</span>
+  <p class="part-subtitle">FUEGO DE SIMULACRO</p>
+</div>
+<section id="6-el-reverso-de-los-formularios" class="chapter">
+  <header class="chapter-header">
+    <h2 class="chapter-title">6. El reverso de los formularios</h2>
+    <div class="chapter-rule"></div>
+  </header>
+  <p>Faltaban doce días para la quema.</p>
+  <p>Yo había leído el cuaderno una sola vez, de punta a punta, y no me atrevía a volver a abrirlo. Prefería pensar en él como se piensa en una casa donde uno entró de noche sin permiso: sabía que adentro había alguien, pero no quería encender las luces. Lo guardé en el cajón de los trapos, bajo la estufa. Mi madre habría dicho que lo escondí en el único lugar de una cocina donde nadie busca nada.</p>
+  <p>Lo que sí empecé a hacer, sin explicármelo, fue escribir. Escribía en el reverso de los formularios CBP-RA-14 que me sobraban al final del turno, con el bolígrafo negro de la regla, sentada en el estacionamiento. Mi madre hacía lo mismo en la cervecería, en el reverso de las notas de consumo, mientras mi padre servía caguamas sin hablar. Las historias que le salían a ella tenían siempre un hombre mirando por una ventana. Las mías tenían, desde el principio, un puente.</p>
+  <p>No las escribí en el orden en que ocurren sino en el orden en que me dolían. Cada una nació pegada a un objeto de la mesa: las guayabas, la bolsa transparente del módulo, los cartuchos de la Silverado. Al terminar cada una doblaba la hoja en cuatro y la metía en mi mochila, entre un sándwich y el pasaporte, como si fuera una pertenencia más que alguien tuviera que cruzar.</p>
+</section>
+<section id="7-primer-relato-la-senora-del-canasto" class="chapter">
+  <header class="chapter-header">
+    <h2 class="chapter-title">7. Primer relato: La señora del canasto</h2>
+    <div class="chapter-rule"></div>
+  </header>
+  <p><em>Escrito en el reverso de la Cédula 002. Dirección: hacia el norte.</em></p>
+  <p>Doña Chayo vendía tacos de canasta a la entrada del puente, del lado mexicano, desde hacía treinta y un años. Se plantaba a las cinco de la mañana con su silla de plástico, su canasto forrado de mantas y una hielera donde guardaba los refrescos. A las ocho ya había vendido la mitad y podía permitirse mirar.</p>
+  <p>Mirar era su verdadero oficio. Había visto pasar por esa acera a vendedores de chicles, taxistas, estudiantes con uniforme de la escuela de Eagle Pass, abuelas con bolsas de despensa, hombres con trajes de domingo que iban a firmar papeles, y miles de personas con los ojos puestos en un punto que nadie más veía. Con el tiempo había desarrollado una teoría que no le contaba a nadie: sabía, solo con verlos, quiénes iban a cruzar y quiénes iban a regresar.</p>
+  <p>Los que iban a cruzar preguntaban el precio del taco. Los que iban a regresar no preguntaban nada y se quedaban mirando el cielo, como si ya estuvieran de vuelta.</p>
+  <p>Aquella mañana de octubre llegó una mujer joven con un niño de siete años, los dos vestidos con ropa demasiado limpia. Se sentaron en la banqueta frente al canasto sin decir palabra. El niño miraba las manos de Doña Chayo moverse entre las tortillas. La mujer miraba un papel arrugado con un número escrito a lápiz, el número de un teléfono que, según le habían dicho en Tegucigalpa, la esperaba del otro lado.</p>
+  <p>—¿Cuánto cuesta? —preguntó al fin, en un español de acento suave, casi cantado.</p>
+  <p>Doña Chayo sonrió por dentro. <em>Va a cruzar.</em></p>
+  <p>—Para usted y el niño, nada, mija. Hoy es cumpleaños de mi marido, que en paz descanse, y a los vivos nos toca convidar.</p>
+  <p>Mentía. Su marido había muerto en agosto y su cumpleaños era en marzo. Pero la mujer aceptó los tacos con las dos manos y se los comió despacio, cuidando que el niño terminara primero. Doña Chayo notó que la mujer guardó el papel envolvente en el bolsillo, doblado con cuidado, como si no quisiera dejar rastro ni siquiera de la basura.</p>
+  <p>—Se llama Kevin —dijo la mujer de pronto, señalando al niño—. Yo, Marisela.</p>
+  <p>Doña Chayo les deseó suerte. No les preguntó adónde iban, porque nunca preguntaba, y porque en treinta y un años había aprendido que los destinos se vuelven más frágiles cuando se pronuncian.</p>
+  <p>Los vio caminar hacia la caseta, de la mano, el niño dos pasos adelantado y la mujer un poco rezagada, mirando hacia atrás una vez, solo una. Los vio entrar al pasillo de rejas. Los vio perderse detrás de un mostrador.</p>
+  <p>Esperó. Como siempre, esperó a ver si volvían. Pasó una hora, luego otra, y el sol subió sobre la hielera. Chayo atendió a dos taxistas, a una niña que compró un refresco de naranja, a un hombre que preguntó por un baño. Hacia las once y media, mientras lavaba el canasto, escuchó el pitido del torniquete y alzó la vista.</p>
+  <p>Eran ellos. Estaban del otro lado de la barrera de vidrio, del lado de Texas, con una pulsera de plástico en la muñeca y un oficial que los guiaba con la mano abierta. Alcanzó a ver cómo el niño le tiraba a su madre de la manga y le señalaba, a lo lejos, un letrero con un pato de caricatura.</p>
+  <p>Doña Chayo se sentó en la silla de plástico y se quedó un rato sin hacer nada, con el trapo entre las manos.</p>
+  <p>Su teoría, esa mañana, había fallado. Ella había visto en Marisela a alguien que cruzaría, y había cruzado. Pero no era eso lo que la tenía sentada. Era haberse dado cuenta de que, por primera vez en treinta y un años, había deseado equivocarse, y no había sabido en qué dirección.</p>
+</section>
+<section id="8-segundo-relato-el-que-lee-los-nombres" class="chapter">
+  <header class="chapter-header">
+    <h2 class="chapter-title">8. Segundo relato: El que lee los nombres</h2>
+    <div class="chapter-rule"></div>
+  </header>
+  <p><em>Escrito en el reverso de la Cédula 005. Dirección: hacia el sur.</em></p>
+  <p>Rocío Garza llevaba veintiséis años en el módulo de repatriación de Piedras Negras, y la única regla que se había impuesto, entre los reglamentos de la oficina, era esta: pronunciar bien los nombres.</p>
+  <p>Los agentes de la patrulla fronteriza leían las listas en inglés y deformaban todo. <em>Ro-ber-toe Sa-la-zar.</em> Convertían a un hombre en un sonido. Rocío esperaba a que la fila avanzara, tomaba la hoja y repetía el nombre en voz alta, despacio, con las vocales abiertas, como quien devuelve algo que se rompió en el camino: <em>Roberto Salazar Mendoza.</em></p>
+  <p>Aquella tarde la fila era corta, doce personas, y el hombre al que Rocío leyó el nombre tardó en levantar la mano. Tenía cuarenta y un años, hombros anchos de albañil, las palmas agrietadas, y llevaba un uniforme de trabajo de una empresa de techos de San Antonio. En la espalda, bordado con hilo amarillo: <em>Beto.</em></p>
+  <p>—Aquí —dijo—. Here. Quiero decir, aquí.</p>
+  <p>Le entregó su bolsa transparente. Contenía una cartera sin dinero, un cinturón, las llaves de una camioneta que ya no existía, y un papel doblado. Beto lo desdobló allí mismo. Era un dibujo a crayón: una casa de cuatro ventanas, un sol con anteojos, y cuatro figuras tomadas de la mano. Arriba, en letra de niña, decía: <em>Papi, mami, yo y Duke.</em></p>
+  <p>—Mi hija —dijo Beto, aunque nadie le había preguntado—. Tiene nueve. Es de allá. Es americana.</p>
+  <p>Rocío asintió. Había aprendido que la mejor respuesta a esa frase era un silencio con la cabeza inclinada.</p>
+  <p>Beto había llegado a Texas a los diecinueve. Veintidós años de techos bajo el sol: tejas, brea, clavos, escaleras. Dos veces lo habían multado por una luz trasera. A la tercera le abrieron un proceso con una orden que le leyeron en inglés mientras él, que sabía hablar el español solo de cocina (el de su abuela, el de sus tías), repetía <em>yes, sir</em> sin comprender del todo la palabra <em>deportation.</em></p>
+  <p>—¿Y ahora qué hago? —le preguntó a Rocío—. No tengo a nadie aquí. Me fui de Zacatecas a los cuatro años. No me acuerdo ni de la casa.</p>
+  <p>—Hay un albergue a dos cuadras. Dan cena y cama por tres noches.</p>
+  <p>—No me quiero ir muy lejos. Puedo… ¿puedo quedarme un rato en el puente?</p>
+  <p>Rocío miró el reloj. Las reglas lo prohibían. Pero tenía veintiséis años de contravenir, en silencio, las reglas que no tenían sentido.</p>
+  <p>—Hasta la raya —dijo—. Nada más hasta la raya.</p>
+  <p>Lo acompañó. Caminaron juntos por la banqueta, rumbo al centro del puente, hasta la línea blanca que dividía los dos países. Beto se quedó parado justo antes de pisarla, con la bolsa transparente apretada contra el pecho. Del otro lado, a trescientos metros, se veían las banderas de Eagle Pass, un McDonald’s, un Walmart, la silueta de un tráiler que avanzaba despacio.</p>
+  <p>—Es lo más cerca que he estado —murmuró—. Y no se parece a casa. Se parece a un anuncio.</p>
+  <p>Rocío no supo qué contestar. Se quedó a su lado un rato, mirando también hacia el norte, hasta que el sol empezó a ponerse y la sombra del puente se alargó sobre el río.</p>
+  <p>Al volver al módulo escribió su nombre en el registro de salidas. Roberto Salazar Mendoza. Lo escribió completo, con los dos apellidos, aunque la hoja solo exigía uno.</p>
+  <p>[Nota al margen, tinta azul:]<em> </em>Cuando alguien venga a preguntarte por el imán, no le mientas dos veces. Una mentira se perdona. Dos ya son una cédula.</p>
+  <p>La leí en el estacionamiento, bajo el sol, con el corazón golpeándome la garganta. No estaba pegada ni engrapada a nada. Estaba escrita en el reverso del formulario que acababa de terminar, el segundo relato, el que aún no había doblado. Alguien había leído mi letra mientras yo la escribía.</p>
+</section>
+<section id="9-tercer-relato-el-cubo-de-agua" class="chapter">
+  <header class="chapter-header">
+    <h2 class="chapter-title">9. Tercer relato: El cubo de agua</h2>
+    <div class="chapter-rule"></div>
+  </header>
+  <p><em>Escrito en el reverso de la Cédula 003. Dirección: hacia el norte, y de regreso.</em></p>
+  <p>Lyle Bannister tenía sesenta y ocho años y un rancho de ochocientas hectáreas que terminaban en el río. Su padre lo había comprado en 1961. Su abuela había enterrado a un marido en la loma que daba al agua. Él había aprendido a nadar en el mismo tramo donde ahora, casi todas las noches, veía luces de linterna cruzar de un lado a otro.</p>
+  <p>Tenía opiniones sobre eso, y las repetía en la tienda de alimentos del pueblo: que la ley es la ley, que no se puede dejar pasar a todo el mundo, que a su rancho le habían cortado las cercas tres veces. Eran opiniones sinceras. Pero había otra parte de él que nadie conocía, y que se activaba siempre después de las once, cuando apagaba la televisión.</p>
+  <p>Aquella noche escuchó ladrar al perro. Salió al porche con la linterna y vio, a lo lejos, entre los carrizos, una sombra que avanzaba despacio con una mochila al hombro. Era un muchacho, de quince o dieciséis años, empapado hasta el pecho. Lyle se quedó quieto. Tenía el teléfono en el bolsillo y el número del sheriff en la memoria. Desde el sur, a unos kilómetros, le llegó el eco de una ráfaga: tres, cuatro disparos secos, como alguien tosiendo en la oscuridad. Eso pasaba seguido. Y nadie en el pueblo hablaba de eso.</p>
+  <p>El muchacho no lo vio. Se detuvo junto a la cerca, miró a ambos lados y se tumbó entre las hierbas a esperar, con la respiración agitada y el rostro vuelto hacia las estrellas.</p>
+  <p>Lyle entró a la casa. Llenó un cubo con agua fresca de la llave y lo sacó por la puerta trasera, caminando despacio, como un hombre que no está haciendo nada. Lo dejó junto al poste de la cerca, a diez metros del chico, y volvió a entrar sin mirar atrás. Se sirvió un café. Se dijo a sí mismo que no había hecho nada. Se lo repitió hasta quedarse dormido en el sillón.</p>
+  <p>A la mañana siguiente salió temprano. El cubo estaba vacío, volteado de lado. El muchacho se había ido. Pero en el barro de la orilla, bajo la luz rasante del amanecer, Lyle vio algo que lo hizo agacharse a mirar con más atención: dos juegos de huellas que subían hacia el norte, uno grande y otro más pequeño, y un tercer juego, solo, que bajaba de regreso hacia el agua.</p>
+  <p>Alguien había vuelto. Alguien, después de cruzar, había dado media vuelta y se había metido de nuevo al río, hacia México, quizá para recoger a alguien que se había quedado atrás.</p>
+  <p>Lyle se quedó un buen rato acuclillado. Pensó en su padre, que había cruzado ese mismo río en sentido contrario en 1944 para ir a comprar ganado, sin que nadie le pidiera papeles. Pensó en su abuela enterrando a su marido en la loma. Pensó en la palabra <em>frontera</em> y notó, con una incomodidad nueva, que cada vez que la decía en voz alta sonaba menos a algo que existía y más a algo que se hacía, noche tras noche, con los pies.</p>
+  <p>Recogió el cubo, lo enjuagó y lo volvió a llenar de agua. Lo puso de nuevo junto al poste.</p>
+</section>
+<section id="10-cuatro-dias" class="chapter">
+  <header class="chapter-header">
+    <h2 class="chapter-title">10. Cuatro días</h2>
+    <div class="chapter-rule"></div>
+  </header>
+  <p>Faltaban cuatro días para la quema.</p>
+  <p>Chuy me alcanzó en el pasillo de las estanterías, a media mañana, con el aire de quien trae una noticia que no sabe si es buena.</p>
+  <p>—Hay un tipo en la reja. Dice que busca una mochila.</p>
+  <p>—Nosotros no devolvemos mochilas —dije por reflejo, como quien repite una oración.</p>
+  <p>—Ya sé, mija. Pero este no se quiere ir. Lleva dos horas ahí parado.</p>
+  <p>Salí al estacionamiento con el chaleco puesto y la tarjeta de identificación colgando del cuello. Hacía un calor brutal. Del otro lado de la reja de alambre, de pie sobre la grava, había un hombre de unos treinta años, con camiseta gris, pantalones de mezclilla y los zapatos cubiertos de polvo. Lo reconocí enseguida. Era el de la fila de los deportados, el que apretaba la bolsa de plástico contra el pecho.</p>
+  <p>—Buenos días —dijo, en el tono de quien lleva horas ensayando la frase—. Perdone la molestia. Me llamo Isaías. Estoy buscando a mi hermano.</p>
+  <p>—Aquí no manejamos personas —respondí—. Solo propiedades.</p>
+  <p>—Ya sé. Pero mi hermano iba con una mochila de lona. Lo vi por última vez hace cinco meses, en Reynosa, cuando a mí me regresaron la primera vez. Me escribió que iba a intentar cruzar por aquí. Yo lo intenté en septiembre y la semana pasada me regresaron otra vez. Y lo único que él llevaba que me pueda dar una señal es esto.</p>
+  <p>Metió la mano en la bolsa transparente y sacó un pequeño objeto verde, esmaltado, brillante bajo el sol.</p>
+  <p>Era un imán de cerámica con forma de guayaba.</p>
+  <p>Sentí un frío extraño en las manos. Era idéntico al que estaba sobre mi mesa de trabajo, solo que el rabito de este no estaba despostillado.</p>
+  <p>—Nuestra mamá los compraba de dos en dos —explicó Isaías—. Uno para cada hijo, para que no nos peleáramos. Cuando yo me fui al norte me llevé el de mi hermano, y él se quedó con el mío. Fue una promesa: el día que nos reencontráramos, cada uno le devolvería al otro el que le tocaba.</p>
+  <p>Hubo un silencio largo. A mi espalda, desde el hangar, llegaba la canción de Selena que Chuy tarareaba con la puerta entreabierta.</p>
+  <p>—¿Usted ha visto una mochila así? —preguntó.</p>
+  <p>Era la primera mentira. Salió de mí tan fácil, tan natural, que me asustó:</p>
+  <p>—Déjeme revisar. Vuelva mañana.</p>
+  <p>Isaías asintió y me dio las gracias dos veces. Se alejó despacio por el camino de grava, con la bolsa transparente colgando de la mano como una linterna apagada.</p>
+  <p>Regresé al almacén. Me detuve frente a mi mesa de trabajo. Ahí estaba, sobre un paño blanco, el imán despostillado de la Cédula 001, con la casilla <em>Retain</em> marcada de mi puño y letra.</p>
+  <p>Era el único objeto del hangar que había marcado sin saber por qué. Ahora sabía por qué. Y sabía, con esa claridad incómoda que sigue a una mentira, lo que decía la tercera casilla del formulario: <em>Return.</em></p>
+</section>
+<div id="tercera-parte-sin-fecha" class="part-divider">
+  <span class="part-label">TERCERA PARTE</span>
+  <p class="part-subtitle">SIN FECHA</p>
+</div>
+<p class="interlude"><em>Convenciones tipográficas de esta parte:</em> las entradas de Eulalia aparecen en texto normal, encabezadas por los días que faltan para la quema. Las páginas del cuaderno aparecen en cursiva y en bloque, con una nota sobre la mano que las escribió.</p>
+<section id="11-un-cuaderno-nuevo" class="chapter">
+  <header class="chapter-header">
+    <h2 class="chapter-title">11. Un cuaderno nuevo</h2>
+    <div class="chapter-rule"></div>
+  </header>
+  <p><strong>Faltan 4 días. Noche.</strong></p>
+  <p>Compré un cuaderno de espiral en el Walmart de Eagle Pass, de esos de pasta azul con la tabla del seis en la contraportada. Ya no podía seguir escribiendo en el reverso de los formularios, ahora que sabía que alguien los leía. Escribo en este, pues, con la puerta cerrada y el foco amarillo, y le escribo a usted, quien sea que firme con tinta azul.</p>
+  <p>No sé cómo llamarlo. En mi cabeza ya le digo el Curador, porque es lo que hace: elige qué se deja en el margen, qué se subraya, qué se pone junto a qué. Si alguna vez lo conozco, le voy a preguntar con qué derecho.</p>
+  <p>Hoy mentí por primera vez. Un hombre llamado Isaías vino a preguntar por una mochila y yo le dije que volviera mañana, cuando sé perfectamente dónde está la mochila, qué contiene y cuánto pesa. Lo hice sin pensar. Me asusta lo fácil que fue. Mi madre decía que la mentira es como un cajón: uno empieza por guardar una cosa pequeña y cuando se da cuenta ya no cierra.</p>
+  <p>Esta noche voy a leer el cuaderno otra vez, con lápiz en la mano, hoja por hoja y en orden, como usted me pidió. Mañana le cuento qué hice con eso.</p>
+  <p><strong>Del cuaderno encontrado (primera mano: lápiz, letra apretada y nerviosa, de alguien que se fue sin avisar)</strong></p>
+  <p>20 de junio. Les dije a mis padres que me iba a estudiar a Monterrey. Mi madre sonrió como si le hubiera dado un regalo. Mi padre me dio dinero sin mirarme, que es su manera de decir que me quiere. Mentí con tal naturalidad que me avergoncé de lo poco que me avergoncé.</p>
+  <p>Dicen que la mentira tiene patas cortas. La mía, al menos, camina rápido: ya voy en un autobús que rueda por el desierto hacia un lugar donde nadie sabe mi nombre.</p>
+  <p>Aún no sé si estoy huyendo de algo o corriendo hacia algo. Desde un autobús las dos cosas se ven igual: la misma ventana, el mismo polvo.</p>
+</section>
+<section id="12-la-casa-del-migrante" class="chapter">
+  <header class="chapter-header">
+    <h2 class="chapter-title">12. La Casa del Migrante</h2>
+    <div class="chapter-rule"></div>
+  </header>
+  <p><strong>Faltan 3 días.</strong></p>
+  <p>Fui a buscar a Isaías al albergue de Piedras Negras, donde pasa las noches desde que lo deportaron. Se llama Casa del Migrante y queda en un edificio de dos pisos con un jardín seco, cerca de las vías. Un letrero pintado a mano en la entrada dice: <em>Aquí nadie pregunta de dónde vienes, solo si ya comiste.</em></p>
+  <p>La hermana Lupe, una monja pequeña de lentes gruesos y andar de gorrión, me llevó al patio. Isaías estaba sentado en un banco, lavando a mano una camisa en una cubeta.</p>
+  <p>—Usted es la del “almacén” —dijo sin sorpresa.</p>
+  <p>—Soy Eulalia.</p>
+  <p>—¿Encontró la mochila?</p>
+  <p>Me quedé callada. A mi lado, la hermana Lupe fingió interesarse en una maceta. Isaías tenía una forma de mirar que me recordaba a mi padre: no exigía nada, solo esperaba, y la espera pesaba más que cualquier pregunta.</p>
+  <p>—Todavía no la encuentro —dije por fin. Era mi segunda mentira, y esta vez sentí cómo se me enfriaban las manos—. Pero necesito saber cómo es su hermano. Tomás, ¿verdad? Descríbamelo.</p>
+  <p>Se enjugó las manos en el pantalón.</p>
+  <p>—Flaco. Pelo chino. Mide como uno setenta. Le falta un diente aquí —se señaló el colmillo—. Siempre ha leído mucho. Cuando éramos niños se escondía en la azotea a leer libros que se robaba de la biblioteca. Mi mamá lo regañaba, pero él decía: <em>es que quiero saber cómo terminan.</em></p>
+  <p>—¿Cómo terminan?</p>
+  <p>—Sí. Los leía desde el final. Decía que así uno no se lleva sorpresas.</p>
+  <p>Me quedé inmóvil. Del otro lado del patio, alguien tendía sábanas blancas bajo el sol y el viento las hacía golpear como velas.</p>
+  <p>—Mi hermano está vivo, ¿verdad? —preguntó Isaías sin cambiar la voz.</p>
+  <p>—No sé —dije, y esta vez fue verdad.</p>
+  <p>Esa noche, al volver a mi casa, abrí de nuevo el cuaderno.</p>
+  <p><strong>Del cuaderno encontrado (primera mano, lápiz)</strong></p>
+  <p>3 de julio. Hoy vi la fila del consulado. Una hilera de gente con carpetas bajo el brazo, todos vestidos como para una boda o un funeral. Un hombre me contó que a todos les hacen quitarse la ropa frente a un médico y les preguntan si han cometido delitos. No sé qué me da más miedo: el médico o la fila.</p>
+  <p>Siempre pensé que la humillación era un accidente de la vida. Hoy entendí que, en algunos lugares, es un trámite.</p>
+  <p>Mañana trataré de acercarme a la frontera. Si alguien encuentra este cuaderno, que lo termine. Yo ya no puedo con las últimas hojas.</p>
+  <p>Que alguien lo termine. Por favor.</p>
+  <p>Debajo de esas líneas, con otra letra, de trazo más firme y redondo, alguien había escrito en la misma página, en diagonal, con el mismo lápiz:</p>
+  <p><strong>Segunda mano, lápiz, letra redonda</strong></p>
+  <p>Lo termino yo.</p>
+</section>
+<section id="13-tomas" class="chapter">
+  <header class="chapter-header">
+    <h2 class="chapter-title">13. Tomás</h2>
+    <div class="chapter-rule"></div>
+  </header>
+  <p><strong>Faltan 2 días.</strong></p>
+  <p>No he dormido. Releí con calma la mitad del cuaderno que corresponde a la segunda mano, y entendí por qué el Curador quiso que la leyera en orden. No es un diario, o no solo eso: es un relevo. Alguien escribió hasta donde pudo, dejó el cuaderno en un lugar donde otro lo encontraría y ese otro siguió, sin cambiar de página ni de lápiz. Es una frontera hecha de papel.</p>
+  <p>La segunda mano pertenece a Tomás. Lo sé porque se presenta en la tercera página, con la franqueza de quien no ha tenido nunca tiempo de ser sutil.</p>
+  <p><strong>Del cuaderno encontrado (segunda mano: lápiz, letra redonda y clara)</strong></p>
+  <p>Me llamo Tomás Aguilar. Tengo veintiocho años. Soy de Zitácuaro, Michoacán, donde el aire huele a guayaba en octubre. Me encontré este cuaderno en el albergue de Reynosa, dentro de un libro de Carlos Fuentes que alguien dejó en la repisa del comedor. Faltaban muchas hojas al final, así que decidí no empezar uno nuevo. Pensé: si alguien ya hizo parte del camino, ¿por qué iba yo a hacerlo desde cero?</p>
+  <p>El que escribió esto leía los libros desde el final, lo dice en la página 31. Yo empecé a hacerlo también, por respeto. Es raro, pero funciona: cuando sabes cómo termina todo, puedes quedarte tranquilo con el principio de la historia.</p>
+  <p>Mi hermano Isaías se fue hace nueve años a Texas a trabajar en techos. Yo me quedé con mi mamá hasta que murió, en marzo. Antes de morir me pidió que nos reuniéramos. Nos dio a cada uno un imán de guayaba, de los que compraba de dos en dos en el mercado, para que no peleáramos. Isaías se llevó el mío y yo me quedé con el suyo, o al revés. Esa fue la promesa: que el día que nos viéramos, cada uno devolvería el que le tocaba.</p>
+  <p>Por eso voy al norte. No es el dinero ni el sueño americano. Es que prometí algo y me da pena no cumplirlo.</p>
+  <p>Hoy estuve mucho rato mirando el río. Es más angosto de lo que pensé. Pero el agua tiene una calma rara, como la de un animal grande que sabe que no necesita apurarse.</p>
+  <p>Es difícil describir lo que me pasó al leerlo. Tuve la sensación de haberme equivocado de historia: yo creía estar siguiendo el rastro de un hombre misterioso, y encontré a alguien que se disculpa por la ambición más pequeña que he oído en mi vida. Quería cumplir una promesa a su hermano.</p>
+  <p>Hace dos semanas tenía en mi mesa un imán despostillado que solo era un objeto. Hoy es una prueba de que alguien, en un lugar donde todo se quema, intentó que una promesa sobreviviera.</p>
+</section>
+<section id="14-instrucciones" class="chapter">
+  <header class="chapter-header">
+    <h2 class="chapter-title">14. Instrucciones</h2>
+    <div class="chapter-rule"></div>
+  </header>
+  <p><strong>Falta un día. Madrugada.</strong></p>
+  <p>Leí la última entrada a las cuatro de la mañana. Está escrita con prisa. Se nota en la inclinación de las letras.</p>
+  <p><strong>Del cuaderno encontrado (segunda mano, lápiz, última página escrita)</strong></p>
+  <p>13 de septiembre. Mañana cruzo por Eagle Pass, de noche, con un grupo de cinco. Un hombre del albergue nos dijo que el río está bajo y que se puede pasar a pie por la parte más ancha. No tengo mucho miedo. Tengo, más bien, una idea.</p>
+  <p>Sé que a veces la migra le quita las cosas a la gente. Lo vi en Reynosa: les quitan las mochilas, los libros, los rosarios. Todo se va a un lugar al que le llaman “almacén”. No sé cómo es, pero imagino que alguien trabaja ahí. Alguien que abre las mochilas, que lee las etiquetas, que decide qué hacer con lo que encuentra.</p>
+  <p>Quiero hablarle a esa persona.</p>
+  <p>Si me detienen, esto se queda con mis cosas. No sé quién eres, pero te pido un favor. Dentro de la mochila hay un imán con forma de guayaba. Por favor, mándaselo a mi hermano Isaías Aguilar, que está o va a estar en la Casa del Migrante de Piedras Negras. Dile que este es el suyo y que el mío lo trae él. Dile que cumplí.</p>
+  <p>Y si eres tú quien decide qué se destruye y qué no: no lo destruyas. Marca la casilla que sea más difícil.</p>
+  <p>Gracias. Y si no lees esto, perdón por haberte hablado.</p>
+  <p>Cerré el cuaderno con tanta suavidad como si pudiera romperse. Pensé en lo que significa escribir una carta a una persona que no existe todavía, a un cargo, a una función de una máquina. Tomás había apostado a que alguien, en el interior de un hangar blanco, todavía sabía leer.</p>
+  <p>Estuve a punto de llorar. No lo hice, pero me quedé con las manos abiertas sobre la mesa, como quien acaba de recibir un objeto muy pesado y no sabe en qué lugar dejarlo.</p>
+  <p>Esa mañana, camino al puente, ya tenía decidido qué iba a hacer con la casilla.</p>
+</section>
+<section id="15-la-tinta-azul" class="chapter">
+  <header class="chapter-header">
+    <h2 class="chapter-title">15. La tinta azul</h2>
+    <div class="chapter-rule"></div>
+  </header>
+  <p><strong>Falta menos de un día. Tarde.</strong></p>
+  <p>Hollis no estaba en su oficina. Lo busqué en el comedor, en el estacionamiento, en el baño. Chuy, con la boca llena de un sándwich de jamón, señaló con el pulgar hacia el fondo del hangar.</p>
+  <p>—Fue para allá. Creo que a lo suyo.</p>
+  <p>—¿A qué suyo?</p>
+  <p>Chuy tragó. Por primera vez en tres años, lo vi dudar antes de contestar.</p>
+  <p>—Mija, a lo mejor ya es tiempo de que lo veas.</p>
+  <p>Al fondo del hangar había una puerta metálica que siempre había creído un cuarto de máquinas. La puerta tenía un letrero descolorido: <em>Annex B — Authorized Personnel.</em> La empujé. No tenía llave.</p>
+  <p>Adentro, bajo una hilera de focos amarillos, había estanterías de madera, una detrás de otra, como en una biblioteca de pueblo. En cada estante, objetos. Cientos de objetos, quizá cuatrocientos o más: rosarios, zapatos de niño, una trompeta, una muñeca sin brazo, un violín, juegos de llaves, frascos de mole, una colección de monedas, una guitarra con las cuerdas rotas. Cada uno tenía una tarjeta blanca atada con un hilo, y en cada tarjeta, escrito con tinta azul y letra pequeña e inclinada, una descripción.</p>
+  <p>En medio de la sala, de espaldas a mí, estaba Dale Hollis con un trapo en la mano, limpiando con cuidado el polvo de una guitarra.</p>
+  <p>—Pensé que tardarías más —dijo sin volverse—. <em>You usually read from the end. It should’ve taken you till Friday.</em></p>
+  <p>—Era usted.</p>
+  <p>—Mi título oficial es Property Custodian Two. —Se giró por fin. Parecía más viejo que de costumbre, o quizá es que nunca lo había visto sin la expresión de aburrimiento perfecto—. Pero si prefieres lo del Curador, no me ofendo. Suena mejor.</p>
+  <p>Recorrí la sala con la mirada. Había objetos en vitrinas improvisadas, ordenados por tamaño, no por origen. Era un museo clandestino, un archivo de lo que el Estado le había quitado a la gente y él se había negado a quemar.</p>
+  <p>—Once años —dijo—. Cuando me divorcié, mi esposa se quedó con la casa, el perro y mis discos. Yo me quedé con la lista de lo que había perdido. Un día, en mi segundo año aquí, tenía que marcar <em>Destroy</em> sobre un osito de peluche. Un oso de trapo, remendado cinco veces. No pude. Lo escondí en mi casillero. Después vino un rosario, después un par de zapatos. Nunca decidí hacer esto. Se fue acumulando, como se acumula el polvo.</p>
+  <p>—¿Y las notas en mis formularios?</p>
+  <p>Se rascó la nuca.</p>
+  <p>—Leí tus cuentos. Los del reverso de las hojas. Rocío Garza, la que pronuncia bien los nombres. Nadie pronuncia bien los nombres, Eulalia. Yo llevo veinte años en Texas y todavía no sé decir <em>Guadalupe</em> sin que suene a <em>Gwada-loop</em>. —Hizo una pausa—. Quise que supieras que alguien te leía. Que no estabas escribiendo para un incinerador.</p>
+  <p>—Me asustó.</p>
+  <p>—Lo sé. Perdón.</p>
+  <p>Se limpió las manos en el pantalón. Yo seguía parada junto a la puerta, con el cuaderno de Tomás apretado contra el pecho.</p>
+  <p>—El cuaderno estaba en la mochila —dije—. Usted lo vio antes que yo.</p>
+  <p>—La noche antes de que la tarima llegara a tu mesa. Los <em>Retain</em> pasan primero por mí, por el registro. Lo leí entero. No pude hacer nada con él, porque lo que entra a mi lista nunca sale. Pero se me ocurrió que si alguien más lo leía, alguien que supiera de promesas…</p>
+  <p>—Y lo de Isaías.</p>
+  <p>—Ese hombre vino tres veces a la reja antes de que tú le hablaras. Las tres le dije lo que dice el reglamento: <em>we don’t return anything.</em> Por eso te escribí la nota. No quería que tú también le dijeras que no.</p>
+  <p>Sacó del bolsillo de la camisa un papel doblado en cuatro y me lo ofreció.</p>
+  <p>—Mañana a las ocho viene un inspector de Washington. Auditoría de fin de trimestre. Lo hacen cada dos años y esta vez, por mala suerte o por buena, nos tocó. Va a revisar los registros de <em>Destroy</em> contra el incinerador. Si ve que hay objetos que figuran como quemados y siguen en estantes, me despiden y me abren un expediente. A ti también, si firmaste.</p>
+  <p>—Yo no firmé nada de esto.</p>
+  <p>—Todavía no. —Sonrió con tristeza—. Pero hay una casilla que sigues sin marcar, Eulalia. Si quieres devolver ese imán, tiene que ser esta noche, con tu firma completa y tu número de empleada. Mañana el sistema se congela para la auditoría. Lo que no esté devuelto a las ocho se queda como esté.</p>
+  <p>El papel que me tendía era el formulario CBP-RA-14, tres copias, con la casilla <em>Return</em> sin marcar y, al pie, una línea para el nombre.</p>
+  <p>—No te voy a pedir que lo hagas —dijo—. No es mi lugar. Pero llevo once años esperando a alguien a quien no tuviera que pedírselo.</p>
+  <p>Tomé el formulario. El papel estaba tibio, como si hubiera pasado mucho tiempo en su bolsillo. Afuera, a través de la pared de lámina, se oía el motor del incinerador calentándose para el día siguiente.</p>
+</section>
+<div id="cuarta-parte-cuestionario" class="part-divider">
+  <span class="part-label">CUARTA PARTE</span>
+  <p class="part-subtitle">CUESTIONARIO</p>
+</div>
+<section id="16-la-tercera-casilla" class="chapter">
+  <header class="chapter-header">
+    <h2 class="chapter-title">16. La tercera casilla</h2>
+    <div class="chapter-rule"></div>
+  </header>
+  <p>Me quedé sola en el hangar hasta las siete de la noche. Chuy se despidió con un apretón en el hombro, sin decir nada, y Hollis desapareció tras la puerta del Annex B con la dignidad de un hombre que acaba de confesar un crimen y no sabe si lo van a perdonar o a ascender.</p>
+  <p>Saqué el imán de su paño blanco. Lo sostuve contra la luz del foco fluorescente, y el esmalte verde devolvió un reflejo líquido, casi comestible. Después tomé el formulario CBP-RA-14 y, con el bolígrafo negro de la regla, hice lo que no había hecho nunca en tres años. Taché <em>Retain</em>. Taché también el <em>Destroy</em> que alguien había pre-marcado a lápiz en una esquina, por si acaso. Y en la tercera casilla, la que casi nadie en el mundo había marcado, dibujé una cruz tan firme que perforó el papel.</p>
+  <p><em>Return.</em></p>
+  <p>En la línea de abajo, donde pedía <em>Name and Employee ID</em>, escribí mi nombre completo, Eulalia Tronco Ibarra, y mi número. No dudé. La mano me temblaba menos que cuando firmé el contrato de renta de mi casa.</p>
+  <p>Guardé el imán en mi mochila, entre el pasaporte y el cuaderno de Tomás, y dejé las dos primeras copias del formulario en el expediente. La tercera copia, la rosa, la doblé en cuatro y la llevé conmigo. Era mi recibo. Si alguna vez alguien dudaba de que el Almacén había devuelto algo, ahí estaba el papel.</p>
+  <p>Crucé el puente a las ocho y diez, con el sol ya caído y los faroles encendidos. En la caseta, el oficial de turno era un hombre nuevo, flaco, con anteojos.</p>
+  <p>—<em>Citizenship?</em></p>
+  <p>—Mexicana.</p>
+  <p>Esperé la mirada de siempre, la que no sube. El oficial apenas movió la cabeza y me indicó con la mano que pasara.</p>
+</section>
+<section id="17-lo-que-se-devuelve" class="chapter">
+  <header class="chapter-header">
+    <h2 class="chapter-title">17. Lo que se devuelve</h2>
+    <div class="chapter-rule"></div>
+  </header>
+  <p>Isaías estaba sentado en el banco del patio de la Casa del Migrante, bajo un foco desnudo que atraía a las polillas. A su lado, la hermana Lupe repasaba un rosario con los labios, medio dormida.</p>
+  <p>Me detuve a un par de metros. Me sentí ridícula: una mujer adulta, con credencial de una aduana extranjera, llegando de noche a un albergue con las manos metidas en los bolsillos de la chamarra.</p>
+  <p>—Isaías —dije—. Le mentí dos veces.</p>
+  <p>No contestó. Levantó la cara y esperó, como mi padre. La espera era un arte que algunos hombres dominan sin haberlo estudiado.</p>
+  <p>—La mochila de su hermano está en nuestro almacén. La encontré hace dos semanas. Le dije que no la había visto porque me dio miedo. Pero hoy sí puedo devolverle algo.</p>
+  <p>Saqué el imán de la mochila. Isaías lo miró sin tocarlo, como quien teme que el objeto se esfume si lo acerca demasiado.</p>
+  <p>—Tiene el rabito despostillado —murmuró.</p>
+  <p>—Sí.</p>
+  <p>—Se le cayó cuando éramos niños. Yo lo tiré al piso, jugando. Mi mamá no me regañó. Dijo que así se iba a reconocer.</p>
+  <p>Lo tomó con las dos manos, y por primera vez lo vi llorar. No hizo ruido. Las lágrimas le bajaron por las mejillas con la naturalidad de quien hace mucho tiempo que las trae pendientes.</p>
+  <p>Le entregué el cuaderno de Tomás, abierto en la última página escrita. Lo leyó despacio, moviendo apenas los labios. Cuando llegó a la frase <em>Dile que cumplí</em>, cerró los ojos y se llevó el imán al pecho. Sacó de su bolsa transparente el otro, el suyo, y los puso juntos sobre el banco, uno al lado del otro, como si por fin estuvieran en una misma cocina.</p>
+  <p>—Mi mamá los compraba de dos en dos —dijo—. Para que no nos peleáramos.</p>
+  <p>—Mi mamá me decía que la salsa necesita amor —contesté, sin saber por qué.</p>
+  <p>La hermana Lupe, que ya no dormía, se persignó y se levantó en silencio. Regresó con una libreta pequeña y dos plumas.</p>
+  <p>—Hay que levantar un acta —dijo con su vocecita de gorrión—. Cuando alguien devuelve algo, se firma. Así nadie puede decir después que no pasó.</p>
+  <p>Me pidió el recibo rosa del formulario. Lo desdobló bajo el foco y escribió debajo de mi firma: <em>Recibido en la Casa del Migrante, Piedras Negras, Coahuila, el 20 de octubre.</em> Isaías firmó con letra de albañil, grande y lenta: <em>Isaías Aguilar.</em> Yo firmé de nuevo. La hermana Lupe, de testigo, puso su nombre en cursiva.</p>
+  <p>Eran las primeras firmas de un <em>Return</em> que yo había visto en mi vida. En el papel rosa, con las tres rúbricas, el formulario tenía por fin el aspecto de un documento verdadero.</p>
+  <p>—Mañana viene un inspector —le dije a Isaías—. Voy a tener que explicar esto.</p>
+  <p>—¿Se va a meter en problemas?</p>
+  <p>—Probablemente.</p>
+  <p>—¿Por un imán?</p>
+  <p>—Por una promesa —respondí—. Que no era mía.</p>
+</section>
+<section id="18-el-inspector" class="chapter">
+  <header class="chapter-header">
+    <h2 class="chapter-title">18. El inspector</h2>
+    <div class="chapter-rule"></div>
+  </header>
+  <p><strong>CBP Inspector General, Office of Audit</strong></p>
+  <p><strong>Entrevista de rutina, 21 de octubre, 8:03 a.m.</strong></p>
+  <p><strong>Sala de juntas B, Almacén de Propiedad Retenida, Eagle Pass</strong></p>
+  <p>La inspectora se llamaba Marguerite Alvarado-Whitfield. Rondaba los cincuenta, traía el pelo canoso corto y un traje gris perfectamente planchado, y hablaba inglés con el ritmo pausado de quien lo ha aprendido primero en español. Se sentó frente a mí en una mesa de formica, con una libreta amarilla, una grabadora digital y un folder con mi nombre.</p>
+  <p>Hollis estaba afuera. Lo vi por la ventana de la sala, en el pasillo, con las manos en los bolsillos y los hombros caídos. Chuy, a su lado, tenía la expresión de quien ha rezado toda la noche.</p>
+  <p>—Señora Tronco —dijo la inspectora en un español limpio, casi sin acento—, esto no es un interrogatorio. Es una entrevista de procedimiento. Pero como todo lo que se dice aquí va al expediente, voy a hacerle las preguntas en el orden que marca el formulario. Puede responder en inglés o en español, como le resulte más cómodo.</p>
+  <p>—Prefiero el español.</p>
+  <p>—Entonces empecemos.</p>
+  <p>Pulsó un botón. Una luz roja se encendió en la grabadora.</p>
+  <p>—<em>Question one. Have you ever removed property from the facility without authorization?</em> ¿Ha sacado alguna vez propiedad del almacén sin autorización?</p>
+  <p>Me quedé mirando mis manos sobre la formica. Pensé en el cuaderno de espiral. Pensé en el imán. Pensé en que mi madre decía que la mentira es un cajón.</p>
+  <p>—Sí —dije.</p>
+  <p>La inspectora no escribió nada. Alzó una ceja apenas.</p>
+  <p>—<em>Question two. Have you ever altered the disposition of retained property?</em> ¿Ha alterado alguna vez la disposición de la propiedad retenida?</p>
+  <p>—Sí. Tres veces. Una guayaba, un imán y un cuaderno.</p>
+  <p>—<em>Question three. Have you ever falsified an official record?</em></p>
+  <p>—No.</p>
+  <p>—<em>Question four. Have you ever knowingly provided false information to a member of the public regarding retained property?</em> ¿Ha dado alguna vez información falsa a un particular acerca de propiedad retenida?</p>
+  <p>—Sí. Dos veces. A un hombre llamado Isaías Aguilar. Le dije que no encontraba la mochila de su hermano. Después le dije que todavía no la encontraba.</p>
+  <p>—<em>And did you correct those statements?</em></p>
+  <p>—Anoche.</p>
+  <p>La inspectora tomó una pluma y escribió unas líneas con letra rápida. Luego consultó el folder.</p>
+  <p>—<em>Question five. Did you, on the night of October 20, complete a Form CBP-RA-14 marking the disposition as Return?</em></p>
+  <p>—Sí.</p>
+  <p>—<em>Question six. Do you understand that no Return disposition has been recorded at this facility in the past eleven years?</em> ¿Entiende que en los últimos once años no se ha registrado en este almacén ninguna disposición de devolución?</p>
+  <p>Tardé en responder. La pregunta tenía un filo que no esperaba. Once años. El mismo tiempo que Hollis llevaba guardando objetos en el Annex B. La inspectora no estaba preguntándome por mí.</p>
+  <p>—Lo entiendo ahora —dije.</p>
+  <p>—<em>Question seven. Is there anything in this facility that you believe has been improperly retained, destroyed, or concealed?</em></p>
+  <p>Fue el momento en que dejé de oír el zumbido del aire acondicionado. Del otro lado de la ventana, Hollis había levantado la cabeza. Nuestros ojos se encontraron un segundo, no más.</p>
+  <p>Pensé en las cuatrocientas tarjetas azules. En el osito de trapo remendado cinco veces. En la guitarra sin cuerdas. En la regla de oro, <em>we don’t read it</em>, que había organizado mi vida durante tres años. Pensé en lo que la inspectora quería oír y en lo que yo era capaz de decir sin traicionar a nadie.</p>
+  <p>—Sí —respondí—. Hay un cuarto al fondo del hangar. Se llama Annex B.</p>
+  <p>La inspectora dejó la pluma sobre la libreta.</p>
+  <p>—Señora Tronco —dijo en voz baja—. ¿Usted sabe lo que acaba de hacer?</p>
+  <p>—Sí. Y quiero que conste que quien lo organizó no se llevó nada para sí mismo. Está todo etiquetado. Tiene nombre, fecha y descripción. Cada objeto.</p>
+  <p>—<em>Question </em><em>eight</em><em>.</em> —Se detuvo, sin mirar el formulario esta vez—. <em>Do you regret returning the magnet?</em> ¿Se arrepiente de haber devuelto el imán?</p>
+  <p>La palabra <em>arrepiente</em> quedó flotando entre las dos, en el aire frío de la sala.</p>
+  <p>—No.</p>
+  <p>—<em>Do you regret telling me about the annex?</em></p>
+  <p>—Tampoco.</p>
+  <p>—<em>Is there anything you would like to add to the record?</em></p>
+  <p>Pensé en Doña Chayo, en Rocío Garza, en Lyle y su cubo de agua. Pensé en los tres relatos que había escrito en el reverso de los formularios y en que quizá alguien, algún día, los leería. Pensé en el recibo rosa con tres firmas, que tenía doblado en el bolsillo de la chamarra.</p>
+  <p>Lo saqué y lo coloqué sobre la formica, a la vista de la inspectora.</p>
+  <p>—Esto —dije—. Para que conste que la tercera casilla sí se puede marcar. Que se marcó. Y que alguien firmó de recibido.</p>
+  <p>La inspectora tomó el papel con delicadeza, como quien levanta un animal herido. Lo leyó entero, línea por línea, incluyendo la firma en cursiva de la hermana Lupe. Cuando terminó, lo dejó junto a su libreta y apagó el grabador.</p>
+  <p>—Esto es irregular —dijo—. Es una devolución sin autorización previa, firmada fuera del recinto, con un testigo religioso, y en un formulario que debió pasar por tres filtros. —Se quedó callada un momento—. Y es la primera disposición <em>Return</em> completa y correctamente documentada que veo en este almacén en toda mi carrera.</p>
+  <p>Se quitó los lentes y se frotó los ojos.</p>
+  <p>—Hay una cosa que no está en el cuestionario, señora Tronco, y que le debo. Tomás Aguilar, veintiocho años, nacido en Zitácuaro, fue procesado en el puente de Eagle Pass la madrugada del 14 de septiembre. Fue transferido, no puedo decir adónde. Pero está en el sistema. —Hizo una pausa—. Una persona que está en el sistema puede ser encontrada por un abogado. Dígale a su hermano que empiece por ahí.</p>
+  <p>Sentí que algo se aflojaba en mi pecho, como un nudo que alguien desata sin prisa.</p>
+  <p>—Gracias —dije.</p>
+  <p>—No me dé las gracias. Todavía no sé qué voy a hacer con el Annex B. —Se puso de pie y recogió su folder—. Pero le aseguro una cosa: esta mañana, nadie va a encender el incinerador.</p>
+</section>
+<section id="19-mexicana" class="chapter">
+  <header class="chapter-header">
+    <h2 class="chapter-title">19. Mexicana</h2>
+    <div class="chapter-rule"></div>
+  </header>
+  <p>Hollis fue suspendido esa misma tarde, con goce de sueldo, mientras se investigaba el caso. Salió del hangar con una caja de cartón bajo el brazo, donde llevaba un termo, la foto de un perro y la guitarra sin cuerdas, que la inspectora le permitió llevarse en calidad de préstamo. Pasó junto a mí en el estacionamiento y, sin detenerse, preguntó:</p>
+  <p>—<em>The third box. How did it feel?</em></p>
+  <p>—Pesa menos que las otras dos —dije.</p>
+  <p>—<em>That’s what I figured.</em></p>
+  <p>Sonrió con tristeza y se subió a su camioneta.</p>
+  <p>A mí me dieron licencia por tiempo indeterminado. Chuy me acompañó hasta la reja, con la gorra en la mano.</p>
+  <p>—Mija, don’t worry. Lo peor que pueden hacer es mandarte de vuelta a México.</p>
+  <p>—Ya vivo en México, Chuy.</p>
+  <p>—<em>Exactly.</em> Qué castigo tan pendejo.</p>
+  <p>Nos reímos los dos, y por un momento el estacionamiento pareció un lugar donde la gente podía reírse.</p>
+  <p>Caminé hacia el puente. La luz de la tarde caía sobre el río como un aceite espeso. A mitad del trayecto, justo antes de pisar la raya, saqué el cuaderno de Tomás de la mochila. Estaba lleno hasta la penúltima hoja. La última, la de la contraportada, tenía aún la nota en tinta azul de Hollis y, debajo, la letra de Tomás: <em>Lo termino yo.</em></p>
+  <p>Me senté en el borde de la acera, con el tráfico pasando a un metro de mis rodillas, y con el bolígrafo negro de la regla escribí debajo de las dos letras anteriores, en mi propia letra, que no era ni apretada ni redonda ni inclinada, sino algo intermedio, como la de quien ha leído tanto que ya no sabe cuál es la suya:</p>
+  <p><strong>Tercera mano, bolígrafo negro</strong></p>
+  <p>21 de octubre. Hoy se devolvió algo. No fue mucho: un imán de cerámica, un rabito despostillado. Pero se devolvió.</p>
+  <p>Si encuentras este cuaderno, ya no estás solo en él. Éramos tres antes de mí: un estudiante que se fue sin avisar, un hombre que quiso cumplir una promesa, un burócrata que no pudo quemar un osito. Con la mía, cuatro manos.</p>
+  <p>No sé cómo termina esto. Pero sé por dónde se empieza: por devolver lo que se puede, firmando con el propio nombre.</p>
+  <p>Lo seguimos entre todos, juntos.</p>
+  <p>Cerré el cuaderno. Me levanté. Pisé la raya pintada en el piso del puente.</p>
+  <p>Del lado de México, la fila de deportados avanzaba despacio hacia el módulo de repatriación. Una empleada de chaleco azul entregaba las bolsas transparentes. Entre los rostros cansados, al fondo, creí ver unos hombros anchos de albañil, una camisa con un nombre bordado en hilo amarillo. Pero era otro, claro. Siempre es otro. Lo vi de todos modos, y por un momento eso fue suficiente.</p>
+  <p>Al día siguiente, cuando crucé por la caseta para ir a la oficina de personal a firmar mi licencia, el oficial de turno, un hombre mayor de bigote cano, me hizo la pregunta de siempre:</p>
+  <p>—<em>Citizenship?</em></p>
+  <p>—Mexicana.</p>
+  <p>Esta vez alzó los ojos. Me miró una fracción de segundo, y asintió, como si por fin le hubiera dado la respuesta que esperaba desde hacía años.</p>
+</section>
+<div id="zona-de-transito-transit-zone" class="part-divider">
+  <span class="part-label">SEGUNDA PARTE</span>
+  <p class="part-subtitle">ZONA DE TRÁNSITO</p>
+</div>
+<p class="interlude"><em>Transit Zone</em></p>
+<p class="interlude"><em>Para quienes preguntan,</em></p>
+<p class="interlude"><em>y para quienes contestan.</em></p>
+<p class="interlude"><strong>Citizenship?</strong></p>
+<p class="interlude"><strong>Nationalité ?</strong></p>
+<p class="interlude"><strong>¿Nacionalidad?</strong></p>
+<p class="interlude"><strong>Jinsiya?</strong></p>
+<p class="interlude"><em>—La misma pregunta, en cuatro puertas diferentes</em></p>
+<section id="nota-del-compilador" class="chapter">
+  <header class="chapter-header">
+    <h2 class="chapter-title">NOTA DEL COMPILADOR</h2>
+    <div class="chapter-rule"></div>
+  </header>
+  <p><em>Este dossier reúne diez documentos que no se escribieron para estar juntos. Los ordena un criterio mínimo: cada uno termina con un encuentro sin importancia que entrega al siguiente.</em></p>
+  <p><em>Se han traducido del árabe marroquí y del francés. Donde el original mezclaba lenguas, se ha conservado la mezcla. Las anotaciones en tinta azul son del compilador.</em></p>
+  <p><em>Los nombres de las personas son los que constan. Las instituciones aparecen con su nombre común. Ninguna palabra ni acto se atribuye a quien no los tuvo.</em></p>
+  <p><em>La pregunta que atraviesa el conjunto no fue formulada por el compilador.</em></p>
+</section>
+<div id="parte-i-tierra" class="part-divider">
+  <span class="part-label">PARTE I</span>
+  <p class="part-subtitle">TIERRA</p>
+</div>
+<section id="estacion-1-eagle-pass-texas" class="chapter">
+  <header class="chapter-header">
+    <h2 class="chapter-title">ESTACIÓN 1 · Eagle Pass, Texas</h2>
+    <div class="chapter-rule"></div>
+  </header>
+  <p><em>Realismo en tercera persona</em></p>
+  <p>A Everardo Salinas, “Lalo” para todos menos para su exesposa, le quedaban cuatro horas de turno y treinta y cuatro años de puente. Era su último viernes. El día anterior, una mexicana que cruzaba cada mañana con la mochila vacía le había contestado “Mexicana” con tanta claridad que, por primera vez en treinta y cuatro años, él había levantado los ojos para mirarla. No supo por qué. Lo estuvo pensando toda la noche.</p>
+  <p>Cuando el carril de autos se vació a las doce y cuarto, entregó la caseta a un muchacho de anteojos y caminó dos cuadras hasta el Taco Palenque de Main Street, el mismo al que iba cada viernes desde 1992.</p>
+  <p>Pidió lo de siempre: tres tacos de bistec, sin cebolla, con una Coca de vidrio. Ya estaba por sentarse cuando notó que había alguien en su mesa.</p>
+  <p>Era una mujer de unos cuarenta años, de pelo oscuro recogido con un lápiz, que luchaba con una maleta de ruedas y un portafolios que se le resbalaba del hombro. En el asa de la maleta colgaba una etiqueta de aeropuerto: <strong>MAD</strong>.</p>
+  <p>—<em>Sorry</em>, ¿está ocupado? —preguntó, y la pregunta le salió en tres idiomas a medias.</p>
+  <p>—Es mi mesa —dijo Lalo, y enseguida se arrepintió—. Pero hay lugar.</p>
+  <p>Ella se sentó con alivio. Pidió un café, y cuando el mesero le trajo una taza de agua tibia con un sobre de Nescafé, la miró como si le hubieran puesto un insecto en el plato.</p>
+  <p>—Aquí no hay café —explicó Lalo—. Hay Nescafé.</p>
+  <p>—Hay lo que Dios quiera —respondió ella, sonriendo—. Soukaina. Soy intérprete. Vengo de Madrid a traducir una declaración que ni siquiera sé si me van a dejar escuchar.</p>
+  <p>—¿Qué idioma?</p>
+  <p>—Árabe marroquí. Y francés. A veces todo mezclado.</p>
+  <p>Lalo asintió con una gravedad que no sentía. En treinta y cuatro años había aprendido que el puente tenía una sola pregunta para todo el mundo, y que las respuestas eran lo único interesante.</p>
+  <p>—¿Sabe qué es lo más raro de mi trabajo? —dijo ella, revolviendo el Nescafé con una cucharita de plástico—. Que nadie me pregunta de dónde soy hasta que pasa algo. En Madrid soy “la marroquí”. En Tánger soy “la española”. Y en el aeropuerto de San Antonio, el hombre del mostrador me preguntó: <em>Where are you from, really?</em> Con ese <em>really</em>. Como si la primera respuesta no hubiera contado.</p>
+  <p>—Yo pregunto <em>Citizenship?</em> —dijo Lalo—. Treinta y cuatro años. Casi nadie contesta lo que quiere decir.</p>
+  <p>—¿Y qué quiere decir?</p>
+  <p>Lalo se tomó un minuto. El sol del mediodía entraba por el ventanal y marcaba un rectángulo amarillo sobre el mantel de plástico.</p>
+  <p>—Quiere decir: ¿de quién eres? Pero nadie me pagó para preguntarlo así.</p>
+  <p>Ella soltó una carcajada, y por un momento el restaurante entero pareció más luminoso. Comieron en silencio, con esa confianza que solo se da entre desconocidos que no se van a volver a ver. Al final, ella dejó un billete de veinte dólares sobre la mesa, se levantó y arrastró la maleta hacia la puerta.</p>
+  <p>—<em>Shukran</em>, señor Salinas. Por la mesa.</p>
+  <p>—No le dije mi apellido.</p>
+  <p>—Lo trae bordado en el pecho.</p>
+  <p>Lalo se miró la camisa del uniforme. Tenía razón. Siempre había tenido razón la gente que miraba.</p>
+  <p>Cuando ella salió, él se quedó un rato mirando la maleta que se alejaba sobre la banqueta, y la etiqueta MAD que se balanceaba como una campanita. El lunes entregaría el uniforme, se compraría una caña de pescar y no pensaría más en ella. Pero esa misma noche, mientras apagaba la lámpara de su cuarto, le pareció escuchar, muy lejos, un tren que no era el de Piedras Negras. Un tren que iba hacia el este, hacia el mar.</p>
+</section>
+<section id="estacion-2-madrid-tanger" class="chapter">
+  <header class="chapter-header">
+    <h2 class="chapter-title">ESTACIÓN 2 · Madrid, Tánger</h2>
+    <div class="chapter-rule"></div>
+  </header>
+  <p><em>Transcripción de notas de voz de WhatsApp. Traducción del compilador (darija y francés al español)</em></p>
+  <p><strong>[Audio 1 de 7 · 3:42 · A Hamza, 9:14 p. m., hora de Texas]</strong></p>
+  <p>Hamza, salam. Ya llegué. Antes de que preguntes: sí, comí; no, no llovió; y sí, me preguntaron de dónde soy, tres veces. Por eso te grabo, para no escribirte lo que no quiero que quede por escrito.</p>
+  <p>Hoy comí con un señor de la aduana, un oficial a punto de jubilarse, que me dijo que su pregunta es<em> Citizenship? </em>y que lo que en realidad quiere decir es<em> ¿de quién eres? </em>Y yo, wallah, no supe qué contestar. En Madrid soy “la marroquí”; en Tánger, “la que se fue”. Mamá me dijo antes de morir que yo era de donde me esperaran.</p>
+  <p>Lo del sobre: lo traigo en el bolsillo interior del portafolios, donde dijiste, el que me dio tu amigo en Barajas. No lo abrí. Pero pesa más de lo que parece. Pesa como una carta de verdad. Dime algo, y con sinceridad, no como respondes cuando quieres que me calle: ¿a quién va dirigida?</p>
+  <p>[Pausa de cuatro segundos. Sonido de maleta rodando.] Yallah, mañana te mando otro.</p>
+  <p><strong>[Audio 2 de 7 · 1:58 · De Hamza, 9:31 p. m.]</strong></p>
+  <p>Soukaina, escucha. No va dirigida al rey. Las cartas al rey no pasan de la puerta. Va dirigida a quien abra la puerta, a cualquiera, al jardinero si hace falta. Tú eres perfecta porque no eres de Rabat ni de Tánger ni de ninguna parte, y a los que no son de ninguna parte los guardias los dejan pasar. ¿Wakha? No preguntes más. Es una carta de todos nosotros: ochenta y cuatro firmas y ningún nombre.</p>
+  <p><strong>[Audio 3 de 7 · 4:20 · A Hamza, 11:02 p. m.]</strong></p>
+  <p>Hoy interpreté la declaración. El muchacho tiene veintidós años y es de Kenitra, ingeniero industrial. En un momento le dijo al juez, con una calma que me heló: “Dígale que en mi barrio hay ochenta ingenieros vendiendo cigarrillos sueltos”. Yo lo traduje palabra por palabra. El juez anotó algo y pidió el siguiente documento. Entonces entendí que mi trabajo consiste en repetir lo más terrible con voz de oficina. Hamza, ¿tú sigues entregando comida en la scooter?</p>
+  <p><strong>[Audio 4 de 7 · 0:47 · De Hamza, 11:10 p. m.]</strong></p>
+  <p>Bzaf. Cada día un poco más. Safi, duerme.</p>
+  <p><strong>[Audio 5 de 7 · 2:15 · A Hamza, 3:48 p. m., hora de Tánger]</strong></p>
+  <p>Aterricé. Estoy en la estación de autobuses CTM esperando el de Tetuán, donde vive mi tía. Te cuento algo raro. Se me acercó un niño de quince años, flaco, con una mochila deportiva y las zapatillas rotas. Me pidió que le escribiera un número de teléfono en el antebrazo. “Es de mi hermana. Si me pasa algo.” Le pregunté de dónde era. Me dijo: “De la estación”. Le pregunté a dónde iba. Me dijo: “A Fnideq. Dicen que el mar está tranquilo”.</p>
+  <p><strong>[Audio 6 de 7 · 1:06 · A Hamza, 3:55 p. m.]</strong></p>
+  <p>Le escribí el número con mi pluma de intérprete, la de tinta azul, en el antebrazo izquierdo. Imane, se llamaba la hermana. Me lo dictó dos veces. Le dije que se pusiera una manga larga para que no se borrara. Me miró como si le hubiera dado un tesoro.</p>
+  <p><strong>[Audio 7 de 7 · 0:33 · A Hamza, 3:58 p. m.]</strong></p>
+  <p>Me preguntó si yo era de aquí. Le dije lo que me decía mamá: que soy de donde me esperen. Se rió. No dijo gracias. Se fue corriendo hacia el autobús de Fnideq. Hamza, la carta pesa ahora un poco menos o un poco más, no sé. Yallah.</p>
+  <p class="blue-ink">[Tinta azul, compilador:]<em> El niño se llamaba Yassine. El número no fue marcado nunca por él.</em></p>
+</section>
+<section id="estacion-3-fnideq-y-ceuta" class="chapter">
+  <header class="chapter-header">
+    <h2 class="chapter-title">ESTACIÓN 3 · Fnideq y Ceuta</h2>
+    <div class="chapter-rule"></div>
+  </header>
+  <p><em>Atestado de la Guardia Civil, con “observaciones del instructor”</em></p>
+  <p><strong>COMANDANCIA DE CEUTA · ACTA DE INTERVENCIÓN N.º </strong><strong>2026/0417</strong></p>
+  <p><strong>Hechos.</strong> A las 06:20 del día en curso, el agente instructor, Ignacio Barrios Ruiz, auxilió en la zona de espigones a un varón joven que alcanzaba la orilla a nado, en estado de hipotermia leve. Fue atendido por los servicios sanitarios.</p>
+  <p><strong>Identificación.</strong> Menor, de unos quince años, indocumentado. Declara llamarse Yassine. Nacionalidad marroquí.</p>
+  <p><strong>Efectos hallados.</strong> Una gorra de natación de color amarillo. Una navaja multiusos de siete usos. En el antebrazo izquierdo, escrito con bolígrafo azul y todavía legible pese al agua, un número de teléfono marroquí.</p>
+  <p><strong>Observaciones del instructor.</strong> <em>(Este apartado no es preceptivo. Lo redacto por costumbre.)</em></p>
+  <p>El menor no habló durante la primera hora. Se sentó en el suelo de la garita, envuelto en una manta térmica, mirando el número de su brazo como si fuera un mapa. A la segunda hora pidió agua, y a la tercera preguntó si podía llamar. Marqué yo mismo el número desde mi móvil personal. Contestó una mujer a la segunda señal.</p>
+  <p>—<em>¿Imane?</em> —dije, y el menor me arrancó el teléfono.</p>
+  <p>No entendí la conversación. Duró cuarenta segundos y fue toda en árabe. Cuando terminó, me devolvió el aparato con las dos manos y dijo, en un español con acento del norte: “Gracias, señor. Dice mi hermana que usted tiene buena voz”.</p>
+  <p class="blue-ink">[Tinta azul:]<em> Observación irrelevante pero conservada.</em></p>
+  <p><strong>Observación final.</strong> Al término del turno tomé un café en el bar del puerto con un compañero de seguridad privada de Melilla, que había venido a Ceuta a un curso de formación y regresaba esa misma semana. Me contó que su turno es “el de la valla”. No tiene relevancia para el atestado. Lo anoto porque recuerdo que dijo que de noche, a veces, escucha pasos del otro lado, y que siempre se asegura de silbar, para que quien camine sepa que hay alguien.</p>
+  <p><strong>Disposición.</strong> El menor fue trasladado a un centro de acogida. La gorra de natación queda depositada en dependencias como efecto ocupado, a falta de reclamante.</p>
+</section>
+<section id="estacion-4-melilla" class="chapter">
+  <header class="chapter-header">
+    <h2 class="chapter-title">ESTACIÓN 4 · Melilla</h2>
+    <div class="chapter-rule"></div>
+  </header>
+  <p><em>Monólogo interior en presente</em></p>
+  <p>Son las 3:12 y el perímetro está en calma, que no es lo mismo que paz. Aquí la calma es un estado técnico: nada se mueve en las pantallas, nada suena en el walkie, nada altera las seis luces naranjas que bordean la valla como un collar de sodio. Yo cuido un almacén de logística que da a la carretera. Mi trabajo es mirar una valla que no es mía, y que además otro guarda mejor.</p>
+  <p>Me llamo Mustafa Benchekroun Ruiz, que son dos mitades de una frase que nadie termina. Mi padre es del Rif; mi madre, de Almería. Me crié diciendo “buenas” y “salam” con el mismo acento, y a los dieciséis aprendí que los dos saludos pueden significar lo mismo o nada, según quién esté escuchando.</p>
+  <p>Silbo. Siempre silbo, bajito, una tonada vieja que me enseñó mi tío: así, si alguien camina en la oscuridad, sabe que no está solo. Es lo más cercano a una oración que me queda.</p>
+  <p>Pienso en mi hermano Karim, que lleva seis años en Marsella, de cocina en cocina, y en mi primo que quería ser piloto y reparte pizzas en Bilbao. Pienso en lo que dijo aquel guardia civil de Ceuta cuando tomamos café en el puerto: <em>aquí todos estamos de tránsito, menos los muertos y los funcionarios</em>. Se rio de su propio chiste con la risa de un hombre que no ha dormido bien desde hace años.</p>
+  <p>El teléfono vibra. Número francés, prefijo 33. Contesto con la voz que uso a esta hora, ronca, de guardia:</p>
+  <p>—<em>¿Allô?</em></p>
+  <p>—<em>¿Nadia?</em> —pregunta un chico, y detrás suyo hay música, vasos, una sirena lejana—. <em>¿C’est Nadia?</em></p>
+  <p>—Se ha equivocado.</p>
+  <p>—<em>Merde. Désolé, frère.</em> —Una pausa—. <em>¿T’es où, toi?</em></p>
+  <p>—En Melilla.</p>
+  <p>—<em>Melilla…</em> —lo repite como si fuera una fruta—. <em>¿C’est loin?</em></p>
+  <p>—Depende de quién pregunte.</p>
+  <p>Se ríe. Dice que se llama Sofiane, que está en Marsella, que busca a una Nadia que le debe veinte euros y un cargador, y que es la tercera vez este mes que marca un número equivocado. Le digo que a mí me pasa lo contrario: marco los números correctos y nadie contesta.</p>
+  <p>—<em>Courage, frère</em> —dice, y cuelga.</p>
+  <p>Miro el aparato. La pantalla se apaga. Afuera, a trescientos metros, la valla brilla como un animal dormido. Silbo otra vez, más fuerte.</p>
+</section>
+<div id="parte-ii-calle" class="part-divider">
+  <span class="part-label">PARTE II</span>
+  <p class="part-subtitle">CALLE</p>
+</div>
+<section id="estacion-5-marsella" class="chapter">
+  <header class="chapter-header">
+    <h2 class="chapter-title">ESTACIÓN 5 · Marsella</h2>
+    <div class="chapter-rule"></div>
+  </header>
+  <p><em>Chat de Telegram. Traducción del compilador (francés al español)</em></p>
+  <p><strong>GRUPO «PLAN B 13» · 214 miembros</strong></p>
+  <p><strong>[21:03] Sofi:</strong> frérots, ¿han visto el foro de empleo de mañana? 3000 inscritos para 40 puestos en el almacén nuevo</p>
+  <p><strong>[21:04] Zaz:</strong> 40. cuarenta. ni el sorteo del Loto</p>
+  <p><strong>[21:05] Mounir:</strong> mi prima tiene máster y lleva dos años mandando CVs. la última respuesta fue un emoji de pulgar</p>
+  <p><strong>[21:06] Sofi:</strong> propongo ir todos con camiseta blanca. que se vea la fila desde el helicóptero</p>
+  <p><strong>[21:07] Léa:</strong> ¿y si hacemos una fila que dé la vuelta a la manzana? todos con una carpeta en la mano</p>
+  <p><strong>[21:08] Zaz:</strong> una fila de carpetas vacías 😂</p>
+  <p><strong>[21:09] Mounir:</strong> vacías no. con una frase cada una. cada uno la suya</p>
+  <p><strong>[21:12] Karim_13:</strong> yo escribiré: “Tengo 26 años y no sé qué se siente tener un contrato”</p>
+  <p><strong>[21:13] Sofi:</strong> respeto. 🙏</p>
+  <p><strong>[21:40] Sofi:</strong> esta madrugada llamé por error a un tipo en Melilla. le pregunté si estaba lejos. me dijo que depende de quién pregunte. eso es mejor que cualquier eslogan</p>
+  <p><strong>[21:41] Zaz:</strong> apúntalo</p>
+  <p><strong>[21:41] Sofi:</strong> ya lo apunté</p>
+  <p><strong>[21:42] Karim_13:</strong> mi hermano cuida un almacén en Melilla. si le colgaste a las 3 de la mañana, lo perdono yo por él</p>
+  <p><strong>[21:42] Sofi:</strong> 😳 perdón, Karim</p>
+  <p><strong>[23:55] Léa:</strong> mañana a las 8, puerta B. sin violencia, ¿eh? solo presencia</p>
+  <p><strong>[23:56] Mounir:</strong> presencia 💪</p>
+  <p><strong>[Día siguiente, 11:20] Zaz:</strong> hay empujones en la puerta</p>
+  <p><strong>[11:26] Mounir:</strong> vallas caídas. gente en el suelo</p>
+  <p><strong>[11:31] Léa:</strong> ¡¡¡PÁRENSE!!! ¡¡¡ESO NO ERA EL PLAN!!!</p>
+  <p><strong>[11:49] Zaz:</strong> hay humo en la esquina</p>
+  <p><strong>[12:02] Sofi:</strong> se me acaba la batería. me voy a París, mi tía vive en Clichy. si alguien me ve, que le diga a Nadia que le perdono los veinte euros</p>
+  <p><strong>[12:02] Léa:</strong> Sofi, ¿estás bien?</p>
+  <p class="blue-ink">[Tinta azul:]<em> Sofiane viajó en el TGV de las 13:07. En la estación de Lyon, en París, su teléfono estaba al 2 %.</em></p>
+</section>
+<section id="estacion-6-clichy-sous-bois-paris" class="chapter">
+  <header class="chapter-header">
+    <h2 class="chapter-title">ESTACIÓN 6 · Clichy-sous-Bois, París</h2>
+    <div class="chapter-rule"></div>
+  </header>
+  <p><em>Cuaderno de una joven que escribe versos. Traducción del compilador</em></p>
+  <p><strong>Cuaderno de Inès · hoja suelta n.º 1</strong></p>
+  <p><em>Un chico sin cargador me paró en la estación de Lyon.</em></p>
+  <p><em>Le di el mío. No pregunté nada.</em></p>
+  <p><em>Tenía la mirada del que acaba de correr</em></p>
+  <p><em>sin saber de qué.</em></p>
+  <p><em>Me dijo: «Me llamo Sofi. Vengo de Marsella.</em></p>
+  <p><em>Hubo un lío. Me da miedo volver».</em></p>
+  <p><em>Le dije: «Todos venimos de un lío. Mi abuela</em></p>
+  <p><em>vino de Orán en un lío mayor».</em></p>
+  <p><em>Se rio. Le presté el cable. Le presté mi bufanda</em></p>
+  <p><em>porque llevaba la camiseta blanca</em></p>
+  <p><em>de otro día, de otra fila.</em></p>
+  <p><strong>Hoja suelta n.º 2</strong></p>
+  <p><em>Esa noche en Clichy</em></p>
+  <p><em>(no diré el número del edificio)</em></p>
+  <p><em>se prendió un contenedor.</em></p>
+  <p><em>Después un coche. Después la rabia,</em></p>
+  <p><em>que no es un fuego sino una lengua:</em></p>
+  <p><em>habla de todo lo que no se dijo</em></p>
+  <p><em>en doce años de formularios.</em></p>
+  <p><em>Yo no tiré ninguna piedra. Escribí.</em></p>
+  <p><em>Escribir también es una forma de estar en la calle</em></p>
+  <p><em>cuando se tiene miedo de la calle.</em></p>
+  <p><em>Pregunta de la mañana siguiente, en el metro,</em></p>
+  <p><em>de una señora con un cochecito:</em></p>
+  <p><em>«Mademoiselle, ¿vous êtes d’ici?»</em></p>
+  <p><em>Le respondí: «Soy de donde me esperen».</em></p>
+  <p><em>No sé de dónde saqué la frase.</em></p>
+  <p><em>Creo que me la prestó alguien.</em></p>
+  <p><strong>Hoja suelta n.º 3</strong></p>
+  <p><em>Mi bufanda volvió a casa con un agujero</em></p>
+  <p><em>del tamaño de una moneda quemada.</em></p>
+  <p><em>La guardé en el cajón de los cuadernos.</em></p>
+  <p><em>Hoy viajo a Londres a hacer un curso de inglés</em></p>
+  <p><em>(mi padre dice que sirve para conseguir empleo,</em></p>
+  <p><em>y yo le creo, porque creer es más barato).</em></p>
+  <p><em>En el Eurostar me tocó junto a un muchacho</em></p>
+  <p><em>con mochila térmica y bicicleta plegable</em></p>
+  <p><em>que me preguntó cómo llegar a la puerta del tren.</em></p>
+  <p><em>Me quitó el frío con una sola frase:</em></p>
+  <p><em>«Don’t worry, love, everybody’s lost at Gare du Nord».</em></p>
+  <p class="blue-ink">[Tinta azul:]<em> La bufanda se la quedó él. No fue un regalo: ella olvidó pedírsela.</em></p>
+</section>
+<section id="estacion-7-leicester-reino-unido" class="chapter">
+  <header class="chapter-header">
+    <h2 class="chapter-title">ESTACIÓN 7 · Leicester, Reino Unido</h2>
+    <div class="chapter-rule"></div>
+  </header>
+  <p><em>Bitácora de un repartidor. Los pedidos hacen de capítulos</em></p>
+  <p><strong>BITÁCORA DE DEV · Pedidos del jueves</strong></p>
+  <p><strong>Pedido 1 · 18:02 · 2 × chicken burger, 1 × fries, 1 × Coca-Cola</strong></p>
+  <p><em>Notas del cliente:</em> “Please leave at door, don’t ring.”</p>
+  <p>Entregué. Nadie abrió. Una niña asomó la nariz por el buzón. Le sonreí. Cerró.</p>
+  <p><strong>Pedido 2 · 19:14 · 1 × tikka masala, 1 × naan</strong></p>
+  <p><em>Notas del cliente:</em> “Sorry if I’m rude, bad day.”</p>
+  <p>Contesté: “No es rudeza, es jueves”. El hombre se rio con una risa de los años noventa.</p>
+  <p><strong>Pedido 3 · 20:40 · 3 × pizza large</strong></p>
+  <p><em>Notas del cliente:</em> “Be careful out there tonight.”</p>
+  <p>Cuatro calles más adelante, en Melton Road, un coche ardía junto a una parada de autobús. Un grupo de chicos con capucha lanzaba ladrillos a una ventana. Reconocí a dos de ellos: estudiaron conmigo y ahora tienen contratos de cero horas que no les garantizan ni el almuerzo. No me asusté. Tuve la sensación de mirarme en un espejo roto.</p>
+  <p><strong>Pedido 4 · 21:15 · 1 × ensalada césar</strong></p>
+  <p><em>Notas del cliente:</em> “Door code 4471. Thank you for working tonight.”</p>
+  <p>La policía había cerrado el acceso. Un agente me dijo: “Where are you going, mate?”. Respondí: “A entregar una ensalada”. Me miró como si hubiera dicho una frase en latín, y me dejó pasar.</p>
+  <p><strong>Pedido 5 · 22:03 · 1 × té de menta, 1 × baklava</strong></p>
+  <p>Dirección en Highfields. La calle estaba en silencio, como después de una tormenta. Se oían las sirenas lejanas y una radio con un locutor de voz de pastor. Una señora salió con una manta y me ofreció un té. Dije que no podía. Insistió. Lo tomé de pie, en la acera, con la mochila térmica a mis pies.</p>
+  <p><strong>Pedido 6 · 23:12 · 1 × shawarma, 1 × agua</strong></p>
+  <p><em>Notas del cliente:</em> “Flat 3B. Sorry it’s late. I’m a student, I leave for Morocco tomorrow.”</p>
+  <p>Subí tres pisos con la bufanda que aún llevaba al cuello, la del agujero quemado que me dio una chica en la Gare du Nord y que nunca devolví. Abrió un joven de mi edad, de ojos tranquilos, con una maleta abierta sobre el sofá.</p>
+  <p>—<em>Salam</em> —dijo, al ver mi bufanda. Y luego, sin saber por qué—: ¿Eso es de Clichy?</p>
+  <p>—Es de una amiga.</p>
+  <p>—¿Tiene nombre?</p>
+  <p>—No se lo pregunté.</p>
+  <p>Sonrió. Se llamaba Mehdi, y volvía a Rabat al día siguiente a empezar unas prácticas de protocolo, de las que se consiguen por recomendación y duran un año. Me dio una propina de cinco libras y un dátil de una bolsa que su madre le había mandado desde Erfoud.</p>
+  <p><em>Reseña de la aplicación:</em></p>
+  <p><em>Estado del pedido:</em> <strong>Completado.</strong></p>
+  <p class="blue-ink">[Tinta azul:]<em> No fue por error. La bufanda se quedó.</em></p>
+</section>
+<div id="parte-iii-puerta" class="part-divider">
+  <span class="part-label">PARTE III</span>
+  <p class="part-subtitle">PUERTA</p>
+</div>
+<section id="estacion-8-rabat" class="chapter">
+  <header class="chapter-header">
+    <h2 class="chapter-title">ESTACIÓN 8 · Rabat</h2>
+    <div class="chapter-rule"></div>
+  </header>
+  <p><em>Cuaderno de prácticas de un estudiante, con notas al pie</em></p>
+  <p><strong>CUADERNO DE PRÁCTICAS · Mehdi Berrada</strong></p>
+  <p><em>Departamento de correspondencia, anexo administrativo. Duración: doce meses.</em></p>
+  <p><strong>§ 1. De la puntualidad</strong></p>
+  <p>El practicante llegará a las 8:00, aunque el trabajo comience a las 8:30. La puntualidad en este edificio no es una virtud, es un gesto de respeto hacia lo que no se ve.</p>
+  <p><strong>§ 2. Del tratamiento</strong></p>
+  <p>Se dirá “Su Majestad” y nunca “el rey”, ni siquiera entre colegas, ni siquiera en la cafetería. No se explica por qué. Quien pregunta por qué es considerado, con razón, un recién llegado.</p>
+  <p><strong>§ 3. De la correspondencia</strong></p>
+  <p>Cada día llegan cientos de cartas, algunas por correo, otras entregadas en mano en la entrada de servicio, tras pasar por el escáner. Toda pieza se registra con número, fecha y estado. La clasificación interna distingue tres categorías: <strong>A</strong>, felicitaciones y pésames; <strong>B</strong>, solicitudes personales de empleo, vivienda o salud; <strong>C</strong>, todo lo demás.</p>
+  <p>Mi tarea consiste en abrir, leer en diagonal, anotar la categoría y transmitir. No se promete, no se contesta, no se comenta. Se registra.</p>
+  <p><strong>§ 4. De quien llega sin cita</strong></p>
+  <p>El martes de mi novena semana, a las 8:07, me detuve en la acera frente al puesto de la entrada de servicio, con un vaso de café en cada mano, porque el sargento Lahcen me había pedido uno y había olvidado el azúcar.</p>
+  <p>Una mujer discutía con él en un francés con acento español. Rondaba los cuarenta, traía un portafolios de cuero gastado y una expresión de intérprete: la de quien ya ha traducido lo peor y no le queda más que traducir lo siguiente.</p>
+  <p>—<em>Madame, nous ne recevons pas de colis non contrôlés</em> —repetía el sargento—. No se aceptan paquetes sin escanear.</p>
+  <p>—No es un paquete. Es una carta.</p>
+  <p>—Entonces al escáner.</p>
+  <p>—No va dirigida a nadie en concreto —dijo ella, y me miró—. Va dirigida a quien abra la puerta.</p>
+  <p>Yo estaba a un metro. Debí haber seguido caminando. Hay frases que desactivan los reflejos.</p>
+  <p>—Yo la abro —dije. Era mentira, o casi: lo mío era abrir sobres, no puertas.</p>
+  <p>Ella sacó un sobre blanco de 24 por 32, sin remitente, grueso. Lo pasó por el escáner con el cuidado de quien introduce un huevo en una máquina. Salió intacto. El sargento lo miró, me miró, y con un suspiro de funcionario que ha visto de todo me hizo señal de que lo llevara dentro.</p>
+  <p>—¿Su nombre? —pregunté, porque el registro lo exigía.</p>
+  <p>—Soukaina. Pero el sobre no es mío.</p>
+  <p>—¿De quién es?</p>
+  <p>—De ochenta y cuatro. —Hizo una pausa—. Casi todos tienen mi edad.</p>
+  <p>Vi que en el dorso de su mano izquierda quedaba una mancha de tinta azul, como de bolígrafo mal tapado. Quise preguntarle por ella. No lo hice. Los practicantes no preguntan.</p>
+  <p>—<em>Shukran</em> —dijo—. Y buena suerte con la puerta.</p>
+  <p>La vi alejarse por la acera, bajo los naranjos, con la maleta golpeando suavemente los adoquines. Al llegar a la esquina se detuvo y miró hacia atrás, solo una vez, solo un instante, como se mira un lugar al que quizá no se vuelva.</p>
+  <p>Esa tarde registré el sobre con el número 2026-3118. Escribí en la columna de categoría una letra que no es la que me hubiera gustado.</p>
+</section>
+<section id="estacion-9-el-deposito-de-peticiones" class="chapter">
+  <header class="chapter-header">
+    <h2 class="chapter-title">ESTACIÓN 9 · El depósito de peticiones</h2>
+    <div class="chapter-rule"></div>
+  </header>
+  <p><em>Acta de registro, con tres casillas de disposición</em></p>
+  <p><strong>ANEXO ADMINISTRATIVO · DEPARTAMENTO DE CORRESPONDENCIA</strong></p>
+  <p><strong>Ficha de registro n.º 2026-3118</strong></p>
+<div class="doc-table-wrap"><table class="doc-table"><tr><th>Campo</th><th>Entrada</th></tr><tr><td>Fecha de recepción</td><td>Martes, 8:41</td></tr><tr><td>Vía</td><td>Entrega en mano, entrada de servicio, escaneado y autorizado</td></tr><tr><td>Remitente</td><td>No consta</td></tr><tr><td>Destinatario</td><td>No consta (“a quien abra la puerta”, según la portadora)</td></tr><tr><td>Objeto</td><td>Sobre blanco 24 × 32 cm, sellado, 14 folios</td></tr><tr><td>Contenido</td><td>Carta colectiva, en árabe y francés, con 84 firmas</td></tr><tr><td>Observación</td><td>Firmas: 61 ilegibles, 23 con nombre o apodo; entre ellas, Imane B.</td></tr><tr><td>Categoría</td><td>C (otros)</td></tr></table></div>
+  <p><strong>Disposición</strong> <em>(marcar una):</em></p>
+  <p><strong>Transmettre</strong> (transmitir al servicio competente)</p>
+  <p><strong>Archiver</strong> (archivar sin trámite)</p>
+  <p><strong>Restituer</strong> (devolver al remitente)</p>
+  <p><strong>Razonamiento del registrador.</strong> El sobre no tiene remitente: la tercera casilla es imposible. La segunda sería lo habitual. La primera exige conocer cuál es el servicio competente, pues una carta dirigida al rey no está prevista por el cauce de petición ciudadana, que corresponde al jefe del gobierno y a quienes constan en las listas electorales.</p>
+  <p><strong>Decisión.</strong> Se marca <strong>Transmettre</strong>, con la anotación: <em>“Remitir al servicio de estudios del gabinete. Lectura recomendada”.</em></p>
+  <p class="blue-ink">[Tinta azul, compilador:]<em> Lo que sigue a la transmisión no consta en ningún registro. Los sobres de categoría C no son quemados ni devueltos. Tampoco se vuelve a hablar de ellos. Pero tres semanas después, un joven de la sección de estudios, en la cafetería, le comentó al registrador que había leído una carta que le había parecido “escrita con la misma voz que mi hermano pequeño”. El registrador no preguntó el nombre del hermano.</em></p>
+</section>
+<section id="estacion-10-eagle-pass" class="chapter">
+  <header class="chapter-header">
+    <h2 class="chapter-title">ESTACIÓN 10 · Eagle Pass</h2>
+    <div class="chapter-rule"></div>
+  </header>
+  <p><em>Coda en tercera persona. El dossier</em></p>
+  <p>Lalo Salinas llevaba cuatro meses jubilado cuando el cartero le dejó un paquete grueso en el buzón. Estaba envuelto en papel de estraza y llevaba un matasellos de Madrid. No traía remitente. Dentro había una carpeta azul, sin título, con ciento y pico de hojas ordenadas por una mano meticulosa, y encima, atada con una liga, una nota breve, escrita con tinta azul:</p>
+  <p>Para quien hizo la pregunta.</p>
+  <p>Se sentó en el porche, con la caña de pescar apoyada en la baranda y el río marrón, ancho, abriéndose al fondo de la calle. Se puso los lentes. Abrió la carpeta, y con una costumbre que no sabía de dónde venía, pasó directamente a la última página.</p>
+  <p>Era el recibo de un pedido de reparto. <em>Estado del pedido: Completado.</em></p>
+  <p>Retrocedió. Un acta. Una ficha con tres casillas. El cuaderno de una joven con versos escritos a toda prisa. Un chat. Una transcripción de notas de voz que reconoció enseguida, porque en la primera hoja alguien había escrito, con letra de intérprete: <em>El señor del Taco Palenque.</em></p>
+  <p>Cerró la carpeta. Se quedó mirando el río. Por la acera pasaba una niña en bicicleta, y dos casas más allá un perro ladraba a nadie.</p>
+  <p>—¿Quién carajos…? —murmuró, y no terminó la frase, porque era de esos hombres que han aprendido a no preguntar lo que no pueden contestar.</p>
+  <p>Abrió de nuevo la carpeta. Esta vez, como le sugería la última línea de la nota, empezó por el principio.</p>
+  <p>Esta vez empieza por el principio. Sé que no es tu costumbre.</p>
+  <p class="fin-mark">FIN</p>
+</section>
+<section id="apendice" class="chapter">
+  <header class="chapter-header">
+    <h2 class="chapter-title">APÉNDICE</h2>
+    <div class="chapter-rule"></div>
+  </header>
+  <p><strong>CRONOLOGÍA DEL COMPILADOR</strong></p>
+  <p><em>Día 0 = último turno de Lalo Salinas</em></p>
+<div class="doc-table-wrap"><table class="doc-table"><tr><th>Día</th><th>Estación</th><th>Hecho</th></tr><tr><td>Día 0 (viernes)</td><td>1, 2</td><td>Almuerzo en Eagle Pass. Audios 1 a 4 de Soukaina.</td></tr><tr><td>Día 2 (domingo)</td><td>2</td><td>Soukaina llega a Tánger. Escribe el número en el brazo de Yassine.</td></tr><tr><td>Día 3 (lunes)</td><td>3</td><td>Yassine alcanza Ceuta a nado, 06:20. Atestado.</td></tr><tr><td>Día 21 (viernes)</td><td>4, 5</td><td>Llamada a Mustafa a las 3:12. Chat de la noche.</td></tr><tr><td>Día 22 (sábado)</td><td>5, 6</td><td>Foro de empleo en Marsella. Sofiane viaja a París. Noche en Clichy.</td></tr><tr><td>Día 23 (domingo)</td><td>6</td><td>Inès viaja a Londres. Entrega la bufanda sin querer.</td></tr><tr><td>Día 27 (jueves)</td><td>7</td><td>Noche de disturbios en Leicester. Pedido 6 a Mehdi.</td></tr><tr><td>Día 28 (viernes)</td><td>7</td><td>Mehdi viaja a Rabat.</td></tr><tr><td>Día 95 (martes)</td><td>8, 9</td><td>Soukaina entrega el sobre. Ficha 2026-3118.</td></tr><tr><td>Día 116</td><td>9</td><td>Un lector de la sección de estudios comenta una carta.</td></tr><tr><td>Día 120 (aproximadamente)</td><td>10</td><td>El paquete llega al buzón de Lalo.</td></tr></table></div>
+</section>
+  </main>
 
- <p style="text-align: left; font-size: 22px;"><strong>4. El libro al revés</strong></p>
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><strong>Cédula 004</strong></p>
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><strong>Objeto:  Libro de bolsillo, <em>Cambio de piel,</em> de Carlos Fuentes, con anotaciones.</strong></p>
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><strong>Procedencia:  La misma mochila de la Cédula 001.</strong></p>
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><strong>Disposición:  <em>Retain (Flagged: possible route map).</em></strong></p>   
-		  <br>
-
-	 <p>El agente que retuvo la mochila había visto en los márgenes del libro flechas, números y trazos, y concluyó que eran coordenadas de contrabando. En su reporte puso: <em>Handwritten annotations consistent with smuggling routes.</em> Me tomó casi un día entero descifrar los números. No eran rutas. Eran conteos de páginas: el dueño había leído el libro de atrás hacia adelante y, al terminar cada fragmento, anotaba cuántas hojas le faltaban para llegar al principio.</p>
-<p>Yo conocía esa costumbre. La heredé de mi madre, que decía que el final de un libro es lo único que no te puede traicionar, porque ya sabes lo peor. Yo leo todos los libros así, desde la última página.</p>
-<p>La última página del libro tenía una línea subrayada dos veces: <em>Adiós, dragona. Y no olvides a tu cuate.</em></p>
-<p>Entre las hojas había un cuaderno de espiral, delgado, de hojas rayadas. Ningún inventario lo mencionaba. Lo abrí por la última página, como siempre hago, y ahí, en la contraportada, escrita en tinta azul y con la misma letra inclinada de la nota de la mesa tres, había una frase:</p>
-<br>
-		  <p><em>Esta vez empieza por el principio. Sé que no es tu costumbre.</em></p>
-	<br>
-<p>Me quedé inmóvil, con los guantes puestos. El fluorescente zumbaba. Chuy, a lo lejos, cantaba una canción de Selena en voz baja. Por un instante pensé en llamar a Hollis y entregarle el cuaderno, que era lo que correspondía: <em>we don’t read it.</em> Pero alguien sabía algo sobre mí. Alguien conocía mi costumbre de leer desde el final.</p>
-<p>Anoté el número de la cédula en una bolsa de evidencia vacía y me guardé el cuaderno bajo la blusa.</p>
-<div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #149443; font-weight: bold; text-decoration: none;">↑ Inicio</a>
-    </div>
-  </section>
-  <br>
-	  <section id="sec-5">
-
-	 <p style="text-align: left; font-size: 22px;"><strong>5. <em>Return</em></strong></p>
-	<p style="text-align: left; font-size: 18px; margin: 2px 0;"><strong>Cédula 005 (sin objeto)</strong></p>
-		  <br>	  
-
-	<p>Esa tarde regresé a pie. Me gusta cruzar el puente al caer la luz, cuando el río es un animal ancho, color café con leche, que ni siquiera se molesta en parecer frontera. A la mitad hay una raya pintada en el piso. Uno la pisa y ya está en otro país, con otro idioma en la boca.</p>
-<p>Del lado mexicano, a unos metros de la salida, vi una fila de hombres y mujeres recién entregados por la patrulla fronteriza. Eran los deportados del día. Una empleada del módulo de repatriación, con un chaleco azul, entregaba a cada uno sus pertenencias en una bolsa de plástico transparente. Cada bolsa era un museo mínimo: un cinturón sin hebilla, una <em>Biblia</em> con las tapas dobladas, un cargador de teléfono sin teléfono, una medalla de la Virgen.</p>
-<p>Entonces entendí algo que tres años de trabajo no me habían enseñado. La tercera casilla, <em>Return,</em> no estaba vacía en el mundo: estaba en la otra orilla del río. En Eagle Pass se retenía y se destruía. En Piedras Negras se devolvía, y lo que se devolvía casi nunca era lo que la persona había perdido.</p>
-<p>Al final de la fila, un hombre de unos treinta años recibió su bolsa y la apretó contra el pecho. No alcancé a ver qué contenía. Solo distinguí, entre el plástico arrugado, un destello de color verde.</p>
-<p>Me quedé mirándolo hasta que se perdió entre la gente. Luego caminé a mi casa, una planta baja de dos cuartos junto a las vías, me serví un vaso de agua, puse el cuaderno sobre la mesa de la cocina, bajo el foco amarillo, y por primera vez en mi vida abrí un libro por la primera página.</p>
-<p>La primera línea decía, sin ceremonia:</p>
-		  <br>
-<p><em>19 de junio. Las clases son las mismas, más metodologías, más teorías.</em></p>
-		  <br>
-<p>Respiré hondo. Afuera, del otro lado de la ventana, el tren de carga pasaba despacio rumbo al norte, con su pitido largo, interminable, de animal que no sabe adónde va.</p>
-<p>Leí hasta que amaneció.</p>
-<div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #149443; font-weight: bold; text-decoration: none;">↑ Inicio</a>
-    </div>
-<br>
- <p id="parte-2" style="text-align: center; font-size: 23px;"><strong>SEGUNDA PARTE</strong></p>
-     <p id="parte-2" style="text-align: center; font-size: 26px;"><strong>FUEGO DE SIMULACRO</strong></p>
-
-		  <div style="text-align: center; margin-top: 40px;">
-      <a href="#top" style="color: #149443; font-weight: bold; text-decoration: none;">Continuará... ↑ Inicio</a>
-    </div>
-
-  <br><br>
-    
-  <hr style="border: none; border-top: 2px solid #000; margin-bottom: 2em;">
   <footer>
-    <p>Disfruta la lectura</p>
-    <p>Todos los derechos reservados: ©crank.mx ©flc</p>
-    <p style="text-align: center; font-size: 20px;"><strong>2026</strong></p>
+    <p><strong>Bienes decomisados / Seized Property · F. Laguna Correa</strong></p>
+    <p style="margin-top:0.5rem;">© F. Laguna Correa, 2026 · Rayo Press para <a href="index.html" target="_blank" rel="noopener">crank.mx</a></p>
   </footer>
 
-<!-- Floating Table of Contents -->
-  <details class="floating-toc">
-    <summary aria-label="Índice flotante">☰</summary>
-    <div class="menu-content">
-  <a href="#parte-1">PRIMERA PARTE: CÉDULAS</a> 
-	<a href="#sec-1">1. El imán</a>
-	 <a href="#sec-2">2. Catorce guayabas</a>
-	 <a href="#sec-3">3. Una nota en tinta azul</a>
-	 <a href="#sec-4">4. El libro al revés</a>
-	<a href="#sec-5"> 5. Return</a>
-        <a href="#parte-2">SEGUNDA PARTE:  FUEGO DE SIMULACRO</a>
-	<a href="#sec-6">6. El reverso de los formularios</a>
-	 <a href="#sec-7">7. Primer relato: La señora del canasto</a>
-	 <a href="#sec-8">8. Segundo relato: El que lee los nombres</a>
-	 <a href="#sec-9">9. Tercer relato: El cubo de agua</a>
-	<a href="#sec-10">10. Cuatro días</a>
-     <a href="#parte-3">TERCERA PARTE: SIN FECHA</a>
-	<a href="#sec-11">11. Un cuaderno nuevo</a>
-	 <a href="#sec-12">12. La Casa del Migrante</a>
-	 <a href="#sec-13">13. Tomás</a>
-	 <a href="#sec-14">14. Instrucciones</a>
-	<a href="#sec-15">15. La tinta azul</a>
-        <a href="#parte-4">CUARTA PARTE: CUESTIONARIO</a>
-	<a href="#sec-16">16. La tercera casilla</a>
-	 <a href="#sec-17">17. Lo que se devuelve</a>
-	 <a href="#sec-18">18. El inspector</a>
-	 <a href="#sec-19">19. Mexicana</a> 
-      <a href="#top" style="border-top: 1px solid #ddd; padding-top: 10px; margin-top: 5px;">↑ Volver al inicio</a>
-    </div>
-  </details>
-
-	 <!-- Floating Font Size Control -->
-  <details class="floating-font">
-    <summary aria-label="Ajustar tamaño de letra">Aa</summary>
-    <div class="font-popup" role="group" aria-label="Tamaño de letra">
-      <button type="button" class="font-dec" aria-label="Reducir letra">A−</button>
-      <button type="button" class="font-reset" aria-label="Tamaño normal">A</button>
-      <button type="button" class="font-inc" aria-label="Aumentar letra">A+</button>
-    </div>
-  </details>
-
-  <!-- Floating Back to Top Button -->
-  <a href="#top" class="floating-btn" aria-label="Volver arriba">↑</a>
+  <button type="button" id="top-btn" aria-label="Volver arriba" title="Volver arriba">↑</button>
 
   <script>
-    (function () {
-      const STORAGE_KEY = 'crank_font_scale';
-      const MIN_SCALE = 0.85;
-      const MAX_SCALE = 1.6;
-      const STEP = 0.1;
+    const progressBar = document.getElementById('progress-bar');
+    const topBtn = document.getElementById('top-btn');
+    window.addEventListener('scroll', () => {
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? (window.scrollY / docHeight) * 100 : 0;
+      progressBar.style.width = pct + '%';
+      topBtn.classList.toggle('visible', window.scrollY > 600);
+    }, { passive: true });
+    topBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 
-      function readStorage() {
-        try {
-          return localStorage.getItem(STORAGE_KEY);
-        } catch (e) {
-          return null;
-        }
+    const themeBtn = document.getElementById('theme-toggle');
+    const root = document.documentElement;
+    const THEME_KEY = 'crank_theme';
+    const SIZE_KEY = 'crank_font_size';
+
+    function setTheme(theme) {
+      const next = theme === 'dark' ? 'dark' : 'light';
+      root.setAttribute('data-theme', next);
+      themeBtn.textContent = next === 'dark' ? '☀' : '☾';
+      try { localStorage.setItem(THEME_KEY, next); } catch (_) {}
+    }
+
+    let savedTheme = 'light';
+    let currentSize = window.matchMedia('(max-width: 600px)').matches ? 16.5 : 18;
+    try {
+      savedTheme = localStorage.getItem(THEME_KEY) || 'light';
+      const storedSize = parseFloat(localStorage.getItem(SIZE_KEY));
+      if (!Number.isNaN(storedSize) && storedSize >= 14 && storedSize <= 24) {
+        currentSize = storedSize;
       }
+    } catch (_) {}
 
-      function writeStorage(val) {
-        try {
-          localStorage.setItem(STORAGE_KEY, val);
-        } catch (e) {}
-      }
+    function setFontSize(size) {
+      currentSize = Math.min(24, Math.max(14, Number(size.toFixed(1))));
+      root.style.setProperty('--font-size', currentSize + 'px');
+      try { localStorage.setItem(SIZE_KEY, String(currentSize)); } catch (_) {}
+    }
 
-      function clearStorage() {
-        try {
-          localStorage.removeItem(STORAGE_KEY);
-        } catch (e) {}
-      }
+    setTheme(savedTheme);
+    setFontSize(currentSize);
 
-      const paragraphs = Array.from(document.querySelectorAll('p')).map(function (p) {
-        const inlineMatch = (p.style.fontSize || '').trim().match(/^([\d.]+)(px|em|rem|%)$/i);
-        const computedPx = parseFloat(getComputedStyle(p).fontSize) || 18;
-        return {
-          el: p,
-          inlineValue: inlineMatch ? parseFloat(inlineMatch[1]) : null,
-          inlineUnit: inlineMatch ? inlineMatch[2] : null,
-          basePx: computedPx
-        };
-      });
+    themeBtn.addEventListener('click', () => {
+      const current = root.getAttribute('data-theme');
+      setTheme(current === 'dark' ? 'light' : 'dark');
+    });
 
-      function getScale() {
-        const saved = parseFloat(readStorage());
-        if (Number.isNaN(saved)) return 1;
-        return Math.min(MAX_SCALE, Math.max(MIN_SCALE, saved));
-      }
-
-      function applyScale(nextScale) {
-        const scale = Math.min(MAX_SCALE, Math.max(MIN_SCALE, Number(nextScale.toFixed(2))));
-        const baseBodyPx = window.innerWidth <= 520 ? 17 : 18;
-
-        document.body.style.fontSize = (baseBodyPx * scale) + 'px';
-
-        paragraphs.forEach(function (item) {
-          if (scale === 1) {
-            if (item.inlineValue !== null && item.inlineUnit) {
-              item.el.style.fontSize = item.inlineValue + item.inlineUnit;
-            } else {
-              item.el.style.fontSize = '';
-            }
-          } else if (item.inlineValue !== null && item.inlineUnit) {
-            item.el.style.fontSize = (item.inlineValue * scale) + item.inlineUnit;
-          } else {
-            item.el.style.fontSize = (item.basePx * scale) + 'px';
-          }
-        });
-
-        writeStorage(String(scale));
-      }
-
-      function bindAll(selector, handler) {
-        document.querySelectorAll(selector).forEach(function (btn) {
-          btn.addEventListener('click', function (event) {
-            event.stopPropagation();
-            handler();
-          });
-        });
-      }
-
-      bindAll('.font-inc', function () {
-        applyScale(getScale() + STEP);
-      });
-
-      bindAll('.font-dec', function () {
-        applyScale(getScale() - STEP);
-      });
-
-      bindAll('.font-reset', function () {
-        clearStorage();
-        applyScale(1);
-      });
-
-      const initialScale = getScale();
-      if (initialScale !== 1) {
-        applyScale(initialScale);
-      }
-    })();
+    document.getElementById('font-inc').addEventListener('click', () => {
+      setFontSize(currentSize + 1);
+    });
+    document.getElementById('font-dec').addEventListener('click', () => {
+      setFontSize(currentSize - 1);
+    });
   </script>
-
-
-
-		  
-	
 </body>
 </html>
