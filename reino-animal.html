@@ -128,6 +128,30 @@
       border-color: var(--text-muted);
     }
 
+    /* Match frontis.html toolbar controls */
+    .topbar .controls button,
+    .topbar .controls .btn,
+    .topbar button[data-action="print"] {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 12px;
+      line-height: 1.2;
+      padding: 6px 9px;
+      min-height: 0;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      background: var(--surface);
+      color: var(--text);
+      cursor: pointer;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .topbar .controls button:hover,
+    .topbar .controls .btn:hover,
+    .topbar button[data-action="print"]:hover {
+      background: var(--surface-hover);
+    }
+
     /* Cover Section */
     .cover {
       min-height: calc(100vh - 54px);
@@ -438,6 +462,12 @@
       display: flex;
     }
 
+    @media (max-width: 720px) {
+      .topbar button[data-action="print"] {
+        display: none;
+      }
+    }
+
     @media (max-width: 600px) {
       :root { --font-size: 16.5px; }
       .topbar { padding: 0.65rem 0.9rem; }
@@ -445,6 +475,19 @@
       .controls { gap: 0.35rem; }
       .btn { padding: 0.35rem 0.55rem; min-height: 38px; }
       main p { text-align: left; }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        color: #1c1b18;
+      }
+
+      .topbar,
+      #progress-bar,
+      #top-btn {
+        display: none !important;
+      }
     }
   </style>
 </head>
